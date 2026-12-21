@@ -1,0 +1,501 @@
+asset_id,customer_id,asset_type,make,model,year,registration_no,odometer_km,status
+1,60,Compressor,Atlas Copco,GA30,2015,SN-928766,,active
+2,106,Light Truck,Mitsubishi,Canter,2025,KBV 188C,28701,active
+3,216,Van,Nissan,NV350,2021,KAE 424W,62865,active
+4,203,SUV,Mitsubishi,Pajero,2012,KDS 989B,189486,active
+5,86,Pickup,Isuzu,D-Max,2019,KCC 356G,223567,inactive
+6,76,Light Truck,Hino,300,2025,KAS 756F,42588,inactive
+7,41,Light Truck,Hino,300,2018,KAA 183B,255161,active
+8,73,Pickup,Mitsubishi,L200,2008,KDW 658K,555629,inactive
+9,142,Forklift,Komatsu,FD25,2017,SN-575575,,active
+10,18,Van,Nissan,NV350,2022,KBL 721E,86589,active
+11,90,Compressor,Atlas Copco,GA30,2020,SN-237118,,active
+12,148,Pickup,Isuzu,D-Max,2022,KAJ 560H,61272,active
+13,81,SUV,Subaru,Forester,2015,KBL 691Z,221340,active
+14,43,Compressor,Atlas Copco,GA30,2023,SN-423528,,active
+15,27,SUV,Subaru,Forester,2015,KBU 461B,122544,active
+16,179,Forklift,Komatsu,FD25,2017,SN-662761,,active
+17,31,Pickup,Ford,Ranger,2019,KDM 146N,80070,active
+18,52,Van,Toyota,HiAce,2020,KDT 386V,203417,active
+19,36,Pickup,Ford,Ranger,2018,KCE 303V,218297,active
+20,14,Pickup,Ford,Ranger,2023,KDE 720S,47530,active
+21,184,Pickup,Ford,Ranger,2026,KCS 948S,13221,active
+22,168,Van,Toyota,HiAce,2019,KCX 212P,210945,active
+23,269,Generator,Perkins,100kVA,2023,SN-378428,,decommissioned
+24,235,Bus,Toyota,Coaster,2009,KDF 636W,512872,active
+25,112,Forklift,Toyota,8FD25,2009,SN-700383,,inactive
+26,31,Pickup,Ford,Ranger,2021,KBP 807G,123458,active
+27,183,Van,Toyota,Probox,2009,KBS 312T,343892,decommissioned
+28,141,SUV,Mitsubishi,Pajero,2022,KCT 462X,140877,active
+29,210,Light Truck,Isuzu,NPR,2015,KCT 405H,215648,active
+30,213,Light Truck,Mitsubishi,Canter,2018,KDM 673Z,152660,active
+31,173,Van,Nissan,NV350,2019,KBK 143K,86917,active
+32,130,SUV,Subaru,Forester,2014,KBT 377T,397650,active
+33,31,Bus,Toyota,Coaster,2015,KAX 643H,343896,active
+34,29,SUV,Subaru,Forester,2011,KBA 663F,346161,active
+35,266,Van,Toyota,Probox,2014,KCL 392W,136725,inactive
+36,27,Light Truck,Hino,300,2009,KBP 957F,178325,decommissioned
+37,115,Van,Toyota,Probox,2017,KAA 405U,273134,active
+38,294,SUV,Subaru,Forester,2012,KDJ 297D,287607,active
+39,136,SUV,Mitsubishi,Pajero,2008,KCK 681X,283586,active
+40,257,Generator,Cummins,C150,2024,SN-443856,,active
+41,199,Pickup,Isuzu,D-Max,2023,KCH 106J,75488,active
+42,225,Compressor,Atlas Copco,GA30,2026,SN-857997,,active
+43,72,SUV,Mitsubishi,Pajero,2009,KAQ 414F,389970,active
+44,276,Generator,Cummins,C150,2011,SN-769737,,inactive
+45,83,Light Truck,Isuzu,NPR,2012,KDE 565Z,418296,active
+46,212,Generator,Perkins,100kVA,2015,SN-813390,,active
+47,263,Pickup,Mitsubishi,L200,2024,KCC 677D,27557,active
+48,270,Pickup,Isuzu,D-Max,2013,KCS 552D,422428,active
+49,174,Pickup,Mitsubishi,L200,2009,KDE 625P,419440,active
+50,167,Light Truck,Mitsubishi,Canter,2008,KDJ 936A,298590,active
+51,15,SUV,Toyota,Land Cruiser Prado,2025,KAC 583B,27610,active
+52,229,Bus,Isuzu,NQR,2019,KDQ 990N,159817,active
+53,288,Generator,Perkins,100kVA,2019,SN-224395,,active
+54,158,Van,Toyota,Probox,2015,KAA 405Q,357293,active
+55,124,SUV,Mitsubishi,Pajero,2015,KDM 258J,174524,inactive
+56,218,Pickup,Mitsubishi,L200,2008,KBG 168D,526547,active
+57,179,Light Truck,Isuzu,NPR,2015,KAN 549H,306889,active
+58,259,Pickup,Ford,Ranger,2015,KCU 712X,224330,active
+59,264,Compressor,Atlas Copco,GA30,2021,SN-415098,,active
+60,166,Light Truck,Hino,300,2013,KDT 607B,273847,inactive
+61,200,Forklift,Komatsu,FD25,2021,SN-528090,,active
+62,110,Bus,Isuzu,NQR,2015,KBK 978Y,157895,active
+63,274,Light Truck,Mitsubishi,Canter,2025,KBN 348J,23493,active
+64,24,Van,Nissan,NV350,2010,KBB 374N,512721,active
+65,13,Pickup,Isuzu,D-Max,2023,KBL 410A,55790,inactive
+66,288,Pickup,Mitsubishi,L200,2015,KBN 345T,224687,active
+67,112,Van,Nissan,NV350,2017,KCM 625R,230565,active
+68,293,Van,Nissan,NV350,2014,KCL 523B,342900,active
+69,223,Pickup,Mitsubishi,L200,2017,KBG 437H,203737,active
+70,67,Van,Toyota,Probox,2018,KCR 840W,213137,active
+71,220,SUV,Mitsubishi,Pajero,2025,KDF 655W,16386,active
+72,252,Pickup,Toyota,Hilux,2008,KDE 962W,306785,active
+73,41,Pickup,Mitsubishi,L200,2019,KAV 753X,219015,inactive
+74,196,Pickup,Mitsubishi,L200,2008,KAS 839J,491267,decommissioned
+75,5,Forklift,Komatsu,FD25,2013,SN-212214,,inactive
+76,152,SUV,Nissan,X-Trail,2019,KCN 180M,167280,active
+77,66,Light Truck,Mitsubishi,Canter,2010,KAC 515N,352423,active
+78,17,Pickup,Isuzu,D-Max,2010,KDP 760L,454426,decommissioned
+79,291,Generator,Perkins,100kVA,2015,SN-321686,,inactive
+80,209,Light Truck,Mitsubishi,Canter,2009,KAX 387T,480637,active
+81,48,Forklift,Toyota,8FD25,2014,SN-715551,,active
+82,247,Forklift,Toyota,8FD25,2017,SN-270341,,active
+83,169,Forklift,Komatsu,FD25,2020,SN-892313,,active
+84,237,Light Truck,Isuzu,NPR,2024,KCB 200P,41515,active
+85,98,Bus,Isuzu,NQR,2018,KAW 379Q,213146,active
+86,164,SUV,Mitsubishi,Pajero,2026,KDC 890V,9339,active
+87,215,Pickup,Isuzu,D-Max,2020,KBZ 498L,135323,active
+88,1,SUV,Nissan,X-Trail,2016,KAE 189F,242781,active
+89,165,Van,Toyota,HiAce,2010,KCT 195V,471834,active
+90,259,Pickup,Mitsubishi,L200,2020,KAZ 672H,180316,active
+91,206,Pickup,Ford,Ranger,2017,KCR 249C,137550,active
+92,123,Van,Toyota,HiAce,2019,KCH 838W,189345,active
+93,53,Pickup,Ford,Ranger,2008,KDL 961V,396788,active
+94,95,SUV,Mitsubishi,Pajero,2017,KCV 811G,234612,active
+95,288,Compressor,Atlas Copco,GA30,2023,SN-703853,,active
+96,93,SUV,Subaru,Forester,2019,KAU 304U,201592,active
+97,229,Pickup,Mitsubishi,L200,2014,KDK 951Y,140825,active
+98,237,Van,Nissan,NV350,2012,KCH 358X,203725,active
+99,236,Pickup,Mitsubishi,L200,2026,KDT 618Y,11353,active
+100,237,SUV,Toyota,Land Cruiser Prado,2011,KBX 780M,223975,active
+101,15,Compressor,Atlas Copco,GA30,2018,SN-934908,,active
+102,4,SUV,Mitsubishi,Pajero,2022,KCN 574X,127287,active
+103,41,Compressor,Atlas Copco,GA30,2011,SN-409783,,active
+104,288,Pickup,Isuzu,D-Max,2019,KCL 566G,195562,active
+105,140,Van,Toyota,Probox,2022,KCC 407B,57469,active
+106,98,Pickup,Isuzu,D-Max,2015,KBT 263L,314467,active
+107,137,Forklift,Toyota,8FD25,2013,SN-771590,,active
+108,114,Bus,Toyota,Coaster,2022,KDN 104Y,72171,active
+109,225,Forklift,Toyota,8FD25,2026,SN-206694,,active
+110,158,SUV,Mitsubishi,Pajero,2022,KAJ 786R,118314,decommissioned
+111,89,SUV,Subaru,Forester,2026,KAM 460Q,14614,active
+112,201,Forklift,Toyota,8FD25,2012,SN-428399,,active
+113,87,Pickup,Isuzu,D-Max,2024,KDP 710E,69587,active
+114,50,Light Truck,Hino,300,2013,KBR 395E,204255,active
+115,133,Pickup,Ford,Ranger,2008,KDE 299N,506918,active
+116,144,Light Truck,Mitsubishi,Canter,2022,KDF 184U,45049,active
+117,60,Pickup,Isuzu,D-Max,2025,KCF 899Q,41302,active
+118,228,Van,Toyota,HiAce,2026,KAJ 893T,10510,active
+119,226,Bus,Isuzu,NQR,2025,KBP 204Z,45628,active
+120,84,Compressor,Atlas Copco,GA30,2016,SN-465509,,active
+121,26,Forklift,Toyota,8FD25,2015,SN-320073,,active
+122,175,SUV,Subaru,Forester,2013,KBG 933G,147757,active
+123,155,Light Truck,Isuzu,NPR,2018,KCK 686J,219776,decommissioned
+124,202,Pickup,Mitsubishi,L200,2009,KCW 229Y,233590,active
+125,215,Forklift,Komatsu,FD25,2023,SN-249077,,active
+126,75,Van,Nissan,NV350,2010,KAN 627Z,298914,active
+127,264,Van,Nissan,NV350,2018,KAZ 195Z,204187,active
+128,211,Forklift,Komatsu,FD25,2014,SN-550513,,active
+129,144,SUV,Nissan,X-Trail,2018,KBU 972R,172235,inactive
+130,227,Pickup,Mitsubishi,L200,2008,KAF 551Q,166907,decommissioned
+131,125,Compressor,Atlas Copco,GA30,2017,SN-266699,,active
+132,264,Pickup,Ford,Ranger,2016,KAM 780W,151441,active
+133,188,Bus,Toyota,Coaster,2021,KAY 197A,87961,active
+134,38,SUV,Subaru,Forester,2008,KAY 451D,422503,active
+135,141,SUV,Toyota,Land Cruiser Prado,2011,KAL 476K,209141,active
+136,243,Generator,Perkins,100kVA,2010,SN-656278,,active
+137,183,Pickup,Ford,Ranger,2014,KBP 730X,293700,active
+138,26,Pickup,Toyota,Hilux,2026,KDM 539L,6790,active
+139,192,SUV,Nissan,X-Trail,2008,KCG 630V,475376,active
+140,114,Light Truck,Isuzu,NPR,2023,KDD 346R,104678,active
+141,153,Compressor,Atlas Copco,GA30,2018,SN-238394,,active
+142,252,Van,Toyota,Probox,2013,KDC 117U,151362,active
+143,58,Generator,Cummins,C150,2024,SN-400404,,active
+144,146,Van,Toyota,Probox,2020,KAW 649T,189709,active
+145,26,Pickup,Isuzu,D-Max,2012,KCN 700W,439248,active
+146,19,Light Truck,Hino,300,2015,KAH 188P,147200,active
+147,183,SUV,Mitsubishi,Pajero,2011,KAY 240Y,145250,active
+148,286,Van,Toyota,Probox,2016,KBM 229Z,186963,active
+149,32,Generator,Cummins,C150,2021,SN-385192,,active
+150,72,Compressor,Atlas Copco,GA30,2023,SN-577309,,active
+151,17,Forklift,Toyota,8FD25,2019,SN-264951,,active
+152,30,Light Truck,Hino,300,2011,KBZ 621A,161866,active
+153,5,Pickup,Ford,Ranger,2020,KBF 978B,176254,active
+154,215,Light Truck,Isuzu,NPR,2018,KBP 837L,152048,active
+155,172,Pickup,Toyota,Hilux,2013,KBS 147N,151983,active
+156,260,Bus,Isuzu,NQR,2018,KAT 567A,179248,active
+157,168,SUV,Mitsubishi,Pajero,2022,KCU 605G,121090,active
+158,67,Pickup,Mitsubishi,L200,2008,KBT 454W,586875,active
+159,285,Pickup,Mitsubishi,L200,2017,KAG 642H,216182,active
+160,18,Compressor,Atlas Copco,GA30,2010,SN-146032,,inactive
+161,269,Van,Toyota,Probox,2019,KDZ 186U,90982,active
+162,190,SUV,Toyota,Land Cruiser Prado,2021,KBH 398J,106271,inactive
+163,114,Forklift,Komatsu,FD25,2018,SN-574751,,active
+164,22,Pickup,Toyota,Hilux,2012,KAF 560Q,279705,active
+165,157,Compressor,Atlas Copco,GA30,2022,SN-423284,,active
+166,256,Pickup,Ford,Ranger,2009,KBL 251C,299827,decommissioned
+167,114,Pickup,Ford,Ranger,2016,KBA 514Q,285778,active
+168,69,Van,Toyota,HiAce,2011,KAB 950H,205886,active
+169,116,Light Truck,Hino,300,2010,KCC 122C,255403,inactive
+170,130,Pickup,Ford,Ranger,2011,KAQ 151F,430977,active
+171,218,Van,Nissan,NV350,2021,KBM 319F,99055,active
+172,266,Pickup,Isuzu,D-Max,2017,KDP 663R,104481,active
+173,112,Van,Toyota,Probox,2024,KBW 921T,24097,decommissioned
+174,234,SUV,Subaru,Forester,2019,KCN 376F,73905,active
+175,59,Generator,Cummins,C150,2009,SN-947935,,decommissioned
+176,154,Bus,Toyota,Coaster,2013,KAH 772H,239395,active
+177,237,Bus,Toyota,Coaster,2026,KDM 959F,7385,active
+178,89,Bus,Isuzu,NQR,2026,KAY 817M,13800,active
+179,168,Pickup,Mitsubishi,L200,2025,KCF 602B,17935,active
+180,180,Pickup,Mitsubishi,L200,2008,KCV 306E,373052,active
+181,276,Forklift,Komatsu,FD25,2009,SN-122977,,active
+182,213,Pickup,Toyota,Hilux,2024,KCC 482Y,76740,active
+183,29,SUV,Mitsubishi,Pajero,2013,KDW 598W,261846,active
+184,289,Light Truck,Hino,300,2019,KBX 703F,160485,active
+185,207,Pickup,Toyota,Hilux,2026,KDU 133F,14369,active
+186,242,Light Truck,Hino,300,2026,KAR 244L,5774,active
+187,293,Pickup,Toyota,Hilux,2018,KDA 371G,145996,active
+188,100,Forklift,Toyota,8FD25,2009,SN-504684,,active
+189,122,Pickup,Mitsubishi,L200,2023,KDM 659N,43130,active
+190,236,Light Truck,Hino,300,2015,KBQ 175B,214624,active
+191,72,Pickup,Ford,Ranger,2013,KDF 849C,363487,inactive
+192,292,SUV,Subaru,Forester,2008,KDW 268V,429699,active
+193,30,Pickup,Isuzu,D-Max,2021,KCX 388K,92306,active
+194,114,Van,Nissan,NV350,2012,KAM 103P,172129,active
+195,197,Light Truck,Isuzu,NPR,2011,KAG 274W,287711,decommissioned
+196,139,Pickup,Mitsubishi,L200,2023,KDX 371C,105112,active
+197,50,Generator,Cummins,C150,2013,SN-567429,,active
+198,129,SUV,Nissan,X-Trail,2026,KAE 870Y,15435,active
+199,199,Forklift,Komatsu,FD25,2026,SN-338564,,active
+200,253,Forklift,Komatsu,FD25,2025,SN-820442,,active
+201,139,Generator,Cummins,C150,2017,SN-182790,,active
+202,256,Pickup,Isuzu,D-Max,2011,KDF 271G,237382,active
+203,124,Compressor,Atlas Copco,GA30,2014,SN-962520,,active
+204,252,SUV,Toyota,Land Cruiser Prado,2010,KDT 506T,324819,active
+205,151,Generator,Perkins,100kVA,2026,SN-647945,,active
+206,31,Pickup,Toyota,Hilux,2011,KAK 988T,314138,active
+207,73,Light Truck,Hino,300,2023,KAF 382N,47995,active
+208,203,Van,Nissan,NV350,2018,KBB 863R,151300,inactive
+209,7,Forklift,Komatsu,FD25,2017,SN-393964,,active
+210,258,Light Truck,Isuzu,NPR,2012,KCZ 553L,258506,active
+211,182,Pickup,Mitsubishi,L200,2014,KDZ 596S,265650,active
+212,149,Pickup,Ford,Ranger,2024,KDE 899S,69085,active
+213,52,Forklift,Toyota,8FD25,2015,SN-134677,,active
+214,276,Light Truck,Mitsubishi,Canter,2019,KDS 506W,97942,active
+215,65,Van,Nissan,NV350,2013,KDU 664M,273780,active
+216,268,Bus,Toyota,Coaster,2017,KAN 150F,263634,active
+217,57,SUV,Mitsubishi,Pajero,2014,KCW 519S,120712,active
+218,289,Light Truck,Mitsubishi,Canter,2012,KBV 920A,236814,active
+219,240,SUV,Nissan,X-Trail,2021,KDM 570J,88825,active
+220,201,Forklift,Komatsu,FD25,2026,SN-207282,,active
+221,300,Compressor,Atlas Copco,GA30,2025,SN-778787,,active
+222,78,Light Truck,Mitsubishi,Canter,2010,KCJ 755L,298188,active
+223,215,Generator,Cummins,C150,2014,SN-257212,,active
+224,64,Pickup,Mitsubishi,L200,2018,KBZ 126W,215024,decommissioned
+225,72,Van,Nissan,NV350,2009,KBL 843Y,285005,active
+226,191,Van,Toyota,Probox,2019,KCF 960X,204690,active
+227,29,Pickup,Ford,Ranger,2025,KBX 443W,17889,active
+228,60,Generator,Cummins,C150,2018,SN-489737,,active
+229,83,Forklift,Komatsu,FD25,2009,SN-765213,,active
+230,283,Pickup,Isuzu,D-Max,2024,KAX 490S,46940,active
+231,263,Pickup,Isuzu,D-Max,2018,KDU 568E,164619,active
+232,49,Pickup,Ford,Ranger,2013,KCW 159A,321462,active
+233,227,Pickup,Isuzu,D-Max,2023,KAE 729P,104153,active
+234,125,Van,Toyota,HiAce,2009,KBZ 482A,342265,active
+235,155,Pickup,Toyota,Hilux,2015,KBY 998M,221099,active
+236,112,Light Truck,Isuzu,NPR,2010,KAK 397Q,429792,active
+237,98,Generator,Perkins,100kVA,2018,SN-613989,,active
+238,51,Generator,Cummins,C150,2008,SN-339513,,active
+239,295,Pickup,Toyota,Hilux,2026,KBD 475Y,15158,active
+240,109,Light Truck,Hino,300,2009,KAX 210W,168805,active
+241,32,Van,Toyota,HiAce,2025,KCR 818E,23599,active
+242,189,SUV,Toyota,Land Cruiser Prado,2024,KCV 720Y,33735,active
+243,269,Van,Toyota,Probox,2011,KCD 903D,392289,active
+244,53,SUV,Mitsubishi,Pajero,2019,KDK 264B,202207,active
+245,55,Generator,Cummins,C150,2015,SN-102871,,active
+246,27,Pickup,Mitsubishi,L200,2012,KAS 176Z,178625,inactive
+247,192,Van,Nissan,NV350,2016,KDB 202F,108066,active
+248,105,Light Truck,Mitsubishi,Canter,2011,KAB 109E,476408,active
+249,95,Generator,Cummins,C150,2010,SN-490722,,active
+250,50,Van,Nissan,NV350,2016,KDY 971R,239599,active
+251,238,Pickup,Toyota,Hilux,2013,KAP 704R,373180,active
+252,49,SUV,Nissan,X-Trail,2008,KBR 599D,415806,active
+253,18,Light Truck,Isuzu,NPR,2024,KBX 994L,65022,active
+254,212,Pickup,Isuzu,D-Max,2023,KCX 792W,75638,active
+255,248,Generator,Perkins,100kVA,2008,SN-774652,,inactive
+256,147,Van,Nissan,NV350,2013,KAR 428H,267867,decommissioned
+257,16,SUV,Subaru,Forester,2020,KBC 570Q,180550,active
+258,257,Van,Toyota,HiAce,2023,KAD 513P,35609,active
+259,1,Pickup,Ford,Ranger,2024,KBW 787Q,50422,active
+260,17,SUV,Subaru,Forester,2018,KDY 772M,202538,active
+261,226,SUV,Nissan,X-Trail,2019,KCT 634M,93622,active
+262,44,Pickup,Mitsubishi,L200,2011,KCV 300G,200818,inactive
+263,114,Van,Toyota,HiAce,2018,KAP 147W,263704,active
+264,229,Van,Toyota,Probox,2026,KBR 104S,5295,active
+265,127,Light Truck,Hino,300,2013,KBZ 934E,167305,active
+266,179,Generator,Cummins,C150,2021,SN-738576,,inactive
+267,227,SUV,Nissan,X-Trail,2017,KDE 241P,273058,active
+268,225,SUV,Nissan,X-Trail,2025,KBG 314V,27781,active
+269,276,Pickup,Isuzu,D-Max,2024,KCY 218M,68560,active
+270,172,Light Truck,Mitsubishi,Canter,2025,KCP 927A,39192,active
+271,112,Pickup,Toyota,Hilux,2014,KCF 393X,215125,active
+272,18,Forklift,Toyota,8FD25,2025,SN-133875,,active
+273,134,Light Truck,Hino,300,2025,KBZ 762T,32614,active
+274,235,Forklift,Komatsu,FD25,2009,SN-500118,,active
+275,286,Compressor,Atlas Copco,GA30,2025,SN-156415,,active
+276,70,Light Truck,Mitsubishi,Canter,2015,KCU 659Z,330866,active
+277,218,Pickup,Mitsubishi,L200,2013,KAF 277Z,348799,active
+278,14,SUV,Nissan,X-Trail,2012,KBU 966J,133168,active
+279,214,Pickup,Isuzu,D-Max,2018,KAW 730X,160378,active
+280,173,SUV,Nissan,X-Trail,2024,KBF 633C,63880,active
+281,161,Van,Nissan,NV350,2015,KBX 439L,239453,active
+282,284,Light Truck,Mitsubishi,Canter,2025,KAD 784M,35404,active
+283,192,Generator,Perkins,100kVA,2009,SN-815706,,inactive
+284,112,Forklift,Toyota,8FD25,2020,SN-369054,,active
+285,78,Generator,Cummins,C150,2024,SN-941814,,active
+286,142,SUV,Mitsubishi,Pajero,2018,KAD 271T,225012,active
+287,19,Light Truck,Isuzu,NPR,2021,KAG 650Y,127935,active
+288,281,Bus,Toyota,Coaster,2008,KDY 439B,219539,active
+289,48,SUV,Toyota,Land Cruiser Prado,2026,KBJ 517N,11891,active
+290,127,Pickup,Toyota,Hilux,2025,KAW 837V,16608,active
+291,175,Light Truck,Isuzu,NPR,2019,KAK 905X,141555,active
+292,78,Generator,Cummins,C150,2020,SN-962057,,active
+293,139,Van,Toyota,HiAce,2020,KCW 247K,202754,inactive
+294,288,Forklift,Komatsu,FD25,2008,SN-680412,,active
+295,39,Pickup,Mitsubishi,L200,2025,KAK 315Z,30400,active
+296,271,Forklift,Toyota,8FD25,2013,SN-292930,,active
+297,252,Pickup,Isuzu,D-Max,2026,KAT 572W,13505,active
+298,200,SUV,Mitsubishi,Pajero,2026,KDL 465E,15498,active
+299,29,Light Truck,Isuzu,NPR,2018,KDQ 436V,260159,active
+300,175,Light Truck,Mitsubishi,Canter,2018,KDF 104L,145061,active
+301,215,Light Truck,Mitsubishi,Canter,2019,KBX 850L,185452,active
+302,104,SUV,Toyota,Land Cruiser Prado,2013,KAJ 979E,359761,active
+303,221,Light Truck,Hino,300,2010,KAS 746A,463105,active
+304,229,Pickup,Toyota,Hilux,2025,KCT 652R,45640,active
+305,106,SUV,Nissan,X-Trail,2012,KDS 622C,319014,active
+306,4,SUV,Mitsubishi,Pajero,2024,KBQ 263F,68895,inactive
+307,196,Compressor,Atlas Copco,GA30,2019,SN-142383,,active
+308,142,Pickup,Ford,Ranger,2015,KAX 311S,239625,active
+309,275,Generator,Perkins,100kVA,2018,SN-208239,,active
+310,152,Forklift,Komatsu,FD25,2026,SN-670792,,active
+311,110,SUV,Toyota,Land Cruiser Prado,2024,KCN 328S,55745,active
+312,261,Van,Nissan,NV350,2008,KBQ 269H,213231,active
+313,78,Pickup,Isuzu,D-Max,2019,KAX 335P,148650,active
+314,141,Van,Toyota,HiAce,2026,KBW 953P,4867,active
+315,36,Light Truck,Isuzu,NPR,2024,KAU 250B,36125,active
+316,49,Compressor,Atlas Copco,GA30,2017,SN-189913,,active
+317,182,Van,Nissan,NV350,2013,KBP 715E,379242,active
+318,50,Light Truck,Mitsubishi,Canter,2013,KCQ 710U,151942,active
+319,112,Pickup,Isuzu,D-Max,2024,KDE 720D,37032,active
+320,184,Pickup,Toyota,Hilux,2010,KDX 233V,440071,active
+321,269,Bus,Isuzu,NQR,2024,KDM 995B,79650,active
+322,62,Forklift,Komatsu,FD25,2019,SN-717661,,active
+323,272,Forklift,Toyota,8FD25,2021,SN-240386,,active
+324,228,Generator,Perkins,100kVA,2017,SN-727354,,active
+325,119,Pickup,Toyota,Hilux,2026,KAS 107N,15224,active
+326,240,Van,Toyota,HiAce,2012,KDW 699J,254649,active
+327,124,SUV,Nissan,X-Trail,2020,KBP 665T,161258,active
+328,167,Van,Nissan,NV350,2026,KCY 507Z,6762,active
+329,196,Bus,Isuzu,NQR,2013,KAG 620N,271201,active
+330,184,Light Truck,Isuzu,NPR,2013,KDW 105C,185787,active
+331,179,Pickup,Ford,Ranger,2015,KCC 723B,248319,inactive
+332,116,Light Truck,Mitsubishi,Canter,2009,KBW 606Q,163625,active
+333,195,Forklift,Komatsu,FD25,2014,SN-135241,,active
+334,148,Light Truck,Hino,300,2013,KAM 344W,121621,decommissioned
+335,26,SUV,Subaru,Forester,2019,KDN 700G,194737,active
+336,213,Generator,Cummins,C150,2025,SN-711248,,active
+337,288,SUV,Mitsubishi,Pajero,2022,KDU 104J,66307,active
+338,30,Pickup,Ford,Ranger,2018,KAS 363T,236623,active
+339,130,SUV,Subaru,Forester,2015,KCQ 797Q,324633,active
+340,141,SUV,Subaru,Forester,2015,KBL 522M,298126,active
+341,212,SUV,Nissan,X-Trail,2010,KDX 866L,189601,active
+342,48,SUV,Mitsubishi,Pajero,2026,KCF 864X,7615,active
+343,53,Bus,Isuzu,NQR,2014,KBG 954H,365875,active
+344,233,Pickup,Toyota,Hilux,2023,KAT 143R,74070,active
+345,143,Compressor,Atlas Copco,GA30,2023,SN-291755,,decommissioned
+346,274,SUV,Mitsubishi,Pajero,2026,KBB 638P,12336,inactive
+347,10,SUV,Mitsubishi,Pajero,2022,KAY 630Q,87043,active
+348,5,Pickup,Toyota,Hilux,2018,KCV 982J,128622,active
+349,64,Van,Toyota,Probox,2018,KCF 610P,135133,active
+350,225,SUV,Subaru,Forester,2016,KDF 685E,292635,active
+351,243,Bus,Toyota,Coaster,2025,KDN 300E,20850,active
+352,4,Van,Toyota,HiAce,2024,KCR 407J,68550,active
+353,15,Pickup,Isuzu,D-Max,2009,KBJ 587W,212712,active
+354,96,SUV,Nissan,X-Trail,2019,KAP 224M,234510,decommissioned
+355,53,Light Truck,Hino,300,2025,KBK 463L,46588,active
+356,230,Van,Toyota,HiAce,2020,KCQ 746E,94191,active
+357,278,Van,Toyota,Probox,2026,KDC 181F,10129,active
+358,89,SUV,Nissan,X-Trail,2020,KCQ 899M,183508,active
+359,132,Pickup,Toyota,Hilux,2012,KBX 357Z,463420,active
+360,57,SUV,Toyota,Land Cruiser Prado,2010,KDT 155A,363148,active
+361,298,Pickup,Isuzu,D-Max,2010,KDK 334H,302131,active
+362,35,Van,Toyota,HiAce,2008,KAX 465L,455137,active
+363,263,Generator,Cummins,C150,2012,SN-831510,,active
+364,176,Van,Toyota,Probox,2026,KDS 755W,13245,active
+365,100,Van,Toyota,HiAce,2022,KCM 522J,63459,active
+366,1,Forklift,Toyota,8FD25,2019,SN-400692,,active
+367,3,Generator,Cummins,C150,2017,SN-109576,,active
+368,239,Light Truck,Isuzu,NPR,2025,KCG 521T,34984,active
+369,44,Bus,Isuzu,NQR,2020,KBJ 181P,191685,active
+370,227,Generator,Cummins,C150,2017,SN-779956,,active
+371,242,Van,Toyota,HiAce,2013,KBK 213W,322920,active
+372,76,Light Truck,Isuzu,NPR,2018,KAE 150T,82662,active
+373,30,SUV,Subaru,Forester,2008,KBC 254A,465700,active
+374,123,Forklift,Komatsu,FD25,2019,SN-586208,,active
+375,10,Pickup,Isuzu,D-Max,2009,KCN 173T,427087,active
+376,268,SUV,Subaru,Forester,2008,KAY 354N,435009,active
+377,298,Pickup,Toyota,Hilux,2024,KBR 498X,48067,inactive
+378,43,Bus,Toyota,Coaster,2016,KDW 405G,218505,inactive
+379,259,Pickup,Toyota,Hilux,2015,KDL 115F,207540,active
+380,114,SUV,Toyota,Land Cruiser Prado,2026,KDY 710E,10584,active
+381,69,Van,Toyota,Probox,2018,KAB 464W,119365,active
+382,237,Pickup,Isuzu,D-Max,2018,KCQ 850G,82441,active
+383,104,Pickup,Toyota,Hilux,2023,KDT 401T,111440,active
+384,169,Van,Nissan,NV350,2022,KCV 981T,64143,active
+385,42,SUV,Nissan,X-Trail,2025,KCQ 100W,38368,active
+386,50,Pickup,Ford,Ranger,2015,KCZ 164X,306590,active
+387,52,Light Truck,Hino,300,2012,KCL 519W,283504,active
+388,152,Pickup,Isuzu,D-Max,2013,KAG 209R,206253,active
+389,172,Forklift,Komatsu,FD25,2024,SN-754280,,active
+390,71,SUV,Toyota,Land Cruiser Prado,2008,KBW 603C,450234,active
+391,18,Van,Nissan,NV350,2019,KAV 372S,77490,active
+392,252,Pickup,Isuzu,D-Max,2024,KAD 842H,66052,active
+393,52,Light Truck,Hino,300,2013,KDZ 208W,376542,active
+394,136,Light Truck,Isuzu,NPR,2013,KBT 511S,270796,active
+395,156,Light Truck,Mitsubishi,Canter,2018,KCM 522W,196426,active
+396,92,SUV,Mitsubishi,Pajero,2020,KCM 563Q,143071,active
+397,11,SUV,Toyota,Land Cruiser Prado,2024,KBK 106K,40675,active
+398,89,Bus,Isuzu,NQR,2025,KBD 138Q,30981,active
+399,73,Generator,Perkins,100kVA,2015,SN-368691,,active
+400,27,SUV,Mitsubishi,Pajero,2010,KCR 277R,521334,active
+401,246,Pickup,Ford,Ranger,2009,KDC 898B,349247,active
+402,245,Van,Toyota,HiAce,2015,KAW 896W,247629,active
+403,152,SUV,Mitsubishi,Pajero,2018,KBE 151X,185920,decommissioned
+404,225,Light Truck,Isuzu,NPR,2015,KDK 905N,159275,active
+405,26,Light Truck,Isuzu,NPR,2025,KDJ 187N,38164,active
+406,211,Bus,Isuzu,NQR,2025,KBR 504W,41581,active
+407,184,Bus,Toyota,Coaster,2015,KAJ 895P,225365,active
+408,173,Pickup,Mitsubishi,L200,2021,KCM 295L,111589,active
+409,9,SUV,Nissan,X-Trail,2022,KBQ 145H,69943,active
+410,42,Bus,Toyota,Coaster,2011,KAH 735E,285603,active
+411,210,Pickup,Mitsubishi,L200,2023,KAL 314Z,93201,active
+412,161,Bus,Isuzu,NQR,2012,KAN 696X,380799,active
+413,46,SUV,Nissan,X-Trail,2009,KDW 108C,380362,active
+414,198,Generator,Cummins,C150,2011,SN-120005,,active
+415,266,SUV,Subaru,Forester,2024,KAL 596V,66045,active
+416,53,Compressor,Atlas Copco,GA30,2009,SN-359409,,inactive
+417,86,Van,Toyota,Probox,2013,KAM 800M,278707,active
+418,64,Compressor,Atlas Copco,GA30,2009,SN-756190,,active
+419,113,Compressor,Atlas Copco,GA30,2025,SN-393804,,active
+420,98,SUV,Mitsubishi,Pajero,2010,KDS 794V,486700,active
+421,121,Light Truck,Mitsubishi,Canter,2017,KCQ 655E,149862,active
+422,174,Light Truck,Isuzu,NPR,2012,KCY 822S,194749,active
+423,272,Bus,Toyota,Coaster,2018,KAT 645Z,109471,active
+424,252,Pickup,Toyota,Hilux,2018,KDP 410Q,253878,inactive
+425,76,Bus,Toyota,Coaster,2012,KBA 880V,423632,active
+426,170,SUV,Mitsubishi,Pajero,2015,KAM 181Y,283095,active
+427,254,Van,Toyota,Probox,2019,KBN 603R,101295,active
+428,61,Van,Toyota,HiAce,2016,KDH 860X,164283,active
+429,19,Generator,Cummins,C150,2023,SN-821276,,active
+430,136,SUV,Subaru,Forester,2009,KDZ 420N,508147,inactive
+431,172,Van,Toyota,Probox,2009,KAQ 567B,298392,active
+432,114,Bus,Isuzu,NQR,2024,KAG 398Q,55105,inactive
+433,230,SUV,Mitsubishi,Pajero,2021,KCV 155Y,142670,inactive
+434,137,Light Truck,Isuzu,NPR,2024,KAF 897U,79525,active
+435,114,SUV,Toyota,Land Cruiser Prado,2013,KDU 829G,322636,active
+436,92,Light Truck,Hino,300,2013,KAC 216Y,320287,active
+437,26,Light Truck,Hino,300,2024,KBN 663N,26095,active
+438,273,Light Truck,Hino,300,2012,KBE 283Y,154874,active
+439,88,Bus,Isuzu,NQR,2017,KBD 234G,86592,active
+440,70,Van,Nissan,NV350,2025,KAV 605H,24159,active
+441,140,Van,Toyota,HiAce,2008,KBT 384V,547581,active
+442,247,Pickup,Isuzu,D-Max,2009,KCB 248B,539980,active
+443,181,SUV,Toyota,Land Cruiser Prado,2009,KAP 282F,542902,active
+444,197,Light Truck,Hino,300,2025,KBQ 867U,31203,inactive
+445,27,SUV,Nissan,X-Trail,2020,KAP 963T,72325,active
+446,38,Light Truck,Mitsubishi,Canter,2018,KDS 314Y,134725,active
+447,31,Bus,Toyota,Coaster,2023,KCP 723L,61278,active
+448,298,SUV,Mitsubishi,Pajero,2026,KDS 846W,12654,active
+449,49,Light Truck,Hino,300,2017,KBA 221A,230213,active
+450,32,Forklift,Komatsu,FD25,2021,SN-147702,,active
+451,168,Light Truck,Isuzu,NPR,2014,KCJ 909C,238562,active
+452,163,Bus,Toyota,Coaster,2018,KCN 841U,248064,decommissioned
+453,250,Pickup,Ford,Ranger,2023,KDB 761E,86719,active
+454,136,Forklift,Komatsu,FD25,2022,SN-922072,,active
+455,278,Pickup,Ford,Ranger,2026,KCT 648A,7912,active
+456,96,Generator,Cummins,C150,2010,SN-256557,,active
+457,10,Compressor,Atlas Copco,GA30,2026,SN-735111,,active
+458,178,Forklift,Komatsu,FD25,2018,SN-844321,,active
+459,119,Van,Toyota,HiAce,2019,KDK 321S,141795,active
+460,109,Pickup,Isuzu,D-Max,2010,KDS 125R,418852,active
+461,98,Van,Toyota,Probox,2017,KCE 887D,246173,active
+462,38,Bus,Isuzu,NQR,2020,KAA 418B,204834,active
+463,263,SUV,Toyota,Land Cruiser Prado,2011,KCA 691K,463961,inactive
+464,91,Pickup,Ford,Ranger,2025,KCQ 787D,26901,active
+465,76,Pickup,Toyota,Hilux,2014,KCT 426J,170475,inactive
+466,240,Light Truck,Isuzu,NPR,2010,KCV 446T,388360,active
+467,10,Generator,Perkins,100kVA,2011,SN-502233,,active
+468,124,Pickup,Mitsubishi,L200,2019,KCL 937G,232372,active
+469,24,Generator,Cummins,C150,2026,SN-238197,,active
+470,240,Light Truck,Isuzu,NPR,2022,KCX 759Y,109125,active
+471,283,Pickup,Ford,Ranger,2019,KDF 816X,148680,active
+472,266,Van,Toyota,HiAce,2010,KDD 459R,397864,active
+473,78,SUV,Mitsubishi,Pajero,2024,KAN 937Y,31262,active
+474,193,Forklift,Komatsu,FD25,2020,SN-719221,,active
+475,186,Van,Nissan,NV350,2020,KAL 313Y,184366,active
+476,292,Light Truck,Mitsubishi,Canter,2025,KBF 778X,17328,active
+477,215,Forklift,Toyota,8FD25,2026,SN-725030,,active
+478,165,Forklift,Toyota,8FD25,2017,SN-525505,,active
+479,31,Forklift,Komatsu,FD25,2018,SN-618306,,active
+480,18,Pickup,Isuzu,D-Max,2026,KAE 776E,11921,active
+481,113,Light Truck,Isuzu,NPR,2014,KCK 683X,237237,inactive
+482,281,Light Truck,Mitsubishi,Canter,2010,KAV 622N,217453,active
+483,18,Generator,Perkins,100kVA,2008,SN-837520,,active
+484,292,Pickup,Ford,Ranger,2008,KBP 819U,405501,active
+485,215,Van,Nissan,NV350,2025,KBX 277R,20335,active
+486,112,Generator,Cummins,C150,2012,SN-402483,,decommissioned
+487,200,Pickup,Toyota,Hilux,2008,KBZ 598X,431235,decommissioned
+488,38,Pickup,Mitsubishi,L200,2022,KDV 284Q,115614,active
+489,246,SUV,Mitsubishi,Pajero,2013,KDV 107U,341860,active
+490,64,Van,Nissan,NV350,2025,KCB 138U,37252,active
+491,32,Van,Toyota,Probox,2010,KBZ 848S,299574,active
+492,23,Generator,Perkins,100kVA,2015,SN-595401,,active
+493,198,Light Truck,Hino,300,2025,KCV 154L,39796,active
+494,138,Van,Nissan,NV350,2026,KCP 461K,9238,active
+495,211,Light Truck,Mitsubishi,Canter,2026,KCB 744R,13972,active
+496,16,Compressor,Atlas Copco,GA30,2017,SN-608307,,active
+497,147,Forklift,Komatsu,FD25,2016,SN-238976,,active
+498,77,SUV,Toyota,Land Cruiser Prado,2013,KBX 557M,199084,active
+499,212,Van,Toyota,Probox,2009,KCC 248V,245892,active
+500,225,Van,Nissan,NV350,2015,KDZ 752F,182953,active

@@ -1,0 +1,13 @@
+supplier_id,name,email,lead_time_days
+1,Autoparts Kenya Ltd,orders@autopartskenyalt.example.com,14
+2,Prime Spares Ltd,orders@primesparesltd.example.com,3
+3,Rift Lubricants,orders@riftlubricants.example.com,1
+4,Tyre Hub East Africa,orders@tyrehubeastafric.example.com,10
+5,Voltage Electricals,orders@voltageelectrica.example.com,3
+6,Hydro Flow Supplies,orders@hydroflowsupplie.example.com,14
+7,Mombasa Motor Spares,orders@mombasamotorspar.example.com,14
+8,Kisumu Auto Supplies,orders@kisumuautosuppli.example.com,1
+9,Eldoret Parts Depot,orders@eldoretpartsdepo.example.com,1
+10,Allied Filters Ltd,orders@alliedfiltersltd.example.com,2
+11,Brake & Clutch Specialists,orders@brakeclutchspeci.example.com,5
+12,Genuine Parts EA,orders@genuinepartsea.example.com,5

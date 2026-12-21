@@ -1,0 +1,26 @@
+{
+  "customers": {
+    "missing_email": 20,
+    "trailing_spaces": 28,
+    "city_case": 48,
+    "phone_formats": 69,
+    "near_duplicates_added": 15
+  },
+  "service_jobs": {
+    "mixed_date_formats_rows": 693,
+    "status_variants": 214,
+    "completed_before_scheduled": 12,
+    "negative_labour_hours": 10
+  },
+  "job_parts": {
+    "negative_quantity": 20,
+    "zero_quantity": 10,
+    "orphan_job_ids": 8
+  },
+  "invoices": {
+    "amount_as_text": 98,
+    "due_before_issue": 10,
+    "status_case_variants": 106,
+    "exact_duplicate_rows_added": 12
+  }
+}

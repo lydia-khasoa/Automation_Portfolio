@@ -1,0 +1,2001 @@
+job_id,asset_id,branch_id,technician_id,job_type,scheduled_date,completed_date,status,labour_hours,notes
+1,438,1,2,Oil Change,2025-10-08,2025-10-08,completed,0.9,
+2,84,4,35,Engine Repair,2027-01-06,,scheduled,,Replaced as per schedule
+3,74,2,16,Routine Service,2025-11-29,2025-12-03,completed,3.0,Minor oil leak noted
+4,387,1,5,Inspection,2025-10-13,2025-10-13,completed,1.3,
+5,156,3,23,Brake Repair,2025-01-17,2025-01-17,completed,2.3,
+6,15,1,2,Routine Service,2026-08-26,2026-08-26,completed,2.6,
+7,30,2,17,Routine Service,2025-05-08,2025-05-08,completed,2.2,
+8,100,1,2,Electrical Diagnostics,2026-08-26,2026-08-26,completed,4.5,
+9,274,4,32,Electrical Diagnostics,2025-05-10,2025-05-10,completed,2.9,
+10,114,3,26,Engine Repair,2026-09-10,2026-09-13,completed,14.2,
+11,470,4,32,Routine Service,2026-04-26,2026-04-27,completed,1.8,
+12,66,1,3,Engine Repair,2025-10-31,2025-10-31,completed,4.9,
+13,397,2,13,Oil Change,2025-04-10,2025-04-11,completed,1.1,
+14,401,3,26,Routine Service,2025-07-13,2025-07-13,completed,1.7,
+15,124,1,6,Brake Repair,2025-01-04,2025-01-05,completed,3.9,Customer reports unusual noise
+16,436,1,6,Electrical Diagnostics,2025-06-28,2025-07-01,completed,1.7,
+17,239,1,4,Routine Service,2026-12-12,2026-12-13,completed,1.7,
+18,209,4,33,Routine Service,2025-03-02,2025-03-04,completed,3.4,
+19,54,2,17,Oil Change,2025-03-18,2025-03-18,completed,1.2,
+20,103,4,32,Electrical Diagnostics,2025-08-16,2025-08-17,completed,2.1,
+21,487,2,14,Oil Change,2025-05-20,2025-05-20,completed,0.8,
+22,426,3,23,Routine Service,2026-01-16,2026-01-16,completed,2.1,
+23,406,1,5,Oil Change,2026-05-07,2026-05-07,completed,1.3,
+24,451,1,4,Inspection,2026-01-10,2026-01-10,completed,0.7,
+25,400,3,25,Oil Change,2026-03-07,2026-03-08,completed,1.0,Battery nearing end of life
+26,303,3,24,Inspection,2025-10-08,2025-10-08,completed,0.5,
+27,179,2,17,Engine Repair,2025-12-05,2025-12-05,completed,15.9,
+28,127,1,2,Routine Service,2026-11-25,2026-11-25,completed,2.2,Recommend tyre rotation
+29,443,2,15,Oil Change,2025-09-20,2025-09-20,completed,0.5,
+30,173,4,37,Brake Repair,2025-12-03,2025-12-03,completed,3.9,Replaced as per schedule
+31,294,1,7,Oil Change,2025-03-25,2025-03-25,completed,1.1,Battery nearing end of life
+32,277,2,14,Oil Change,2026-09-21,2026-09-22,completed,1.0,
+33,493,4,34,Engine Repair,2026-10-05,2026-10-06,completed,13.2,
+34,187,1,7,Oil Change,2026-11-22,,overdue,,
+35,211,4,32,Oil Change,2026-10-01,2026-10-01,completed,1.3,
+36,99,3,24,Routine Service,2026-04-10,2026-04-14,completed,2.3,
+37,133,1,6,Electrical Diagnostics,2025-06-19,2025-06-19,completed,3.9,
+38,309,1,5,Routine Service,2025-12-28,2025-12-30,completed,2.3,
+39,257,2,16,Inspection,2026-06-11,2026-06-13,completed,0.7,Recommend tyre rotation
+40,169,3,27,Engine Repair,2025-08-19,2025-08-19,completed,5.3,"Parts delayed, job extended"
+41,486,2,15,Routine Service,2026-11-20,2026-11-20,completed,3.1,Battery nearing end of life
+42,410,3,27,Inspection,2025-08-23,2025-08-23,completed,1.1,
+43,463,1,3,Engine Repair,2026-03-19,2026-03-22,completed,8.7,
+44,441,4,37,Inspection,2025-11-10,2025-11-11,completed,0.9,Replaced as per schedule
+45,422,2,17,Electrical Diagnostics,2026-02-16,2026-02-16,completed,2.7,
+46,134,1,6,Brake Repair,2027-01-06,,scheduled,,
+47,233,3,27,Tyre Replacement,2026-10-08,2026-10-08,completed,1.5,Warning light cleared after repair
+48,265,3,27,Electrical Diagnostics,2025-05-03,2025-05-04,completed,4.2,
+49,44,1,5,Oil Change,2026-07-28,2026-07-31,completed,1.4,
+50,360,1,6,Engine Repair,2026-03-05,2026-03-05,completed,15.5,Replaced as per schedule
+51,223,4,37,Engine Repair,2026-05-11,2026-05-12,completed,6.3,
+52,439,1,4,Routine Service,2027-01-04,,scheduled,,
+53,210,1,4,Electrical Diagnostics,2025-08-19,2025-08-22,completed,2.5,
+54,109,3,27,Engine Repair,2026-08-24,2026-08-24,completed,4.7,
+55,496,3,22,Hydraulic Repair,2024-12-26,2024-12-27,completed,3.8,
+56,87,4,35,Brake Repair,2025-05-05,2025-05-06,completed,2.6,Recommend tyre rotation
+57,447,1,4,Inspection,2026-03-06,2026-03-08,completed,1.1,
+58,136,2,13,Oil Change,2025-11-09,2025-11-09,completed,1.5,
+59,84,2,15,Electrical Diagnostics,2025-01-31,2025-02-04,completed,3.2,
+60,179,4,33,Routine Service,2025-06-11,2025-06-13,completed,2.6,
+61,93,1,5,Oil Change,2026-11-14,2026-11-14,completed,0.8,
+62,303,1,4,Inspection,2025-05-27,2025-05-27,completed,1.2,
+63,322,2,12,Inspection,2025-11-23,,cancelled,,
+64,487,4,37,Oil Change,2026-07-26,2026-07-28,completed,1.3,Customer reports unusual noise
+65,196,1,3,Routine Service,2026-02-02,2026-02-04,completed,1.8,
+66,413,4,36,Inspection,2025-05-04,2025-05-04,completed,0.9,Battery nearing end of life
+67,454,1,6,Oil Change,2026-02-27,2026-02-27,completed,0.9,Minor oil leak noted
+68,175,3,27,Inspection,2026-11-23,,overdue,,
+69,270,2,14,Tyre Replacement,2026-04-14,2026-04-17,completed,1.2,Advised customer on next service
+70,283,1,2,Routine Service,2026-05-27,2026-05-27,completed,2.8,
+71,59,2,13,Engine Repair,2026-01-27,2026-01-27,completed,12.5,
+72,95,4,34,Routine Service,2026-11-10,2026-11-10,completed,1.5,Advised customer on next service
+73,354,3,25,Tyre Replacement,2025-10-26,2025-10-26,completed,0.8,
+74,75,2,17,Electrical Diagnostics,2026-06-25,2026-06-25,completed,2.9,
+75,463,3,25,Routine Service,2026-04-17,2026-04-17,completed,2.0,Minor oil leak noted
+76,53,3,25,Electrical Diagnostics,2026-05-12,2026-05-12,completed,3.2,Battery nearing end of life
+77,32,2,14,Brake Repair,2026-07-10,2026-07-12,completed,2.5,
+78,99,2,16,Oil Change,2025-08-02,2025-08-03,completed,1.4,
+79,408,4,33,Oil Change,2026-09-18,2026-09-19,completed,0.6,
+80,52,4,35,Electrical Diagnostics,2025-10-27,2025-10-27,completed,5.0,
+81,414,2,16,Routine Service,2025-08-10,2025-08-10,completed,2.0,
+82,310,3,25,Electrical Diagnostics,2026-04-03,,cancelled,,
+83,500,3,22,Routine Service,2026-07-19,2026-07-19,completed,2.8,
+84,446,3,24,Routine Service,2025-05-11,2025-05-11,completed,3.4,
+85,175,1,4,Routine Service,2026-01-06,2026-01-06,completed,2.8,Minor oil leak noted
+86,460,4,37,Oil Change,2025-12-26,,cancelled,,
+87,395,4,32,Routine Service,2025-03-17,2025-03-17,completed,3.0,
+88,499,2,17,Routine Service,2026-12-08,2026-12-08,completed,3.0,
+89,313,3,25,Inspection,2026-10-11,2026-10-11,completed,1.3,
+90,358,4,37,Oil Change,2026-02-08,2026-02-10,completed,0.6,
+91,160,3,23,Oil Change,2025-01-13,2025-01-14,completed,1.1,"Parts delayed, job extended"
+92,64,3,22,Routine Service,2026-03-25,2026-03-26,completed,2.4,
+93,402,2,13,Engine Repair,2026-12-22,,scheduled,,
+94,54,2,14,Oil Change,2026-03-31,2026-04-01,completed,1.3,Customer reports unusual noise
+95,207,2,15,Brake Repair,2025-09-17,2025-09-18,completed,4.0,
+96,67,2,16,Inspection,2025-04-20,2025-04-20,completed,0.5,Recommend tyre rotation
+97,472,3,25,Inspection,2025-04-12,2025-04-12,completed,0.5,Recommend tyre rotation
+98,157,1,5,Inspection,2025-01-18,2025-01-18,completed,1.1,"Parts delayed, job extended"
+99,456,1,7,Routine Service,2026-05-05,2026-05-05,completed,1.6,Battery nearing end of life
+100,427,3,26,Tyre Replacement,2026-10-03,2026-10-03,completed,1.2,
+101,277,3,25,Routine Service,2027-01-13,,scheduled,,Advised customer on next service
+102,363,3,27,Routine Service,2025-11-02,2025-11-02,completed,2.6,Customer reports unusual noise
+103,338,1,2,Inspection,2025-09-28,2025-09-28,completed,1.2,
+104,228,2,14,Routine Service,2026-02-05,2026-02-05,completed,3.4,
+105,196,1,2,Routine Service,2026-06-28,2026-06-28,completed,2.0,"Parts delayed, job extended"
+106,153,1,5,Oil Change,2025-11-17,2025-11-20,completed,1.4,Warning light cleared after repair
+107,487,1,5,Routine Service,2026-07-10,2026-07-10,completed,2.3,Customer reports unusual noise
+108,403,2,15,Routine Service,2025-03-16,2025-03-16,completed,3.1,Advised customer on next service
+109,22,2,16,Routine Service,2025-10-13,2025-10-13,completed,1.6,
+110,300,1,3,Engine Repair,2027-01-16,,scheduled,,Replaced as per schedule
+111,203,4,37,Engine Repair,2026-07-13,,overdue,,
+112,108,4,34,Tyre Replacement,2026-11-19,,in_progress,,
+113,9,1,2,Inspection,2026-09-05,2026-09-08,completed,1.2,
+114,459,2,15,Tyre Replacement,2026-06-25,2026-06-27,completed,1.5,
+115,64,4,35,Oil Change,2024-12-30,2024-12-30,completed,0.8,
+116,114,2,14,Routine Service,2025-01-27,2025-01-30,completed,2.9,Warning light cleared after repair
+117,338,3,26,Electrical Diagnostics,2026-07-22,2026-07-22,completed,4.0,Warning light cleared after repair
+118,315,2,15,Routine Service,2024-12-23,2024-12-24,completed,3.4,Recommend tyre rotation
+119,389,3,22,Routine Service,2025-10-01,2025-10-01,completed,2.1,
+120,217,4,33,Inspection,2025-06-07,2025-06-07,completed,1.1,Minor oil leak noted
+121,414,3,24,Routine Service,2025-09-03,2025-09-03,completed,3.4,
+122,392,2,12,Routine Service,2025-03-18,,cancelled,,
+123,194,4,32,Oil Change,2025-04-30,2025-05-02,completed,0.6,
+124,50,2,16,Tyre Replacement,2026-10-27,2026-10-27,completed,1.2,
+125,481,1,6,Tyre Replacement,2025-11-22,2025-11-22,completed,0.5,
+126,132,2,16,Oil Change,2026-03-21,2026-03-21,completed,0.5,Minor oil leak noted
+127,159,1,2,Tyre Replacement,2026-06-04,2026-06-05,completed,0.6,
+128,101,3,23,Inspection,2025-03-01,2025-03-02,completed,1.2,
+129,308,4,36,Tyre Replacement,2025-11-29,2025-11-29,completed,0.7,
+130,472,1,3,Routine Service,2026-04-12,2026-04-12,completed,3.0,
+131,6,1,2,Routine Service,2025-05-15,2025-05-15,completed,2.7,
+132,102,1,4,Routine Service,2026-12-27,,scheduled,,
+133,126,1,4,Routine Service,2025-04-03,2025-04-04,completed,2.3,
+134,157,1,4,Oil Change,2026-10-28,2026-10-28,completed,1.3,
+135,356,2,17,Oil Change,2025-08-28,2025-08-29,completed,1.1,
+136,447,2,16,Routine Service,2026-05-05,2026-05-05,completed,2.4,
+137,199,3,26,Engine Repair,2026-01-08,2026-01-08,completed,7.9,
+138,333,1,3,Routine Service,2026-03-28,2026-03-28,completed,2.1,
+139,69,1,6,Electrical Diagnostics,2025-12-16,2025-12-16,completed,3.0,
+140,92,1,2,Oil Change,2025-12-23,2025-12-23,completed,1.0,
+141,51,1,6,Routine Service,2025-07-14,2025-07-15,completed,2.0,
+142,468,3,24,Routine Service,2025-12-10,2025-12-10,completed,2.3,
+143,263,4,35,Inspection,2025-08-11,2025-08-12,completed,1.0,
+144,403,2,15,Brake Repair,2025-12-04,2025-12-04,completed,2.0,
+145,157,1,7,Inspection,2025-12-19,2025-12-19,completed,1.2,
+146,399,1,6,Engine Repair,2025-01-13,2025-01-13,completed,5.7,
+147,444,1,5,Oil Change,2025-02-24,2025-02-24,completed,0.6,
+148,424,2,13,Tyre Replacement,2025-07-12,2025-07-16,completed,0.9,Replaced as per schedule
+149,81,1,5,Inspection,2026-04-24,2026-04-24,completed,1.4,Warning light cleared after repair
+150,159,3,25,Oil Change,2025-06-01,2025-06-04,completed,1.1,
+151,414,1,6,Routine Service,2026-05-07,2026-05-07,completed,3.0,Battery nearing end of life
+152,92,3,25,Inspection,2026-01-18,2026-01-18,completed,1.1,
+153,485,4,33,Routine Service,2025-09-27,2025-09-27,completed,2.8,Warning light cleared after repair
+154,210,1,6,Oil Change,2025-02-04,2025-02-04,completed,1.2,
+155,470,3,25,Routine Service,2026-05-01,2026-05-01,completed,2.8,
+156,91,2,15,Routine Service,2025-06-11,2025-06-12,completed,2.9,Recommend tyre rotation
+157,111,1,7,Oil Change,2026-06-09,2026-06-10,completed,1.4,
+158,393,1,3,Routine Service,2025-07-13,2025-07-13,completed,3.5,
+159,86,1,6,Electrical Diagnostics,2025-04-10,2025-04-10,completed,3.5,
+160,8,1,5,Oil Change,2025-07-26,2025-07-26,completed,1.3,
+161,256,1,6,Inspection,2026-07-26,2026-07-29,completed,1.1,
+162,357,4,37,Oil Change,2025-05-06,2025-05-07,completed,1.4,
+163,328,2,17,Electrical Diagnostics,2025-01-03,2025-01-04,completed,4.6,
+164,104,1,2,Routine Service,2025-08-21,2025-08-21,completed,3.4,
+165,406,3,24,Inspection,2025-01-14,2025-01-15,completed,0.8,Customer reports unusual noise
+166,465,4,37,Inspection,2026-12-03,,overdue,,
+167,196,1,7,Brake Repair,2024-12-27,2024-12-27,completed,3.9,Advised customer on next service
+168,282,4,33,Engine Repair,2026-05-24,2026-05-25,completed,7.7,
+169,156,2,17,Routine Service,2025-07-15,2025-07-16,completed,1.7,
+170,222,4,35,Electrical Diagnostics,2025-01-10,2025-01-10,completed,1.3,
+171,132,1,4,Oil Change,2026-01-09,2026-01-09,completed,0.8,
+172,442,3,25,Brake Repair,2026-02-08,2026-02-11,completed,3.9,
+173,84,2,14,Routine Service,2026-12-30,,scheduled,,
+174,326,3,27,Tyre Replacement,2026-01-19,2026-01-20,completed,0.9,Recommend tyre rotation
+175,310,3,24,Oil Change,2025-08-31,2025-09-03,completed,1.3,Replaced as per schedule
+176,130,2,16,Tyre Replacement,2026-10-26,2026-10-26,completed,1.6,
+177,294,1,3,Hydraulic Repair,2025-09-22,2025-09-25,completed,4.4,
+178,36,2,15,Electrical Diagnostics,2026-10-22,2026-10-22,completed,1.7,Advised customer on next service
+179,231,1,3,Brake Repair,2025-02-19,2025-02-21,completed,2.0,
+180,44,1,4,Oil Change,2025-01-20,2025-01-20,completed,1.2,Customer reports unusual noise
+181,406,3,24,Routine Service,2026-05-02,2026-05-02,completed,2.4,
+182,313,1,4,Routine Service,2025-04-02,2025-04-04,completed,2.3,
+183,144,3,23,Inspection,2026-01-02,2026-01-03,completed,1.4,
+184,339,4,34,Routine Service,2025-01-07,2025-01-09,completed,3.4,
+185,220,4,35,Inspection,2026-10-26,2026-10-29,completed,1.2,Warning light cleared after repair
+186,365,2,16,Routine Service,2026-12-24,,scheduled,,Replaced as per schedule
+187,155,4,35,Engine Repair,2025-06-11,2025-06-14,completed,9.8,
+188,46,4,32,Routine Service,2025-06-03,2025-06-03,completed,2.3,"Parts delayed, job extended"
+189,478,4,32,Electrical Diagnostics,2026-10-11,2026-10-14,completed,4.0,
+190,380,1,2,Brake Repair,2026-07-30,2026-08-01,completed,3.9,
+191,303,4,35,Brake Repair,2025-11-13,2025-11-14,completed,3.8,Warning light cleared after repair
+192,276,1,4,Engine Repair,2025-08-02,2025-08-02,completed,11.2,Customer reports unusual noise
+193,294,4,35,Oil Change,2025-10-15,2025-10-15,completed,1.5,
+194,373,4,37,Oil Change,2025-06-02,,overdue,,
+195,173,2,14,Oil Change,2026-01-25,2026-01-25,completed,0.8,
+196,166,2,12,Electrical Diagnostics,2026-12-17,2026-12-18,completed,3.3,
+197,53,4,33,Electrical Diagnostics,2026-01-10,,cancelled,,
+198,431,1,4,Routine Service,2026-04-20,2026-04-20,completed,3.5,
+199,155,4,37,Tyre Replacement,2026-01-09,2026-01-13,completed,1.5,Battery nearing end of life
+200,251,4,33,Tyre Replacement,2025-01-13,2025-01-17,completed,1.2,
+201,197,3,25,Oil Change,2025-10-22,2025-10-22,completed,0.6,
+202,419,4,35,Oil Change,2025-02-24,2025-02-24,completed,1.2,
+203,460,4,37,Routine Service,2025-06-23,2025-06-23,completed,2.1,Warning light cleared after repair
+204,44,2,14,Inspection,2026-07-01,2026-07-05,completed,1.2,Customer reports unusual noise
+205,485,4,34,Inspection,2026-10-26,2026-10-26,completed,1.0,
+206,467,1,6,Inspection,2026-05-27,2026-05-27,completed,1.3,Warning light cleared after repair
+207,73,4,33,Oil Change,2026-08-29,2026-08-29,completed,0.8,
+208,43,3,27,Inspection,2025-05-16,2025-05-16,completed,1.2,
+209,357,3,26,Tyre Replacement,2026-10-25,2026-10-25,completed,0.7,
+210,139,1,6,Routine Service,2026-02-10,2026-02-11,completed,2.2,
+211,497,4,32,Routine Service,2025-06-18,2025-06-20,completed,2.7,
+212,359,1,4,Brake Repair,2026-09-04,2026-09-04,completed,2.3,
+213,452,2,13,Engine Repair,2025-09-12,2025-09-12,completed,5.9,Minor oil leak noted
+214,348,3,23,Tyre Replacement,2026-03-15,,overdue,,
+215,258,4,36,Routine Service,2026-12-26,,scheduled,,
+216,157,1,4,Tyre Replacement,2026-02-10,2026-02-12,completed,1.5,Warning light cleared after repair
+217,30,1,5,Routine Service,2024-12-31,,cancelled,,
+218,261,1,5,Inspection,2026-06-01,2026-06-02,completed,1.0,Customer reports unusual noise
+219,316,4,32,Routine Service,2026-12-22,,scheduled,,
+220,177,3,26,Routine Service,2026-11-21,2026-11-22,completed,3.4,
+221,264,1,5,Oil Change,2026-01-13,2026-01-17,completed,0.8,
+222,248,1,7,Routine Service,2026-09-28,2026-09-28,completed,2.1,
+223,435,1,6,Oil Change,2026-04-06,2026-04-06,completed,0.5,
+224,221,1,6,Oil Change,2025-05-27,2025-05-30,completed,0.5,
+225,220,2,14,Inspection,2025-04-11,,overdue,,
+226,225,1,5,Routine Service,2024-12-26,2024-12-28,completed,1.9,Customer reports unusual noise
+227,462,3,25,Routine Service,2026-11-02,,overdue,,Battery nearing end of life
+228,282,3,23,Brake Repair,2025-11-18,2025-11-19,completed,2.5,
+229,7,1,7,Electrical Diagnostics,2025-12-06,2025-12-06,completed,1.0,
+230,374,1,2,Oil Change,2025-09-16,,overdue,,Minor oil leak noted
+231,102,3,22,Oil Change,2026-12-08,,overdue,,
+232,97,2,17,Inspection,2025-05-22,2025-05-22,completed,0.5,
+233,476,1,3,Routine Service,2025-03-24,2025-03-24,completed,2.5,
+234,32,3,24,Brake Repair,2025-04-12,2025-04-12,completed,2.4,
+235,382,1,4,Oil Change,2026-09-03,2026-09-03,completed,1.4,
+236,170,4,37,Oil Change,2026-08-16,2026-08-16,completed,1.2,Minor oil leak noted
+237,323,1,6,Engine Repair,2026-10-22,2026-10-22,completed,9.3,Recommend tyre rotation
+238,79,1,6,Routine Service,2026-12-19,2026-12-21,completed,3.2,
+239,215,4,32,Brake Repair,2025-06-09,2025-06-10,completed,1.8,Customer reports unusual noise
+240,446,1,5,Brake Repair,2026-05-26,2026-05-27,completed,2.5,Advised customer on next service
+241,112,1,6,Electrical Diagnostics,2026-04-01,2026-04-02,completed,2.0,
+242,24,1,7,Brake Repair,2025-05-21,,cancelled,,Advised customer on next service
+243,139,1,3,Inspection,2025-07-24,2025-07-24,completed,0.8,
+244,189,4,36,Oil Change,2025-09-17,2025-09-17,completed,1.1,
+245,113,1,4,Electrical Diagnostics,2025-01-06,2025-01-10,completed,4.1,
+246,485,4,37,Tyre Replacement,2026-08-31,2026-09-02,completed,0.8,Minor oil leak noted
+247,223,4,32,Oil Change,2026-05-12,2026-05-12,completed,1.4,Battery nearing end of life
+248,454,1,6,Routine Service,2025-07-01,2025-07-01,completed,2.0,
+249,11,1,7,Routine Service,2025-02-03,2025-02-04,completed,2.0,
+250,278,1,7,Electrical Diagnostics,2025-03-18,2025-03-18,completed,3.3,
+251,125,3,27,Routine Service,2026-06-30,2026-07-02,completed,1.7,Minor oil leak noted
+252,219,1,4,Oil Change,2025-08-09,2025-08-10,completed,1.2,
+253,57,4,34,Routine Service,2025-12-21,2025-12-21,completed,2.2,
+254,78,2,16,Routine Service,2025-06-24,2025-06-24,completed,2.8,
+255,478,4,32,Routine Service,2024-12-23,2024-12-27,completed,3.1,Advised customer on next service
+256,75,4,33,Routine Service,2026-01-19,2026-01-19,completed,2.5,
+257,276,2,13,Brake Repair,2026-01-18,2026-01-19,completed,2.8,
+258,105,1,6,Inspection,2026-04-20,,cancelled,,
+259,31,1,3,Inspection,2025-10-18,2025-10-20,completed,1.1,
+260,216,4,32,Routine Service,2025-05-11,2025-05-12,completed,1.8,
+261,16,1,3,Routine Service,2025-03-09,2025-03-11,completed,2.3,
+262,401,1,2,Tyre Replacement,2025-05-29,2025-05-30,completed,1.4,Advised customer on next service
+263,349,2,17,Inspection,2025-09-11,2025-09-11,completed,1.2,
+264,81,1,5,Routine Service,2025-04-28,2025-04-28,completed,1.6,
+265,161,2,15,Tyre Replacement,2025-06-07,2025-06-07,completed,1.1,Replaced as per schedule
+266,399,1,4,Hydraulic Repair,2025-06-05,2025-06-05,completed,5.6,
+267,44,2,16,Inspection,2026-04-30,2026-04-30,completed,1.4,Recommend tyre rotation
+268,385,1,3,Routine Service,2025-11-08,2025-11-09,completed,3.4,
+269,460,1,3,Electrical Diagnostics,2025-01-14,2025-01-14,completed,3.3,
+270,48,1,3,Inspection,2026-11-18,,overdue,,
+271,83,2,17,Inspection,2026-09-05,2026-09-08,completed,0.8,
+272,174,3,25,Routine Service,2025-01-30,2025-01-31,completed,2.3,Replaced as per schedule
+273,74,1,2,Electrical Diagnostics,2026-05-15,2026-05-15,completed,4.7,"Parts delayed, job extended"
+274,243,3,25,Inspection,2026-10-17,2026-10-20,completed,1.5,
+275,187,2,16,Engine Repair,2026-11-17,2026-11-17,completed,14.1,
+276,450,3,26,Inspection,2026-10-11,2026-10-12,completed,1.2,
+277,80,1,3,Engine Repair,2026-07-27,2026-07-27,completed,8.7,
+278,240,4,35,Tyre Replacement,2025-04-11,2025-04-12,completed,1.9,
+279,109,2,14,Engine Repair,2026-03-31,2026-03-31,completed,9.6,
+280,405,2,12,Oil Change,2025-07-25,2025-07-28,completed,1.2,Advised customer on next service
+281,141,1,7,Oil Change,2026-03-28,2026-03-28,completed,1.2,Customer reports unusual noise
+282,494,1,4,Electrical Diagnostics,2026-02-23,2026-02-23,completed,4.1,
+283,40,2,13,Engine Repair,2025-11-17,2025-11-19,completed,12.8,
+284,59,3,24,Hydraulic Repair,2026-06-07,2026-06-11,completed,7.7,
+285,357,1,5,Brake Repair,2025-07-30,2025-08-02,completed,3.9,
+286,9,1,2,Routine Service,2026-12-07,2026-12-11,completed,2.3,
+287,284,2,15,Electrical Diagnostics,2025-10-08,2025-10-09,completed,2.7,Replaced as per schedule
+288,333,4,32,Routine Service,2026-05-13,2026-05-14,completed,2.6,
+289,109,2,15,Routine Service,2025-04-17,2025-04-17,completed,1.7,
+290,451,1,5,Tyre Replacement,2026-11-10,2026-11-13,completed,1.1,Advised customer on next service
+291,124,1,6,Brake Repair,2026-10-11,2026-10-11,completed,3.8,
+292,364,2,17,Engine Repair,2026-08-03,2026-08-05,completed,11.5,Advised customer on next service
+293,395,1,7,Brake Repair,2026-06-30,2026-06-30,completed,2.5,
+294,96,4,34,Routine Service,2025-07-07,2025-07-07,completed,3.1,
+295,327,4,32,Inspection,2026-04-05,2026-04-05,completed,0.6,Advised customer on next service
+296,48,4,33,Routine Service,2026-01-25,2026-01-26,completed,2.3,
+297,215,1,5,Oil Change,2025-06-03,2025-06-03,completed,0.7,
+298,178,3,26,Oil Change,2024-12-26,2024-12-27,completed,1.4,Customer reports unusual noise
+299,390,4,32,Routine Service,2025-07-31,2025-07-31,completed,1.7,
+300,179,3,25,Electrical Diagnostics,2026-05-12,2026-05-15,completed,4.7,Warning light cleared after repair
+301,407,3,25,Routine Service,2026-03-22,2026-03-23,completed,3.1,
+302,86,4,34,Inspection,2026-08-13,2026-08-14,completed,1.4,
+303,272,1,3,Oil Change,2025-11-16,2025-11-16,completed,0.7,Recommend tyre rotation
+304,6,1,6,Electrical Diagnostics,2025-11-15,2025-11-15,completed,2.5,
+305,312,4,37,Inspection,2025-03-07,2025-03-08,completed,1.2,
+306,417,1,5,Oil Change,2026-05-15,2026-05-15,completed,0.6,
+307,10,4,32,Tyre Replacement,2026-04-07,2026-04-09,completed,1.1,
+308,9,1,5,Routine Service,2026-12-31,,scheduled,,
+309,178,2,14,Oil Change,2026-05-10,2026-05-10,completed,1.2,
+310,53,1,2,Routine Service,2025-05-12,2025-05-12,completed,2.9,
+311,418,4,37,Inspection,2025-02-12,2025-02-13,completed,0.6,
+312,39,3,25,Routine Service,2025-09-23,2025-09-26,completed,2.7,Recommend tyre rotation
+313,343,2,16,Routine Service,2026-04-24,2026-04-28,completed,2.1,
+314,43,4,33,Oil Change,2026-10-27,2026-10-29,completed,1.2,Battery nearing end of life
+315,344,4,33,Routine Service,2026-05-04,2026-05-04,completed,2.7,
+316,113,1,5,Inspection,2026-09-17,2026-09-18,completed,0.7,Advised customer on next service
+317,352,4,37,Oil Change,2025-04-04,2025-04-06,completed,1.2,Battery nearing end of life
+318,272,1,6,Oil Change,2025-03-17,2025-03-17,completed,0.9,
+319,333,4,33,Oil Change,2025-10-18,2025-10-18,completed,0.8,
+320,295,1,2,Routine Service,2025-09-29,2025-09-30,completed,2.9,
+321,422,1,3,Inspection,2025-06-14,2025-06-14,completed,0.8,
+322,376,1,7,Routine Service,2026-09-19,2026-09-19,completed,3.3,Recommend tyre rotation
+323,171,1,2,Inspection,2026-11-03,2026-11-03,completed,0.7,Replaced as per schedule
+324,88,4,36,Tyre Replacement,2025-12-16,,cancelled,,
+325,251,2,12,Inspection,2025-01-07,2025-01-11,completed,1.3,
+326,86,3,22,Electrical Diagnostics,2025-10-28,2025-10-28,completed,3.0,
+327,424,3,26,Oil Change,2026-10-31,2026-11-03,completed,1.1,Customer reports unusual noise
+328,183,1,7,Brake Repair,2026-12-03,,cancelled,,
+329,382,4,35,Routine Service,2026-10-06,2026-10-06,completed,2.8,
+330,484,1,2,Inspection,2026-08-06,2026-08-06,completed,1.1,
+331,233,3,24,Brake Repair,2025-10-12,2025-10-12,completed,3.8,Advised customer on next service
+332,34,1,2,Engine Repair,2025-07-31,2025-07-31,completed,4.6,
+333,450,4,37,Routine Service,2026-07-18,2026-07-18,completed,2.0,
+334,113,4,33,Routine Service,2026-11-15,2026-11-15,completed,3.4,"Parts delayed, job extended"
+335,449,2,17,Oil Change,2025-07-13,2025-07-13,completed,0.7,
+336,50,2,14,Routine Service,2026-05-20,2026-05-21,completed,2.4,
+337,315,3,26,Inspection,2026-05-29,2026-05-30,completed,1.4,
+338,28,1,5,Electrical Diagnostics,2026-11-07,2026-11-09,completed,4.5,
+339,139,3,24,Engine Repair,2026-08-21,2026-08-21,completed,9.8,
+340,300,3,22,Tyre Replacement,2026-12-09,2026-12-09,completed,1.6,
+341,369,1,5,Inspection,2026-09-20,2026-09-20,completed,0.5,
+342,62,1,2,Brake Repair,2026-04-20,2026-04-20,completed,2.5,
+343,421,2,17,Tyre Replacement,2026-09-13,2026-09-13,completed,0.5,Warning light cleared after repair
+344,246,3,26,Routine Service,2026-05-09,2026-05-09,completed,2.3,
+345,200,1,7,Routine Service,2026-10-18,2026-10-19,completed,1.6,
+346,184,4,33,Brake Repair,2025-12-13,2025-12-13,completed,2.8,Advised customer on next service
+347,402,1,5,Electrical Diagnostics,2025-02-28,2025-03-01,completed,2.5,
+348,270,3,26,Routine Service,2026-08-07,2026-08-08,completed,2.3,Advised customer on next service
+349,166,4,37,Electrical Diagnostics,2025-08-20,2025-08-22,completed,3.9,
+350,227,3,22,Electrical Diagnostics,2025-06-17,2025-06-18,completed,2.5,
+351,348,1,3,Routine Service,2026-03-10,2026-03-12,completed,1.9,
+352,415,1,5,Routine Service,2026-07-25,2026-07-25,completed,1.9,
+353,461,1,2,Brake Repair,2026-03-15,2026-03-15,completed,1.7,"Parts delayed, job extended"
+354,119,2,12,Routine Service,2025-08-07,2025-08-07,completed,3.2,
+355,124,4,36,Engine Repair,2025-11-05,2025-11-05,completed,12.4,Battery nearing end of life
+356,103,3,23,Routine Service,2025-07-18,2025-07-19,completed,3.3,
+357,38,2,16,Engine Repair,2026-12-10,,overdue,,
+358,178,4,36,Inspection,2027-01-17,,scheduled,,Battery nearing end of life
+359,485,3,22,Routine Service,2025-01-26,2025-01-26,completed,2.2,
+360,274,1,7,Electrical Diagnostics,2027-01-15,,cancelled,,
+361,199,3,25,Engine Repair,2026-12-09,2026-12-09,completed,9.3,
+362,119,1,5,Routine Service,2026-06-23,2026-06-27,completed,1.5,
+363,65,1,4,Oil Change,2025-12-14,2025-12-16,completed,1.5,Minor oil leak noted
+364,417,4,33,Oil Change,2026-03-20,2026-03-23,completed,1.3,Warning light cleared after repair
+365,462,4,35,Oil Change,2025-10-03,2025-10-06,completed,1.3,
+366,19,3,27,Inspection,2026-03-30,,cancelled,,Customer reports unusual noise
+367,139,1,2,Routine Service,2025-02-20,2025-02-21,completed,2.5,
+368,273,1,6,Routine Service,2025-12-12,2025-12-15,completed,3.0,
+369,223,3,27,Inspection,2025-02-17,2025-02-17,completed,1.5,
+370,148,4,35,Engine Repair,2026-02-28,2026-02-28,completed,10.2,Minor oil leak noted
+371,128,1,6,Engine Repair,2026-01-29,2026-01-29,completed,7.2,Customer reports unusual noise
+372,339,1,3,Oil Change,2026-03-20,2026-03-20,completed,1.0,
+373,283,1,3,Routine Service,2025-09-11,2025-09-11,completed,3.2,Advised customer on next service
+374,336,3,25,Routine Service,2026-08-06,2026-08-06,completed,2.0,
+375,308,1,6,Routine Service,2026-03-20,2026-03-20,completed,1.9,
+376,172,4,34,Inspection,2026-04-16,,cancelled,,Customer reports unusual noise
+377,83,1,3,Oil Change,2026-08-18,2026-08-19,completed,1.3,
+378,77,4,32,Oil Change,2025-03-10,,cancelled,,
+379,290,2,16,Brake Repair,2027-01-11,,scheduled,,
+380,434,3,26,Inspection,2026-04-18,2026-04-18,completed,0.8,"Parts delayed, job extended"
+381,467,1,4,Routine Service,2025-08-14,2025-08-15,completed,1.7,Minor oil leak noted
+382,335,1,5,Oil Change,2025-08-13,2025-08-15,completed,0.6,
+383,42,2,13,Oil Change,2026-08-02,2026-08-04,completed,0.7,Battery nearing end of life
+384,215,2,15,Routine Service,2027-01-20,,scheduled,,
+385,427,3,22,Oil Change,2025-05-05,2025-05-05,completed,0.9,
+386,151,4,34,Routine Service,2026-08-18,2026-08-18,completed,2.9,Recommend tyre rotation
+387,94,2,16,Electrical Diagnostics,2025-03-16,2025-03-16,completed,3.4,
+388,484,1,5,Electrical Diagnostics,2025-12-05,2025-12-05,completed,3.1,
+389,108,1,6,Oil Change,2025-11-07,2025-11-07,completed,0.6,Battery nearing end of life
+390,386,1,4,Routine Service,2025-05-14,2025-05-14,completed,2.5,Customer reports unusual noise
+391,105,4,35,Routine Service,2027-01-09,,scheduled,,Battery nearing end of life
+392,152,3,22,Inspection,2026-03-21,2026-03-21,completed,0.6,"Parts delayed, job extended"
+393,375,4,32,Tyre Replacement,2025-08-05,2025-08-05,completed,1.3,Replaced as per schedule
+394,98,3,27,Engine Repair,2025-01-26,,cancelled,,
+395,126,1,3,Routine Service,2026-11-10,2026-11-10,completed,2.5,Battery nearing end of life
+396,110,1,6,Routine Service,2026-09-07,2026-09-07,completed,2.3,Minor oil leak noted
+397,489,1,3,Routine Service,2025-10-16,2025-10-16,completed,2.8,
+398,127,1,5,Tyre Replacement,2025-11-12,2025-11-12,completed,1.1,Battery nearing end of life
+399,456,2,16,Inspection,2025-11-16,2025-11-16,completed,0.9,
+400,205,1,5,Routine Service,2027-01-05,,scheduled,,
+401,24,2,16,Oil Change,2025-06-09,2025-06-10,completed,0.6,
+402,411,3,24,Oil Change,2025-12-17,2025-12-17,completed,1.2,
+403,118,1,4,Routine Service,2025-11-25,2025-11-25,completed,2.0,Customer reports unusual noise
+404,406,1,4,Oil Change,2025-01-14,2025-01-15,completed,0.7,Replaced as per schedule
+405,361,2,12,Electrical Diagnostics,2027-01-20,,scheduled,,
+406,78,2,15,Routine Service,2025-07-07,2025-07-09,completed,3.1,
+407,235,1,7,Routine Service,2026-08-03,2026-08-03,completed,1.7,
+408,9,3,24,Inspection,2026-07-03,2026-07-03,completed,1.1,Warning light cleared after repair
+409,229,2,17,Oil Change,2025-11-04,2025-11-06,completed,1.5,Advised customer on next service
+410,73,4,36,Oil Change,2026-12-31,,scheduled,,
+411,31,1,4,Electrical Diagnostics,2027-01-18,,scheduled,,Recommend tyre rotation
+412,353,2,12,Brake Repair,2025-09-21,2025-09-22,completed,3.5,
+413,285,4,32,Inspection,2025-04-07,2025-04-07,completed,0.6,Replaced as per schedule
+414,86,4,32,Routine Service,2025-01-29,2025-01-29,completed,2.8,
+415,152,4,37,Routine Service,2026-11-13,2026-11-13,completed,3.3,
+416,105,4,34,Engine Repair,2026-06-05,2026-06-05,completed,6.5,
+417,6,1,5,Oil Change,2025-02-27,,overdue,,Warning light cleared after repair
+418,103,2,14,Engine Repair,2025-03-27,2025-03-27,completed,5.9,
+419,141,4,35,Routine Service,2026-08-11,2026-08-11,completed,3.0,
+420,375,1,6,Routine Service,2025-04-04,2025-04-04,completed,2.8,
+421,111,4,33,Routine Service,2025-05-16,2025-05-18,completed,2.1,
+422,414,3,24,Oil Change,2025-10-26,2025-10-26,completed,1.1,
+423,432,1,7,Routine Service,2025-10-01,2025-10-03,completed,2.6,
+424,13,4,37,Engine Repair,2025-12-10,2025-12-10,completed,10.7,
+425,6,1,3,Routine Service,2024-12-26,2024-12-26,completed,3.3,
+426,18,3,25,Tyre Replacement,2025-02-03,,overdue,,
+427,141,4,32,Electrical Diagnostics,2026-12-26,,scheduled,,
+428,324,1,7,Oil Change,2026-10-15,2026-10-17,completed,0.5,Advised customer on next service
+429,29,3,24,Oil Change,2025-03-30,2025-03-30,completed,1.4,
+430,435,4,33,Inspection,2026-08-13,2026-08-13,completed,0.5,
+431,214,3,22,Engine Repair,2025-07-06,2025-07-06,completed,12.7,Battery nearing end of life
+432,102,2,17,Tyre Replacement,2024-12-24,2024-12-24,completed,0.7,
+433,46,1,7,Routine Service,2025-03-19,2025-03-19,completed,3.4,
+434,192,4,33,Oil Change,2025-11-01,2025-11-02,completed,1.4,Advised customer on next service
+435,290,1,3,Oil Change,2025-09-26,2025-09-26,completed,0.8,
+436,396,2,17,Tyre Replacement,2026-11-24,,overdue,,Minor oil leak noted
+437,80,1,7,Brake Repair,2026-03-10,2026-03-12,completed,3.5,"Parts delayed, job extended"
+438,133,1,2,Routine Service,2026-06-03,2026-06-03,completed,1.8,
+439,54,4,32,Tyre Replacement,2025-06-01,2025-06-01,completed,1.5,Recommend tyre rotation
+440,415,2,17,Tyre Replacement,2026-03-11,2026-03-11,completed,0.9,
+441,56,3,26,Oil Change,2026-02-04,2026-02-04,completed,0.7,
+442,171,1,2,Electrical Diagnostics,2025-11-02,2025-11-02,completed,2.4,
+443,95,1,2,Routine Service,2027-01-01,,scheduled,,
+444,433,1,3,Electrical Diagnostics,2025-12-08,2025-12-08,completed,2.6,Battery nearing end of life
+445,205,4,37,Engine Repair,2027-01-07,,scheduled,,
+446,274,2,17,Routine Service,2026-08-13,2026-08-15,completed,1.9,Recommend tyre rotation
+447,331,2,12,Routine Service,2025-07-25,2025-07-25,completed,2.3,Advised customer on next service
+448,92,3,22,Routine Service,2026-04-11,2026-04-11,completed,3.0,
+449,233,3,27,Routine Service,2026-02-05,2026-02-05,completed,2.3,
+450,258,2,14,Oil Change,2026-06-21,,cancelled,,Advised customer on next service
+451,218,1,7,Brake Repair,2025-03-12,2025-03-12,completed,3.8,
+452,223,1,2,Routine Service,2026-05-06,2026-05-06,completed,2.7,
+453,214,1,7,Routine Service,2025-01-26,2025-01-26,completed,1.6,
+454,65,3,25,Electrical Diagnostics,2025-09-28,2025-09-28,completed,3.5,
+455,327,1,6,Engine Repair,2027-01-02,,scheduled,,
+456,384,2,13,Oil Change,2025-09-10,2025-09-11,completed,0.6,
+457,134,3,26,Inspection,2025-08-27,2025-08-27,completed,1.1,Minor oil leak noted
+458,141,3,24,Engine Repair,2026-05-18,2026-05-19,completed,14.9,
+459,67,2,17,Routine Service,2025-11-11,2025-11-11,completed,2.9,"Parts delayed, job extended"
+460,7,1,5,Oil Change,2025-05-25,2025-05-26,completed,0.7,
+461,177,3,26,Routine Service,2026-01-03,2026-01-04,completed,2.4,
+462,181,2,12,Oil Change,2025-10-07,2025-10-07,completed,0.7,
+463,203,4,36,Routine Service,2025-10-13,2025-10-13,completed,3.1,
+464,395,1,7,Oil Change,2026-09-30,2026-09-30,completed,1.0,
+465,2,1,5,Brake Repair,2026-10-23,2026-10-26,completed,2.5,
+466,318,1,6,Brake Repair,2027-01-09,,scheduled,,Warning light cleared after repair
+467,86,2,12,Brake Repair,2026-01-04,2026-01-05,completed,3.5,
+468,448,2,17,Routine Service,2025-07-13,2025-07-13,completed,3.3,Battery nearing end of life
+469,412,1,3,Tyre Replacement,2025-08-28,2025-09-01,completed,0.5,Minor oil leak noted
+470,398,4,37,Tyre Replacement,2025-01-14,2025-01-16,completed,0.6,
+471,367,3,25,Inspection,2026-03-04,2026-03-04,completed,1.3,
+472,297,1,3,Electrical Diagnostics,2025-12-31,2025-12-31,completed,4.7,
+473,356,4,35,Routine Service,2025-08-28,2025-08-28,completed,2.9,
+474,148,4,36,Routine Service,2025-12-27,2025-12-27,completed,2.9,
+475,66,1,5,Routine Service,2025-09-10,2025-09-10,completed,1.9,
+476,370,4,36,Oil Change,2026-02-09,2026-02-12,completed,1.5,
+477,446,1,5,Brake Repair,2025-01-04,2025-01-04,completed,2.1,Advised customer on next service
+478,292,4,37,Inspection,2026-06-10,2026-06-11,completed,0.9,Replaced as per schedule
+479,488,1,6,Oil Change,2026-06-21,2026-06-21,completed,0.6,
+480,440,3,25,Routine Service,2025-06-20,2025-06-21,completed,2.6,Warning light cleared after repair
+481,156,1,6,Routine Service,2026-08-08,2026-08-08,completed,3.3,Replaced as per schedule
+482,244,2,13,Routine Service,2026-08-25,2026-08-25,completed,2.7,
+483,100,3,25,Brake Repair,2024-12-21,2024-12-21,completed,2.2,
+484,445,1,7,Brake Repair,2026-07-18,2026-07-19,completed,1.8,
+485,241,1,5,Brake Repair,2026-11-10,2026-11-13,completed,2.6,
+486,158,1,6,Brake Repair,2026-04-18,2026-04-18,completed,3.0,
+487,403,1,7,Routine Service,2025-05-30,2025-05-30,completed,2.4,
+488,171,4,34,Electrical Diagnostics,2026-03-26,2026-03-26,completed,4.1,Minor oil leak noted
+489,331,4,34,Engine Repair,2025-01-09,2025-01-09,completed,11.9,Recommend tyre rotation
+490,405,2,17,Oil Change,2025-07-13,2025-07-14,completed,0.9,Replaced as per schedule
+491,483,2,12,Engine Repair,2026-10-27,2026-10-30,completed,12.5,Minor oil leak noted
+492,328,2,15,Oil Change,2025-10-08,2025-10-08,completed,1.2,
+493,126,2,17,Oil Change,2025-09-13,2025-09-15,completed,1.2,Replaced as per schedule
+494,117,1,7,Oil Change,2026-12-11,2026-12-12,completed,1.4,Minor oil leak noted
+495,290,1,6,Oil Change,2025-11-20,2025-11-20,completed,1.1,
+496,499,1,3,Brake Repair,2026-05-30,2026-05-30,completed,3.8,
+497,232,4,33,Inspection,2026-10-18,2026-10-18,completed,1.1,
+498,400,4,35,Tyre Replacement,2025-01-11,2025-01-11,completed,1.4,
+499,219,4,36,Routine Service,2026-11-11,,overdue,,
+500,335,3,26,Tyre Replacement,2025-12-19,2025-12-20,completed,1.4,Advised customer on next service
+501,274,4,33,Electrical Diagnostics,2026-06-27,2026-06-27,completed,4.5,
+502,139,4,34,Routine Service,2025-01-17,2025-01-19,completed,2.4,
+503,102,1,2,Routine Service,2025-03-26,,cancelled,,
+504,297,1,3,Electrical Diagnostics,2025-04-23,,cancelled,,
+505,184,1,3,Electrical Diagnostics,2025-07-24,,overdue,,
+506,185,2,15,Oil Change,2025-01-06,2025-01-08,completed,0.9,
+507,118,1,7,Inspection,2026-01-24,2026-01-24,completed,1.5,
+508,460,1,3,Oil Change,2025-06-20,2025-06-20,completed,0.7,
+509,411,3,24,Routine Service,2026-01-05,2026-01-07,completed,2.3,Advised customer on next service
+510,255,2,14,Routine Service,2025-09-18,2025-09-18,completed,1.6,Battery nearing end of life
+511,24,3,27,Brake Repair,2026-06-11,2026-06-11,completed,2.4,Minor oil leak noted
+512,238,4,36,Inspection,2026-03-16,2026-03-17,completed,1.1,
+513,241,1,4,Inspection,2026-10-24,2026-10-27,completed,1.2,Battery nearing end of life
+514,384,2,13,Engine Repair,2025-08-02,2025-08-04,completed,5.7,
+515,145,1,3,Inspection,2025-09-03,2025-09-04,completed,0.8,
+516,343,2,14,Brake Repair,2025-05-04,2025-05-04,completed,1.9,
+517,25,4,32,Hydraulic Repair,2025-05-16,2025-05-18,completed,3.4,
+518,248,1,6,Engine Repair,2026-02-09,2026-02-09,completed,11.5,
+519,336,4,34,Engine Repair,2025-06-29,2025-07-01,completed,9.8,
+520,391,1,4,Brake Repair,2026-03-02,2026-03-06,completed,1.8,Battery nearing end of life
+521,365,4,34,Routine Service,2026-03-29,2026-04-02,completed,1.7,
+522,431,3,23,Tyre Replacement,2027-01-11,,scheduled,,
+523,400,4,36,Routine Service,2025-02-07,2025-02-07,completed,2.0,
+524,85,4,33,Tyre Replacement,2026-12-24,,scheduled,,
+525,313,1,2,Oil Change,2026-02-04,2026-02-07,completed,1.5,
+526,343,4,36,Oil Change,2026-08-21,,cancelled,,Minor oil leak noted
+527,72,4,33,Routine Service,2026-01-25,2026-01-26,completed,2.3,Recommend tyre rotation
+528,72,1,7,Inspection,2026-08-12,,cancelled,,Battery nearing end of life
+529,73,3,22,Tyre Replacement,2026-10-04,2026-10-04,completed,0.7,
+530,79,4,37,Routine Service,2025-12-05,2025-12-08,completed,1.6,
+531,355,2,14,Engine Repair,2025-08-08,2025-08-08,completed,12.8,
+532,30,4,34,Tyre Replacement,2027-01-01,,scheduled,,
+533,328,2,14,Brake Repair,2025-12-21,2025-12-21,completed,3.5,Battery nearing end of life
+534,54,4,35,Inspection,2026-07-18,2026-07-18,completed,1.1,
+535,342,3,26,Oil Change,2026-10-10,,cancelled,,
+536,61,1,6,Inspection,2026-11-09,,overdue,,
+537,418,3,24,Oil Change,2026-10-14,2026-10-16,completed,1.1,
+538,51,2,12,Routine Service,2027-01-06,,scheduled,,
+539,184,1,3,Engine Repair,2025-09-30,2025-09-30,completed,9.5,
+540,332,2,14,Oil Change,2025-06-15,2025-06-17,completed,0.8,
+541,47,1,5,Tyre Replacement,2026-10-06,2026-10-06,completed,0.9,
+542,9,2,16,Routine Service,2026-12-08,2026-12-08,completed,2.6,Replaced as per schedule
+543,437,3,26,Routine Service,2025-12-18,2025-12-21,completed,1.7,
+544,423,2,17,Routine Service,2025-09-27,2025-09-27,completed,2.9,Warning light cleared after repair
+545,430,2,16,Oil Change,2025-07-05,2025-07-07,completed,1.1,
+546,491,1,7,Tyre Replacement,2025-08-30,2025-08-30,completed,0.6,
+547,331,4,33,Inspection,2026-04-11,2026-04-13,completed,1.0,
+548,303,4,33,Oil Change,2025-01-12,2025-01-12,completed,0.6,
+549,142,4,37,Brake Repair,2025-01-18,2025-01-18,completed,3.3,
+550,120,4,35,Oil Change,2025-05-17,2025-05-21,completed,1.1,
+551,62,1,2,Electrical Diagnostics,2026-06-16,2026-06-16,completed,1.8,
+552,374,1,5,Routine Service,2026-07-31,2026-08-01,completed,3.1,
+553,221,2,13,Inspection,2025-09-13,2025-09-13,completed,1.5,
+554,174,1,4,Oil Change,2025-01-10,2025-01-10,completed,1.1,
+555,494,1,4,Inspection,2026-01-18,2026-01-20,completed,1.1,
+556,36,1,6,Inspection,2026-05-15,2026-05-15,completed,0.8,
+557,468,1,3,Routine Service,2026-03-17,2026-03-19,completed,1.9,Battery nearing end of life
+558,479,4,32,Oil Change,2025-11-05,2025-11-05,completed,1.2,
+559,80,4,35,Inspection,2026-10-26,2026-10-26,completed,0.9,Replaced as per schedule
+560,174,1,5,Routine Service,2025-07-01,2025-07-01,completed,1.6,
+561,289,2,15,Brake Repair,2026-07-03,2026-07-03,completed,1.8,
+562,252,1,6,Routine Service,2026-04-30,2026-04-30,completed,3.5,
+563,97,1,6,Inspection,2026-07-28,2026-07-29,completed,1.2,
+564,25,1,4,Inspection,2026-06-24,2026-06-26,completed,1.4,
+565,269,2,17,Engine Repair,2026-12-06,2026-12-06,completed,9.5,Warning light cleared after repair
+566,328,1,5,Tyre Replacement,2025-07-19,2025-07-19,completed,0.9,
+567,80,1,7,Routine Service,2025-09-11,2025-09-11,completed,2.6,
+568,422,1,3,Oil Change,2026-05-04,2026-05-04,completed,1.2,Battery nearing end of life
+569,60,3,22,Routine Service,2025-06-26,2025-06-26,completed,3.0,
+570,487,4,33,Routine Service,2025-04-30,2025-04-30,completed,2.5,Customer reports unusual noise
+571,379,2,12,Routine Service,2026-10-30,2026-10-31,completed,1.9,Recommend tyre rotation
+572,486,4,34,Routine Service,2025-06-18,2025-06-18,completed,2.8,
+573,95,1,7,Electrical Diagnostics,2026-03-15,2026-03-15,completed,4.4,
+574,58,2,16,Tyre Replacement,2025-01-07,2025-01-07,completed,1.9,
+575,2,4,36,Brake Repair,2025-04-22,2025-04-23,completed,1.6,
+576,331,3,25,Oil Change,2026-03-26,2026-03-26,completed,1.0,Battery nearing end of life
+577,375,4,34,Routine Service,2025-06-03,2025-06-03,completed,3.1,Battery nearing end of life
+578,216,2,15,Inspection,2026-03-20,,cancelled,,
+579,173,1,7,Oil Change,2026-06-16,2026-06-16,completed,0.7,Recommend tyre rotation
+580,56,2,16,Brake Repair,2026-02-16,2026-02-16,completed,2.9,Minor oil leak noted
+581,140,3,23,Inspection,2026-10-08,2026-10-09,completed,0.7,
+582,240,3,25,Routine Service,2025-11-09,2025-11-10,completed,2.6,
+583,44,4,32,Routine Service,2025-11-25,2025-11-25,completed,3.3,Advised customer on next service
+584,466,4,35,Oil Change,2026-04-21,2026-04-21,completed,0.8,
+585,273,2,16,Inspection,2026-07-09,2026-07-10,completed,0.8,
+586,128,3,23,Inspection,2026-03-21,2026-03-21,completed,1.4,
+587,245,1,7,Routine Service,2025-12-27,2025-12-27,completed,1.9,
+588,320,1,3,Oil Change,2025-04-13,,overdue,,
+589,343,3,24,Routine Service,2026-12-19,,overdue,,
+590,182,3,22,Tyre Replacement,2026-09-18,2026-09-18,completed,0.8,
+591,251,1,7,Oil Change,2025-08-22,2025-08-22,completed,1.5,
+592,447,3,27,Inspection,2026-07-31,2026-07-31,completed,1.4,
+593,19,1,5,Tyre Replacement,2025-11-29,2025-11-29,completed,2.0,
+594,145,4,37,Routine Service,2025-03-17,2025-03-20,completed,3.2,
+595,125,1,3,Routine Service,2026-07-29,2026-07-30,completed,3.2,Customer reports unusual noise
+596,324,3,22,Inspection,2026-09-09,2026-09-10,completed,0.7,
+597,42,3,22,Routine Service,2024-12-24,2024-12-25,completed,1.9,
+598,362,1,7,Routine Service,2026-08-19,2026-08-19,completed,1.9,Advised customer on next service
+599,499,1,2,Routine Service,2025-07-01,2025-07-01,completed,3.5,"Parts delayed, job extended"
+600,272,4,37,Routine Service,2025-09-04,2025-09-04,completed,1.6,
+601,41,4,35,Tyre Replacement,2025-01-02,,cancelled,,
+602,164,4,34,Brake Repair,2026-12-05,,overdue,,
+603,34,3,24,Brake Repair,2026-03-27,2026-03-29,completed,2.4,
+604,181,4,34,Oil Change,2026-02-06,2026-02-08,completed,1.0,Minor oil leak noted
+605,8,4,33,Oil Change,2025-05-24,2025-05-24,completed,0.6,
+606,255,1,6,Oil Change,2025-10-01,2025-10-01,completed,1.2,
+607,35,3,26,Inspection,2025-10-13,2025-10-13,completed,1.0,Battery nearing end of life
+608,7,3,24,Inspection,2026-09-27,2026-09-28,completed,1.1,
+609,272,3,27,Routine Service,2025-05-01,2025-05-05,completed,1.6,
+610,285,3,27,Routine Service,2025-07-08,2025-07-12,completed,3.1,
+611,251,4,34,Brake Repair,2026-05-28,2026-05-28,completed,1.9,
+612,365,4,32,Routine Service,2026-04-20,2026-04-21,completed,2.2,
+613,103,3,26,Hydraulic Repair,2026-09-01,2026-09-02,completed,6.4,"Parts delayed, job extended"
+614,420,1,3,Engine Repair,2025-05-17,2025-05-17,completed,11.7,
+615,285,2,14,Routine Service,2025-04-10,2025-04-10,completed,1.9,
+616,27,2,14,Engine Repair,2025-05-15,2025-05-16,completed,10.6,
+617,145,3,22,Oil Change,2026-05-28,2026-05-29,completed,0.6,Replaced as per schedule
+618,482,1,4,Electrical Diagnostics,2025-12-21,2025-12-21,completed,4.0,
+619,329,3,26,Electrical Diagnostics,2025-03-22,2025-03-22,completed,1.5,
+620,27,3,25,Tyre Replacement,2025-02-02,2025-02-03,completed,1.9,
+621,388,1,6,Tyre Replacement,2025-10-13,2025-10-14,completed,1.5,
+622,19,2,12,Routine Service,2025-12-13,2025-12-13,completed,2.2,
+623,4,3,24,Inspection,2025-09-19,2025-09-19,completed,0.7,"Parts delayed, job extended"
+624,172,4,35,Routine Service,2025-04-22,2025-04-22,completed,2.4,
+625,103,3,24,Engine Repair,2026-11-27,,overdue,,
+626,419,2,17,Routine Service,2026-09-23,2026-09-25,completed,3.2,Customer reports unusual noise
+627,485,3,25,Electrical Diagnostics,2026-01-25,2026-01-25,completed,3.0,
+628,437,1,2,Routine Service,2025-09-27,2025-09-27,completed,2.3,
+629,331,2,14,Routine Service,2025-03-08,2025-03-09,completed,2.1,Replaced as per schedule
+630,382,3,25,Inspection,2025-06-17,2025-06-17,completed,0.7,
+631,297,1,2,Tyre Replacement,2026-12-10,2026-12-10,completed,1.5,Minor oil leak noted
+632,296,3,24,Inspection,2026-12-17,2026-12-17,completed,1.3,"Parts delayed, job extended"
+633,494,1,5,Engine Repair,2024-12-22,,overdue,,Minor oil leak noted
+634,287,2,13,Inspection,2026-12-23,,scheduled,,Recommend tyre rotation
+635,46,2,15,Electrical Diagnostics,2026-07-01,2026-07-02,completed,2.5,
+636,90,1,4,Brake Repair,2025-10-16,2025-10-17,completed,3.7,
+637,331,3,27,Oil Change,2025-06-07,2025-06-07,completed,1.4,
+638,426,4,36,Electrical Diagnostics,2025-05-12,,cancelled,,
+639,423,1,5,Tyre Replacement,2025-04-14,,overdue,,
+640,267,1,6,Routine Service,2026-11-01,,cancelled,,
+641,351,1,2,Electrical Diagnostics,2025-11-19,2025-11-20,completed,3.2,
+642,330,4,33,Oil Change,2026-12-24,,cancelled,,
+643,259,2,12,Engine Repair,2026-12-02,,cancelled,,Minor oil leak noted
+644,156,2,12,Engine Repair,2025-07-04,2025-07-04,completed,5.5,Replaced as per schedule
+645,487,4,37,Routine Service,2026-02-06,2026-02-06,completed,2.2,
+646,304,2,12,Routine Service,2026-05-16,2026-05-16,completed,2.9,
+647,14,4,32,Oil Change,2026-04-21,2026-04-21,completed,0.7,
+648,384,3,25,Oil Change,2025-01-25,2025-01-25,completed,1.2,
+649,36,2,17,Brake Repair,2026-07-22,2026-07-25,completed,3.1,Replaced as per schedule
+650,219,1,2,Routine Service,2025-07-12,2025-07-12,completed,2.3,
+651,115,3,25,Oil Change,2025-08-12,2025-08-14,completed,1.4,Advised customer on next service
+652,225,3,25,Brake Repair,2025-01-11,2025-01-13,completed,2.4,
+653,34,4,37,Routine Service,2025-12-22,2025-12-22,completed,2.0,
+654,293,1,7,Routine Service,2026-07-03,2026-07-03,completed,1.6,
+655,21,1,3,Routine Service,2026-12-09,2026-12-09,completed,2.5,"Parts delayed, job extended"
+656,164,4,33,Inspection,2025-07-02,2025-07-02,completed,0.7,Replaced as per schedule
+657,75,4,33,Electrical Diagnostics,2025-02-28,2025-03-04,completed,1.3,Minor oil leak noted
+658,446,1,3,Oil Change,2026-11-08,,overdue,,
+659,231,4,37,Tyre Replacement,2025-04-30,2025-05-03,completed,1.3,
+660,396,2,15,Routine Service,2025-02-26,2025-02-27,completed,3.1,
+661,202,3,24,Routine Service,2025-10-27,2025-10-28,completed,3.3,
+662,307,2,15,Electrical Diagnostics,2025-12-01,2025-12-01,completed,2.4,
+663,138,4,36,Inspection,2026-05-30,2026-06-02,completed,0.8,Warning light cleared after repair
+664,179,1,4,Inspection,2026-06-04,2026-06-04,completed,1.1,
+665,97,4,33,Electrical Diagnostics,2026-11-25,2026-11-26,completed,2.4,
+666,371,1,3,Electrical Diagnostics,2025-07-19,2025-07-20,completed,2.3,
+667,276,1,2,Oil Change,2025-09-05,2025-09-05,completed,1.1,
+668,476,4,36,Brake Repair,2026-08-10,2026-08-10,completed,2.6,Minor oil leak noted
+669,93,3,22,Routine Service,2025-02-01,2025-02-01,completed,2.6,Replaced as per schedule
+670,369,2,13,Routine Service,2025-08-03,2025-08-03,completed,2.0,
+671,163,1,5,Engine Repair,2025-07-17,2025-07-17,completed,5.9,
+672,114,3,23,Routine Service,2025-08-03,2025-08-03,completed,2.8,
+673,227,4,36,Routine Service,2026-01-14,2026-01-15,completed,1.9,
+674,430,1,3,Oil Change,2026-12-11,2026-12-13,completed,1.2,Minor oil leak noted
+675,141,1,3,Routine Service,2026-01-13,2026-01-13,completed,1.5,
+676,200,1,2,Oil Change,2026-05-07,2026-05-07,completed,0.9,
+677,87,2,16,Routine Service,2026-08-26,2026-08-26,completed,1.6,
+678,363,1,7,Inspection,2026-07-10,2026-07-10,completed,1.4,
+679,151,2,13,Routine Service,2025-08-12,2025-08-12,completed,1.6,
+680,401,4,37,Electrical Diagnostics,2025-06-19,2025-06-19,completed,2.7,Customer reports unusual noise
+681,396,4,33,Routine Service,2026-06-20,2026-06-20,completed,3.0,
+682,167,3,26,Engine Repair,2025-01-11,2025-01-13,completed,8.7,Battery nearing end of life
+683,294,2,15,Hydraulic Repair,2025-06-18,2025-06-19,completed,3.0,
+684,70,2,15,Routine Service,2026-11-14,,overdue,,
+685,372,2,17,Oil Change,2026-06-06,2026-06-07,completed,1.2,
+686,413,1,4,Routine Service,2025-10-22,2025-10-25,completed,2.3,Customer reports unusual noise
+687,385,4,37,Routine Service,2025-05-13,2025-05-13,completed,2.0,Warning light cleared after repair
+688,238,4,33,Routine Service,2025-05-19,2025-05-22,completed,2.1,Battery nearing end of life
+689,21,4,35,Inspection,2025-02-28,2025-02-28,completed,1.4,Replaced as per schedule
+690,75,2,12,Engine Repair,2025-01-15,2025-01-16,completed,8.5,
+691,146,4,36,Oil Change,2025-04-26,2025-04-27,completed,0.9,
+692,170,2,17,Tyre Replacement,2026-10-02,2026-10-02,completed,1.9,Minor oil leak noted
+693,489,2,13,Routine Service,2026-02-21,2026-02-23,completed,2.4,
+694,136,3,23,Engine Repair,2026-04-14,2026-04-14,completed,12.1,Battery nearing end of life
+695,286,4,37,Brake Repair,2025-11-24,2025-11-24,completed,1.9,
+696,140,2,15,Oil Change,2027-01-01,,scheduled,,"Parts delayed, job extended"
+697,411,1,3,Engine Repair,2026-07-12,2026-07-13,completed,14.6,Advised customer on next service
+698,259,3,25,Oil Change,2026-07-24,2026-07-24,completed,0.7,
+699,224,2,15,Oil Change,2026-04-19,,cancelled,,
+700,190,1,5,Routine Service,2026-01-30,2026-01-30,completed,3.2,Advised customer on next service
+701,52,3,22,Routine Service,2025-05-23,2025-05-23,completed,1.7,
+702,17,4,34,Routine Service,2026-11-16,,overdue,,
+703,183,1,3,Tyre Replacement,2025-11-03,2025-11-03,completed,1.4,
+704,460,4,32,Oil Change,2025-09-20,2025-09-21,completed,1.0,
+705,330,2,15,Electrical Diagnostics,2026-09-03,2026-09-03,completed,2.6,
+706,488,1,7,Brake Repair,2026-02-04,2026-02-07,completed,3.5,
+707,19,2,12,Routine Service,2025-05-21,2025-05-21,completed,1.8,Recommend tyre rotation
+708,477,4,36,Electrical Diagnostics,2027-01-06,,scheduled,,
+709,108,3,24,Inspection,2025-05-30,2025-05-30,completed,0.5,
+710,412,1,5,Routine Service,2026-04-09,2026-04-09,completed,2.9,
+711,491,2,17,Inspection,2025-06-27,2025-06-28,completed,1.5,
+712,250,1,2,Inspection,2025-05-13,2025-05-14,completed,1.5,
+713,370,1,2,Routine Service,2026-09-28,2026-09-28,completed,2.7,
+714,104,1,7,Routine Service,2027-01-14,,scheduled,,Minor oil leak noted
+715,456,2,16,Oil Change,2025-07-10,2025-07-13,completed,1.3,
+716,209,4,32,Electrical Diagnostics,2026-04-20,2026-04-20,completed,2.9,
+717,136,3,22,Routine Service,2025-08-12,2025-08-12,completed,2.3,Warning light cleared after repair
+718,123,2,12,Oil Change,2025-09-27,2025-09-29,completed,1.4,"Parts delayed, job extended"
+719,110,2,12,Brake Repair,2025-08-18,2025-08-18,completed,3.3,Warning light cleared after repair
+720,169,4,32,Tyre Replacement,2025-04-01,2025-04-02,completed,0.9,
+721,186,4,34,Routine Service,2026-06-29,2026-06-30,completed,1.7,Replaced as per schedule
+722,399,3,24,Engine Repair,2025-06-22,2025-06-22,completed,5.5,
+723,404,1,3,Routine Service,2026-07-02,,cancelled,,
+724,467,4,32,Inspection,2025-02-23,2025-02-23,completed,1.0,
+725,100,4,37,Oil Change,2025-12-15,2025-12-17,completed,1.3,
+726,358,4,33,Routine Service,2026-10-24,2026-10-25,completed,2.6,
+727,2,1,7,Brake Repair,2026-01-06,2026-01-06,completed,3.6,
+728,70,2,16,Oil Change,2027-01-03,,scheduled,,Customer reports unusual noise
+729,403,1,4,Engine Repair,2026-06-23,2026-06-23,completed,14.3,"Parts delayed, job extended"
+730,144,2,12,Oil Change,2026-06-17,2026-06-17,completed,1.2,
+731,95,4,36,Engine Repair,2026-08-30,2026-08-30,completed,5.4,
+732,410,1,4,Routine Service,2026-07-07,2026-07-10,completed,1.7,
+733,471,1,4,Inspection,2025-09-22,2025-09-22,completed,0.6,
+734,3,2,15,Routine Service,2025-12-25,2025-12-25,completed,1.8,
+735,333,3,22,Inspection,2026-09-27,2026-09-27,completed,1.2,Warning light cleared after repair
+736,209,2,14,Routine Service,2026-08-03,2026-08-04,completed,1.9,
+737,314,1,6,Tyre Replacement,2025-10-16,2025-10-16,completed,1.4,
+738,332,1,2,Tyre Replacement,2026-02-09,2026-02-10,completed,1.5,
+739,365,4,37,Routine Service,2025-02-06,2025-02-07,completed,1.8,Replaced as per schedule
+740,57,1,2,Engine Repair,2025-12-05,2025-12-05,completed,12.7,
+741,141,1,7,Oil Change,2025-05-19,2025-05-19,completed,1.4,
+742,130,2,12,Routine Service,2025-02-20,2025-02-20,completed,1.9,"Parts delayed, job extended"
+743,394,3,26,Routine Service,2025-02-25,2025-02-25,completed,2.8,
+744,225,1,3,Inspection,2026-10-12,2026-10-12,completed,1.4,
+745,479,1,4,Routine Service,2026-06-08,2026-06-08,completed,3.2,
+746,461,4,37,Routine Service,2026-07-13,2026-07-13,completed,3.3,
+747,291,2,13,Oil Change,2025-04-11,2025-04-12,completed,0.9,
+748,289,1,6,Oil Change,2025-07-09,2025-07-09,completed,1.4,
+749,221,1,2,Inspection,2025-04-05,2025-04-05,completed,0.9,Battery nearing end of life
+750,212,3,22,Brake Repair,2026-11-18,,cancelled,,
+751,368,3,23,Routine Service,2026-01-04,2026-01-04,completed,3.3,
+752,314,4,36,Routine Service,2026-06-23,2026-06-26,completed,2.0,
+753,455,1,6,Oil Change,2025-08-12,2025-08-12,completed,0.9,
+754,322,3,23,Oil Change,2025-06-15,2025-06-15,completed,0.5,Warning light cleared after repair
+755,339,3,22,Oil Change,2025-04-20,2025-04-21,completed,0.9,
+756,4,1,3,Routine Service,2026-11-21,,overdue,,
+757,44,1,3,Engine Repair,2026-02-19,2026-02-19,completed,13.8,Recommend tyre rotation
+758,218,4,35,Routine Service,2025-10-02,2025-10-03,completed,3.4,
+759,152,2,12,Oil Change,2026-08-08,2026-08-09,completed,1.4,Replaced as per schedule
+760,410,4,36,Routine Service,2026-09-03,2026-09-03,completed,2.6,Replaced as per schedule
+761,219,4,33,Brake Repair,2025-08-03,2025-08-03,completed,1.9,
+762,434,1,2,Oil Change,2025-01-17,2025-01-18,completed,1.4,
+763,388,3,22,Electrical Diagnostics,2025-03-15,2025-03-15,completed,4.2,
+764,181,3,26,Routine Service,2026-10-13,2026-10-13,completed,1.8,
+765,148,4,32,Brake Repair,2025-05-24,2025-05-25,completed,2.8,
+766,14,1,7,Routine Service,2025-09-14,2025-09-14,completed,2.8,"Parts delayed, job extended"
+767,121,3,26,Oil Change,2025-08-11,,overdue,,
+768,26,4,36,Oil Change,2026-01-09,2026-01-09,completed,0.5,
+769,182,1,6,Electrical Diagnostics,2026-10-03,,cancelled,,
+770,270,1,4,Routine Service,2025-02-07,2025-02-09,completed,2.0,
+771,376,4,33,Routine Service,2026-07-04,,cancelled,,
+772,477,1,7,Routine Service,2025-07-01,2025-07-01,completed,2.0,Replaced as per schedule
+773,372,2,17,Routine Service,2026-11-03,2026-11-03,completed,1.8,Minor oil leak noted
+774,54,3,22,Oil Change,2026-04-08,2026-04-10,completed,0.8,
+775,370,1,7,Electrical Diagnostics,2025-06-30,2025-07-03,completed,4.6,Replaced as per schedule
+776,259,1,3,Inspection,2027-01-08,,scheduled,,Advised customer on next service
+777,426,1,3,Inspection,2026-04-11,2026-04-12,completed,1.2,
+778,149,1,4,Electrical Diagnostics,2025-08-22,2025-08-22,completed,4.9,
+779,453,1,3,Electrical Diagnostics,2025-05-14,2025-05-14,completed,3.8,
+780,324,2,13,Electrical Diagnostics,2026-02-08,2026-02-12,completed,1.2,
+781,471,3,25,Electrical Diagnostics,2025-11-21,,overdue,,Minor oil leak noted
+782,399,4,32,Oil Change,2024-12-31,2024-12-31,completed,0.5,
+783,58,4,36,Brake Repair,2025-01-03,2025-01-03,completed,2.7,
+784,452,1,4,Tyre Replacement,2026-09-06,2026-09-06,completed,0.6,
+785,328,1,6,Electrical Diagnostics,2025-10-16,2025-10-16,completed,2.9,
+786,81,3,26,Inspection,2025-05-21,2025-05-21,completed,0.8,
+787,48,1,7,Routine Service,2027-01-08,,scheduled,,
+788,209,1,4,Inspection,2026-09-27,2026-09-28,completed,0.7,
+789,220,3,22,Oil Change,2026-06-05,2026-06-05,completed,0.6,
+790,448,2,13,Inspection,2025-12-25,2025-12-27,completed,0.6,
+791,14,3,22,Oil Change,2025-11-14,,cancelled,,Advised customer on next service
+792,394,4,34,Routine Service,2025-02-12,2025-02-12,completed,1.9,
+793,149,1,3,Engine Repair,2025-10-28,2025-10-28,completed,10.3,
+794,442,2,16,Tyre Replacement,2025-05-09,2025-05-09,completed,1.5,
+795,342,3,22,Oil Change,2026-09-02,2026-09-02,completed,1.5,
+796,294,1,5,Routine Service,2025-09-08,2025-09-08,completed,3.0,
+797,382,3,25,Electrical Diagnostics,2025-03-22,2025-03-22,completed,3.1,
+798,11,4,36,Engine Repair,2026-09-15,2026-09-17,completed,15.4,
+799,151,3,25,Hydraulic Repair,2026-02-07,2026-02-11,completed,2.3,
+800,80,1,5,Oil Change,2025-01-21,2025-01-21,completed,0.7,
+801,344,4,37,Tyre Replacement,2025-08-27,2025-08-27,completed,1.5,
+802,460,2,17,Oil Change,2025-04-20,,overdue,,
+803,290,1,6,Tyre Replacement,2025-05-20,2025-05-21,completed,1.3,"Parts delayed, job extended"
+804,294,2,12,Oil Change,2025-07-30,2025-07-30,completed,0.9,
+805,173,3,24,Inspection,2025-07-05,2025-07-05,completed,0.6,
+806,396,2,17,Oil Change,2025-01-31,2025-02-02,completed,0.7,
+807,437,3,25,Brake Repair,2025-02-23,,overdue,,Minor oil leak noted
+808,258,1,3,Routine Service,2026-09-08,2026-09-12,completed,3.2,Replaced as per schedule
+809,38,1,5,Engine Repair,2026-02-11,2026-02-13,completed,10.3,
+810,327,1,5,Routine Service,2026-03-17,2026-03-17,completed,1.8,
+811,409,4,37,Routine Service,2026-09-22,2026-09-25,completed,3.3,
+812,204,3,24,Inspection,2025-02-27,,cancelled,,Battery nearing end of life
+813,119,1,4,Routine Service,2025-12-22,2025-12-22,completed,2.2,
+814,475,1,3,Routine Service,2026-11-15,2026-11-16,completed,1.5,Minor oil leak noted
+815,254,4,35,Brake Repair,2025-04-24,2025-04-24,completed,3.7,
+816,166,4,34,Routine Service,2026-05-27,2026-05-29,completed,2.4,Customer reports unusual noise
+817,426,2,12,Routine Service,2025-05-15,2025-05-16,completed,2.5,
+818,48,4,36,Inspection,2026-06-23,2026-06-23,completed,0.7,
+819,499,2,14,Oil Change,2027-01-12,,scheduled,,
+820,352,1,5,Tyre Replacement,2025-08-15,2025-08-15,completed,1.8,
+821,174,3,27,Routine Service,2025-01-13,2025-01-14,completed,2.6,
+822,266,1,2,Hydraulic Repair,2025-12-29,2025-12-29,completed,2.9,
+823,168,1,5,Tyre Replacement,2026-11-16,,in_progress,,
+824,292,1,7,Routine Service,2025-06-17,2025-06-17,completed,2.2,
+825,221,2,16,Electrical Diagnostics,2025-01-06,,cancelled,,Customer reports unusual noise
+826,436,1,6,Oil Change,2026-11-29,,overdue,,
+827,278,3,27,Oil Change,2026-11-29,2026-12-03,completed,1.1,Recommend tyre rotation
+828,178,2,15,Oil Change,2025-01-26,2025-01-26,completed,0.9,Minor oil leak noted
+829,232,3,26,Routine Service,2025-02-24,2025-02-25,completed,2.4,
+830,368,4,33,Engine Repair,2025-11-13,2025-11-13,completed,15.9,Recommend tyre rotation
+831,96,3,24,Tyre Replacement,2025-02-12,2025-02-14,completed,1.5,
+832,144,1,7,Inspection,2025-12-06,2025-12-06,completed,0.7,
+833,236,1,4,Brake Repair,2026-09-08,2026-09-09,completed,3.1,"Parts delayed, job extended"
+834,134,3,24,Routine Service,2025-06-30,2025-06-30,completed,3.5,
+835,114,1,6,Engine Repair,2026-09-04,2026-09-04,completed,6.7,
+836,201,1,7,Oil Change,2026-05-06,2026-05-09,completed,1.4,
+837,388,3,24,Oil Change,2025-08-07,2025-08-07,completed,1.1,
+838,307,1,6,Oil Change,2026-12-12,2026-12-12,completed,1.3,Recommend tyre rotation
+839,151,1,4,Oil Change,2025-07-16,2025-07-17,completed,0.9,
+840,9,1,3,Inspection,2026-12-04,,in_progress,,
+841,146,3,22,Inspection,2025-12-18,2025-12-18,completed,1.0,
+842,357,2,12,Brake Repair,2026-09-01,2026-09-01,completed,2.7,Advised customer on next service
+843,206,1,4,Routine Service,2026-07-14,2026-07-16,completed,2.4,Recommend tyre rotation
+844,173,4,37,Brake Repair,2025-10-03,2025-10-03,completed,3.0,
+845,491,1,2,Tyre Replacement,2026-11-30,2026-11-30,completed,0.7,
+846,411,3,26,Oil Change,2026-10-14,2026-10-14,completed,0.7,
+847,36,1,5,Routine Service,2025-01-24,2025-01-25,completed,2.4,
+848,146,2,15,Engine Repair,2026-01-20,2026-01-24,completed,9.9,
+849,369,3,23,Inspection,2024-12-27,2024-12-29,completed,1.5,
+850,471,1,2,Oil Change,2026-06-12,2026-06-14,completed,1.2,
+851,429,1,3,Routine Service,2026-10-12,2026-10-12,completed,1.7,
+852,126,2,13,Oil Change,2026-12-25,,scheduled,,
+853,273,2,16,Routine Service,2026-12-14,2026-12-14,completed,3.1,
+854,70,4,32,Oil Change,2025-11-19,2025-11-19,completed,1.3,
+855,368,1,5,Oil Change,2025-06-18,2025-06-19,completed,0.7,
+856,167,1,6,Routine Service,2026-09-11,2026-09-11,completed,1.8,Minor oil leak noted
+857,74,1,7,Routine Service,2025-12-28,2025-12-28,completed,2.7,
+858,214,3,25,Routine Service,2027-01-14,,scheduled,,
+859,83,1,2,Hydraulic Repair,2026-07-28,2026-07-30,completed,5.5,
+860,225,2,15,Routine Service,2025-03-02,2025-03-02,completed,2.8,
+861,125,1,7,Routine Service,2025-03-31,2025-03-31,completed,3.0,
+862,89,1,6,Routine Service,2026-05-05,2026-05-08,completed,3.3,
+863,274,1,2,Oil Change,2025-07-15,2025-07-19,completed,0.7,
+864,165,1,3,Routine Service,2025-07-24,2025-07-24,completed,3.4,Advised customer on next service
+865,48,2,17,Oil Change,2027-01-12,,scheduled,,Warning light cleared after repair
+866,467,2,15,Routine Service,2025-03-15,2025-03-15,completed,1.7,
+867,375,1,2,Routine Service,2026-11-24,,in_progress,,
+868,60,2,13,Routine Service,2025-06-24,2025-06-25,completed,1.6,Recommend tyre rotation
+869,221,1,2,Oil Change,2026-10-28,2026-10-29,completed,1.2,
+870,91,1,6,Routine Service,2026-11-20,2026-11-20,completed,3.3,
+871,9,2,17,Hydraulic Repair,2025-12-31,,overdue,,
+872,195,1,7,Engine Repair,2027-01-13,,scheduled,,
+873,110,2,14,Electrical Diagnostics,2025-05-01,2025-05-01,completed,4.3,
+874,98,1,4,Oil Change,2026-06-26,2026-06-26,completed,1.4,Customer reports unusual noise
+875,217,3,25,Routine Service,2025-08-14,2025-08-14,completed,1.8,
+876,441,3,22,Routine Service,2025-12-06,2025-12-09,completed,1.8,
+877,364,1,2,Engine Repair,2025-04-27,2025-04-27,completed,14.9,
+878,303,4,34,Tyre Replacement,2025-10-08,2025-10-08,completed,0.9,
+879,237,1,6,Oil Change,2025-02-19,2025-02-20,completed,1.0,Customer reports unusual noise
+880,83,1,2,Oil Change,2026-06-03,2026-06-04,completed,0.9,Customer reports unusual noise
+881,32,1,2,Oil Change,2026-02-12,2026-02-12,completed,1.0,Replaced as per schedule
+882,497,1,4,Oil Change,2025-07-13,2025-07-13,completed,1.2,Minor oil leak noted
+883,182,3,26,Oil Change,2025-09-06,2025-09-06,completed,1.1,
+884,473,2,15,Routine Service,2026-03-13,2026-03-13,completed,2.7,
+885,137,2,14,Oil Change,2025-11-24,2025-11-24,completed,0.6,Battery nearing end of life
+886,300,3,26,Routine Service,2025-02-28,2025-02-28,completed,2.9,
+887,34,1,4,Oil Change,2026-09-07,2026-09-07,completed,1.1,
+888,102,2,12,Oil Change,2026-02-18,2026-02-18,completed,0.8,
+889,293,1,3,Routine Service,2025-11-16,2025-11-16,completed,2.9,
+890,35,4,33,Electrical Diagnostics,2026-03-07,2026-03-10,completed,1.6,Customer reports unusual noise
+891,341,3,27,Tyre Replacement,2026-09-24,2026-09-26,completed,1.9,
+892,351,3,26,Tyre Replacement,2026-08-22,2026-08-26,completed,1.4,
+893,493,4,36,Routine Service,2026-09-22,2026-09-22,completed,2.8,Replaced as per schedule
+894,268,4,36,Brake Repair,2026-03-16,,cancelled,,
+895,478,1,2,Routine Service,2025-09-12,2025-09-12,completed,2.1,
+896,154,1,7,Brake Repair,2026-11-05,2026-11-05,completed,3.7,
+897,238,1,7,Engine Repair,2026-04-23,2026-04-23,completed,4.5,
+898,405,1,5,Brake Repair,2025-02-04,2025-02-04,completed,2.1,
+899,399,2,17,Inspection,2026-11-07,2026-11-07,completed,1.1,
+900,475,3,26,Oil Change,2026-01-10,2026-01-10,completed,0.8,
+901,262,1,2,Oil Change,2025-05-26,2025-05-26,completed,0.6,
+902,65,4,33,Routine Service,2025-09-19,2025-09-19,completed,2.5,
+903,295,1,2,Routine Service,2025-03-22,2025-03-22,completed,3.2,
+904,421,3,22,Inspection,2025-08-16,2025-08-17,completed,1.4,
+905,128,1,6,Routine Service,2026-05-28,2026-05-28,completed,3.2,Advised customer on next service
+906,316,1,2,Routine Service,2025-07-06,2025-07-06,completed,3.1,
+907,248,4,32,Inspection,2026-06-02,2026-06-02,completed,1.0,
+908,323,2,17,Routine Service,2024-12-23,2024-12-23,completed,2.6,Replaced as per schedule
+909,471,1,4,Oil Change,2026-07-03,2026-07-04,completed,1.1,
+910,353,1,4,Inspection,2026-08-15,2026-08-15,completed,1.2,Advised customer on next service
+911,370,1,7,Electrical Diagnostics,2026-04-24,,overdue,,Minor oil leak noted
+912,456,1,2,Engine Repair,2026-04-20,2026-04-21,completed,4.7,
+913,52,1,4,Brake Repair,2026-08-26,2026-08-26,completed,1.6,
+914,25,1,5,Routine Service,2026-11-19,,in_progress,,
+915,8,4,34,Engine Repair,2026-02-27,2026-02-27,completed,9.3,
+916,401,3,23,Inspection,2025-07-05,2025-07-07,completed,0.5,Recommend tyre rotation
+917,133,4,33,Engine Repair,2026-09-30,2026-09-30,completed,12.4,Minor oil leak noted
+918,478,1,3,Electrical Diagnostics,2025-04-21,2025-04-21,completed,4.9,
+919,35,1,3,Oil Change,2025-10-04,2025-10-04,completed,0.9,
+920,8,2,15,Routine Service,2026-04-27,2026-05-01,completed,1.8,
+921,477,1,4,Hydraulic Repair,2026-03-22,2026-03-23,completed,6.8,
+922,129,3,25,Routine Service,2025-12-06,2025-12-06,completed,2.7,
+923,180,3,24,Inspection,2025-09-18,,cancelled,,Advised customer on next service
+924,64,3,23,Tyre Replacement,2026-05-20,2026-05-20,completed,1.7,
+925,189,2,17,Routine Service,2025-05-19,2025-05-21,completed,1.7,Warning light cleared after repair
+926,392,4,37,Electrical Diagnostics,2026-09-17,2026-09-21,completed,2.8,
+927,86,1,6,Oil Change,2026-06-25,2026-06-25,completed,0.6,
+928,411,3,25,Engine Repair,2025-08-30,2025-08-30,completed,12.6,Minor oil leak noted
+929,425,3,23,Routine Service,2025-11-24,2025-11-26,completed,1.5,
+930,367,2,16,Inspection,2025-10-10,2025-10-10,completed,0.9,
+931,143,4,34,Routine Service,2025-09-14,2025-09-14,completed,2.6,
+932,361,1,7,Electrical Diagnostics,2026-11-23,,overdue,,
+933,372,1,6,Tyre Replacement,2025-04-26,2025-04-26,completed,1.3,
+934,32,4,35,Oil Change,2026-08-05,2026-08-07,completed,0.6,
+935,415,3,26,Routine Service,2026-06-27,2026-06-27,completed,2.0,Warning light cleared after repair
+936,121,3,23,Routine Service,2025-04-15,,overdue,,
+937,256,4,33,Routine Service,2026-07-24,2026-07-24,completed,3.2,
+938,418,1,3,Routine Service,2024-12-23,2024-12-24,completed,2.3,
+939,261,2,16,Engine Repair,2026-11-13,2026-11-13,completed,4.1,"Parts delayed, job extended"
+940,32,1,6,Inspection,2025-10-13,2025-10-14,completed,1.1,Customer reports unusual noise
+941,403,2,16,Oil Change,2026-10-08,2026-10-08,completed,0.9,
+942,235,2,13,Engine Repair,2024-12-24,2024-12-26,completed,15.3,
+943,222,3,25,Inspection,2025-09-22,2025-09-22,completed,1.1,
+944,154,3,27,Engine Repair,2025-08-08,,overdue,,Battery nearing end of life
+945,278,1,6,Oil Change,2025-09-22,2025-09-22,completed,1.0,Warning light cleared after repair
+946,372,3,23,Brake Repair,2026-01-22,2026-01-23,completed,2.8,
+947,350,2,16,Tyre Replacement,2025-03-05,2025-03-05,completed,1.4,Battery nearing end of life
+948,460,3,23,Oil Change,2025-04-29,2025-04-29,completed,0.9,
+949,8,1,2,Oil Change,2026-07-29,2026-07-29,completed,0.6,
+950,149,3,23,Engine Repair,2026-05-04,2026-05-05,completed,13.4,Advised customer on next service
+951,224,1,6,Routine Service,2026-04-23,2026-04-23,completed,2.4,
+952,349,2,12,Routine Service,2025-11-12,2025-11-12,completed,1.5,
+953,295,3,22,Routine Service,2026-09-29,2026-10-02,completed,3.3,
+954,109,1,5,Hydraulic Repair,2025-06-20,2025-06-23,completed,5.7,
+955,485,2,13,Inspection,2026-11-26,2026-11-26,completed,0.6,
+956,38,4,34,Oil Change,2024-12-27,2024-12-27,completed,0.9,
+957,295,1,3,Oil Change,2026-04-09,2026-04-09,completed,1.3,Advised customer on next service
+958,103,2,15,Routine Service,2026-08-20,2026-08-20,completed,3.4,Replaced as per schedule
+959,409,2,16,Brake Repair,2026-07-12,2026-07-14,completed,2.5,"Parts delayed, job extended"
+960,407,4,35,Electrical Diagnostics,2025-07-16,2025-07-18,completed,1.3,
+961,171,1,6,Routine Service,2026-10-31,2026-10-31,completed,1.9,
+962,173,1,6,Engine Repair,2025-02-20,2025-02-20,completed,10.5,Minor oil leak noted
+963,258,1,3,Routine Service,2025-11-11,2025-11-11,completed,3.5,
+964,28,2,14,Oil Change,2026-12-12,2026-12-12,completed,1.1,
+965,423,1,4,Routine Service,2025-11-18,2025-11-18,completed,2.9,
+966,487,1,6,Routine Service,2026-01-22,2026-01-26,completed,1.5,
+967,87,2,16,Tyre Replacement,2026-01-04,2026-01-04,completed,1.9,Replaced as per schedule
+968,94,1,6,Oil Change,2025-12-21,2025-12-21,completed,0.7,
+969,57,4,33,Oil Change,2025-12-11,,cancelled,,
+970,352,2,16,Brake Repair,2025-12-03,2025-12-03,completed,3.9,
+971,381,1,2,Brake Repair,2025-08-14,2025-08-16,completed,1.6,
+972,354,1,4,Inspection,2025-12-12,2025-12-12,completed,0.7,"Parts delayed, job extended"
+973,33,1,6,Routine Service,2025-03-27,,cancelled,,
+974,173,3,23,Inspection,2026-07-02,2026-07-03,completed,0.7,
+975,291,1,5,Oil Change,2025-03-03,2025-03-03,completed,1.0,
+976,293,4,36,Oil Change,2025-02-19,2025-02-19,completed,0.9,Warning light cleared after repair
+977,158,4,34,Brake Repair,2025-08-08,2025-08-08,completed,2.6,
+978,83,4,32,Electrical Diagnostics,2026-05-10,2026-05-10,completed,2.0,
+979,131,1,3,Routine Service,2026-10-29,,cancelled,,
+980,77,1,4,Routine Service,2025-03-28,2025-03-29,completed,1.6,Minor oil leak noted
+981,3,4,36,Tyre Replacement,2026-02-17,2026-02-17,completed,0.7,
+982,228,1,2,Routine Service,2025-10-05,2025-10-05,completed,3.5,
+983,441,1,7,Routine Service,2026-08-20,2026-08-20,completed,2.3,Warning light cleared after repair
+984,40,4,32,Routine Service,2026-12-02,2026-12-02,completed,2.4,Recommend tyre rotation
+985,97,4,32,Oil Change,2026-10-14,2026-10-15,completed,0.7,
+986,466,1,4,Oil Change,2026-07-23,2026-07-23,completed,0.6,
+987,292,3,25,Engine Repair,2025-06-10,2025-06-10,completed,10.7,Customer reports unusual noise
+988,35,1,3,Brake Repair,2026-05-25,2026-05-25,completed,1.9,
+989,370,1,2,Engine Repair,2025-06-20,2025-06-21,completed,10.4,
+990,130,1,4,Routine Service,2026-10-22,2026-10-22,completed,3.0,
+991,499,1,6,Inspection,2026-12-18,2026-12-18,completed,0.6,
+992,7,3,22,Routine Service,2025-09-30,2025-10-01,completed,1.9,Battery nearing end of life
+993,461,1,2,Electrical Diagnostics,2026-02-21,2026-02-21,completed,2.0,Customer reports unusual noise
+994,183,2,16,Oil Change,2026-06-24,2026-06-25,completed,1.2,
+995,453,4,32,Engine Repair,2026-04-15,2026-04-17,completed,4.5,
+996,127,3,24,Engine Repair,2025-02-27,2025-02-27,completed,5.8,Warning light cleared after repair
+997,8,1,6,Brake Repair,2026-01-02,,cancelled,,
+998,497,2,12,Inspection,2026-01-17,2026-01-17,completed,0.7,
+999,412,1,4,Oil Change,2026-08-08,2026-08-09,completed,0.8,
+1000,291,1,7,Oil Change,2026-09-01,2026-09-01,completed,0.6,Advised customer on next service
+1001,71,3,27,Inspection,2026-07-12,2026-07-12,completed,0.7,
+1002,436,4,32,Brake Repair,2026-06-20,2026-06-23,completed,3.0,
+1003,76,3,27,Tyre Replacement,2025-03-17,2025-03-17,completed,1.1,Recommend tyre rotation
+1004,456,1,6,Oil Change,2025-08-19,2025-08-19,completed,0.7,
+1005,435,2,12,Tyre Replacement,2026-01-07,,overdue,,Battery nearing end of life
+1006,399,4,36,Engine Repair,2026-11-12,2026-11-12,completed,9.4,
+1007,496,1,5,Routine Service,2025-09-24,2025-09-27,completed,2.7,
+1008,464,1,4,Routine Service,2025-10-09,2025-10-09,completed,3.3,
+1009,74,4,36,Oil Change,2026-01-15,2026-01-17,completed,0.7,
+1010,123,3,22,Oil Change,2025-09-19,2025-09-19,completed,1.3,"Parts delayed, job extended"
+1011,155,4,33,Electrical Diagnostics,2026-12-26,,scheduled,,
+1012,212,3,23,Routine Service,2025-04-06,,cancelled,,
+1013,10,3,27,Routine Service,2025-04-24,2025-04-24,completed,2.2,Replaced as per schedule
+1014,282,4,36,Oil Change,2025-10-04,2025-10-04,completed,1.3,
+1015,137,3,27,Engine Repair,2026-05-15,2026-05-15,completed,11.7,Customer reports unusual noise
+1016,232,2,17,Routine Service,2025-11-17,2025-11-17,completed,1.5,Customer reports unusual noise
+1017,417,2,12,Oil Change,2026-01-01,2026-01-01,completed,1.5,Advised customer on next service
+1018,434,1,2,Inspection,2026-08-31,2026-09-04,completed,1.2,Warning light cleared after repair
+1019,391,4,37,Oil Change,2025-03-19,2025-03-19,completed,0.5,Minor oil leak noted
+1020,14,1,7,Electrical Diagnostics,2026-09-28,2026-09-29,completed,2.4,
+1021,328,4,33,Tyre Replacement,2026-12-07,2026-12-09,completed,1.4,"Parts delayed, job extended"
+1022,217,2,12,Oil Change,2026-04-15,2026-04-18,completed,1.1,
+1023,392,1,3,Brake Repair,2026-01-15,2026-01-15,completed,1.8,
+1024,494,3,27,Engine Repair,2026-03-11,2026-03-12,completed,10.4,Minor oil leak noted
+1025,497,4,33,Inspection,2025-05-15,,cancelled,,
+1026,261,1,6,Routine Service,2025-10-16,2025-10-16,completed,2.6,
+1027,194,4,34,Routine Service,2025-07-25,2025-07-25,completed,2.3,
+1028,407,1,3,Brake Repair,2024-12-27,2024-12-27,completed,3.6,
+1029,77,3,23,Routine Service,2026-01-19,2026-01-20,completed,2.5,Minor oil leak noted
+1030,198,3,25,Routine Service,2025-02-05,2025-02-05,completed,1.6,Replaced as per schedule
+1031,393,1,5,Inspection,2025-09-25,2025-09-28,completed,0.6,
+1032,304,2,15,Inspection,2026-07-04,2026-07-06,completed,0.6,
+1033,416,1,5,Routine Service,2025-06-01,2025-06-01,completed,3.2,
+1034,482,1,7,Routine Service,2026-03-06,2026-03-07,completed,2.4,
+1035,219,2,12,Brake Repair,2026-08-29,,overdue,,Battery nearing end of life
+1036,334,3,25,Oil Change,2025-12-03,2025-12-07,completed,1.0,
+1037,60,3,25,Tyre Replacement,2025-11-22,2025-11-22,completed,1.3,
+1038,62,1,2,Brake Repair,2025-12-13,2025-12-13,completed,4.0,
+1039,238,1,7,Oil Change,2026-03-11,2026-03-11,completed,0.9,
+1040,354,1,4,Inspection,2025-01-23,2025-01-23,completed,0.8,Warning light cleared after repair
+1041,20,1,4,Brake Repair,2026-07-22,2026-07-22,completed,2.7,Recommend tyre rotation
+1042,106,1,5,Routine Service,2026-12-27,,cancelled,,
+1043,57,1,5,Routine Service,2026-11-11,2026-11-11,completed,3.5,
+1044,202,1,7,Oil Change,2026-03-11,2026-03-15,completed,1.3,
+1045,63,4,36,Oil Change,2025-08-28,2025-08-28,completed,1.2,
+1046,450,1,7,Oil Change,2026-10-25,2026-10-25,completed,0.7,
+1047,395,2,14,Inspection,2025-04-02,2025-04-02,completed,0.5,
+1048,293,1,3,Oil Change,2025-04-17,2025-04-18,completed,1.0,
+1049,410,4,33,Brake Repair,2025-01-28,2025-01-28,completed,2.2,
+1050,291,1,7,Routine Service,2025-12-20,2025-12-21,completed,1.9,
+1051,98,1,7,Oil Change,2026-04-17,,cancelled,,
+1052,221,1,6,Inspection,2026-09-06,2026-09-06,completed,1.2,
+1053,97,1,5,Routine Service,2025-08-04,2025-08-04,completed,2.6,
+1054,81,3,22,Inspection,2025-09-01,2025-09-01,completed,0.7,
+1055,336,1,7,Routine Service,2026-03-27,2026-03-27,completed,3.0,
+1056,460,4,35,Routine Service,2026-08-09,,cancelled,,Replaced as per schedule
+1057,332,2,14,Tyre Replacement,2025-02-24,2025-02-24,completed,0.6,Recommend tyre rotation
+1058,275,4,32,Hydraulic Repair,2025-06-06,2025-06-06,completed,7.7,
+1059,102,2,13,Routine Service,2026-09-20,2026-09-20,completed,1.5,
+1060,450,1,3,Routine Service,2025-09-06,2025-09-06,completed,3.0,Minor oil leak noted
+1061,178,1,7,Electrical Diagnostics,2025-02-17,2025-02-18,completed,1.8,Advised customer on next service
+1062,88,1,7,Routine Service,2025-05-04,2025-05-04,completed,2.4,
+1063,368,1,3,Routine Service,2025-10-16,2025-10-16,completed,2.4,
+1064,254,1,2,Oil Change,2026-09-19,2026-09-20,completed,1.4,
+1065,328,2,15,Brake Repair,2025-05-27,2025-05-27,completed,1.9,
+1066,163,4,36,Electrical Diagnostics,2026-11-25,2026-11-25,completed,3.1,
+1067,97,3,22,Oil Change,2025-06-29,2025-06-29,completed,1.5,Battery nearing end of life
+1068,178,2,17,Inspection,2026-09-10,2026-09-13,completed,1.5,Customer reports unusual noise
+1069,442,1,2,Engine Repair,2026-09-26,2026-09-26,completed,8.2,
+1070,454,1,2,Inspection,2025-06-15,2025-06-18,completed,1.4,
+1071,128,2,13,Routine Service,2025-01-11,2025-01-11,completed,1.8,
+1072,1,4,33,Engine Repair,2025-10-13,2025-10-13,completed,14.9,Battery nearing end of life
+1073,441,3,26,Oil Change,2026-11-21,2026-11-22,completed,1.4,Battery nearing end of life
+1074,82,2,14,Inspection,2026-02-18,2026-02-18,completed,1.4,
+1075,407,4,36,Routine Service,2025-05-27,2025-05-27,completed,2.3,
+1076,189,4,33,Brake Repair,2026-08-19,2026-08-19,completed,3.8,
+1077,298,2,15,Oil Change,2026-11-05,2026-11-05,completed,0.9,
+1078,340,2,17,Routine Service,2026-11-05,2026-11-05,completed,1.9,Customer reports unusual noise
+1079,274,1,3,Inspection,2025-02-24,2025-02-24,completed,1.4,Advised customer on next service
+1080,401,3,26,Routine Service,2026-10-30,2026-10-30,completed,2.2,Minor oil leak noted
+1081,272,2,12,Routine Service,2026-01-23,2026-01-23,completed,1.8,
+1082,91,2,15,Brake Repair,2026-03-18,2026-03-18,completed,3.6,
+1083,371,1,3,Routine Service,2025-04-14,2025-04-15,completed,2.4,Replaced as per schedule
+1084,33,1,4,Routine Service,2026-06-18,2026-06-22,completed,2.1,
+1085,442,1,5,Tyre Replacement,2026-08-15,2026-08-19,completed,0.9,
+1086,358,3,22,Routine Service,2025-02-17,2025-02-17,completed,2.3,
+1087,480,1,4,Routine Service,2025-07-07,2025-07-07,completed,1.7,
+1088,139,2,13,Routine Service,2026-07-07,2026-07-10,completed,2.6,Minor oil leak noted
+1089,231,3,23,Oil Change,2026-04-03,2026-04-06,completed,1.4,Warning light cleared after repair
+1090,453,2,15,Tyre Replacement,2025-06-20,2025-06-20,completed,1.2,
+1091,98,2,13,Routine Service,2025-07-14,2025-07-15,completed,1.8,
+1092,308,1,5,Electrical Diagnostics,2025-11-19,2025-11-20,completed,4.8,Battery nearing end of life
+1093,423,1,6,Brake Repair,2026-06-09,2026-06-10,completed,2.2,
+1094,60,2,12,Oil Change,2025-12-16,,cancelled,,
+1095,437,1,7,Brake Repair,2025-10-23,2025-10-23,completed,3.3,Advised customer on next service
+1096,295,1,5,Engine Repair,2025-07-18,2025-07-18,completed,10.8,
+1097,322,3,27,Electrical Diagnostics,2025-10-22,2025-10-22,completed,3.4,
+1098,317,1,2,Oil Change,2026-07-10,2026-07-10,completed,1.2,
+1099,489,4,36,Brake Repair,2025-10-26,2025-10-26,completed,2.2,
+1100,195,2,12,Routine Service,2025-09-18,2025-09-18,completed,2.7,
+1101,493,1,4,Oil Change,2026-07-10,2026-07-10,completed,1.3,"Parts delayed, job extended"
+1102,294,4,32,Oil Change,2025-11-23,2025-11-24,completed,1.0,Battery nearing end of life
+1103,77,2,14,Inspection,2025-01-03,2025-01-03,completed,1.2,
+1104,390,1,6,Tyre Replacement,2025-12-20,2025-12-20,completed,2.0,
+1105,278,4,34,Tyre Replacement,2026-03-08,2026-03-08,completed,1.6,
+1106,242,4,32,Routine Service,2025-01-21,2025-01-22,completed,2.4,
+1107,139,1,4,Inspection,2025-05-04,2025-05-07,completed,0.9,Recommend tyre rotation
+1108,489,4,35,Oil Change,2026-01-08,2026-01-11,completed,0.9,
+1109,306,2,14,Oil Change,2026-03-01,2026-03-01,completed,1.4,Customer reports unusual noise
+1110,256,4,34,Oil Change,2026-06-28,2026-06-29,completed,0.9,Minor oil leak noted
+1111,4,1,3,Oil Change,2025-10-11,2025-10-11,completed,0.6,
+1112,128,3,22,Oil Change,2025-02-28,2025-03-01,completed,0.7,
+1113,396,3,27,Routine Service,2025-08-30,2025-08-30,completed,2.9,
+1114,349,1,4,Engine Repair,2025-04-03,2025-04-07,completed,7.9,
+1115,29,1,7,Oil Change,2025-02-07,2025-02-07,completed,0.8,
+1116,396,2,16,Routine Service,2027-01-09,,scheduled,,
+1117,58,4,32,Engine Repair,2025-12-20,2025-12-21,completed,15.8,
+1118,251,1,3,Brake Repair,2025-04-27,2025-04-27,completed,3.7,Warning light cleared after repair
+1119,480,2,16,Routine Service,2025-06-18,2025-06-18,completed,2.2,Battery nearing end of life
+1120,95,1,3,Routine Service,2025-04-25,2025-04-25,completed,2.2,
+1121,290,1,7,Engine Repair,2026-04-24,2026-04-24,completed,8.6,Battery nearing end of life
+1122,115,1,6,Routine Service,2026-09-01,2026-09-03,completed,2.8,
+1123,354,1,6,Routine Service,2026-07-11,2026-07-11,completed,1.5,
+1124,340,4,33,Brake Repair,2026-10-18,2026-10-18,completed,3.8,
+1125,288,1,5,Inspection,2025-11-22,2025-11-22,completed,1.3,Replaced as per schedule
+1126,432,1,2,Brake Repair,2026-03-17,2026-03-17,completed,2.8,
+1127,271,3,25,Brake Repair,2025-03-14,2025-03-17,completed,3.4,
+1128,390,2,15,Inspection,2026-06-09,2026-06-09,completed,0.7,Recommend tyre rotation
+1129,386,2,12,Oil Change,2026-08-04,2026-08-08,completed,1.0,
+1130,337,4,37,Inspection,2026-07-30,2026-07-30,completed,0.6,
+1131,25,1,5,Oil Change,2026-02-27,2026-02-27,completed,1.3,Recommend tyre rotation
+1132,7,3,23,Electrical Diagnostics,2025-04-29,2025-04-29,completed,4.0,Warning light cleared after repair
+1133,491,1,6,Engine Repair,2026-04-20,2026-04-21,completed,7.8,Minor oil leak noted
+1134,354,4,32,Brake Repair,2026-05-19,2026-05-19,completed,2.3,
+1135,408,2,15,Electrical Diagnostics,2026-02-05,2026-02-05,completed,1.9,
+1136,4,2,15,Tyre Replacement,2025-03-23,2025-03-26,completed,1.2,Recommend tyre rotation
+1137,195,1,7,Routine Service,2026-09-10,2026-09-10,completed,2.5,Battery nearing end of life
+1138,305,3,25,Oil Change,2026-02-13,2026-02-16,completed,0.8,
+1139,491,3,23,Inspection,2025-11-28,2025-11-30,completed,1.4,
+1140,136,1,2,Routine Service,2025-01-28,2025-01-28,completed,1.5,
+1141,215,1,6,Routine Service,2025-04-04,2025-04-04,completed,2.0,Warning light cleared after repair
+1142,215,1,7,Brake Repair,2026-09-03,2026-09-04,completed,1.5,"Parts delayed, job extended"
+1143,384,1,5,Inspection,2025-04-26,2025-04-28,completed,0.5,
+1144,413,2,12,Brake Repair,2025-04-08,2025-04-10,completed,3.6,
+1145,485,2,16,Routine Service,2025-02-25,2025-02-25,completed,2.4,
+1146,231,1,3,Routine Service,2026-12-25,,cancelled,,Replaced as per schedule
+1147,483,1,7,Inspection,2026-02-23,,cancelled,,Advised customer on next service
+1148,203,1,3,Routine Service,2025-01-30,2025-01-30,completed,3.2,
+1149,335,2,12,Oil Change,2025-09-21,2025-09-21,completed,0.6,
+1150,400,2,12,Routine Service,2025-02-19,2025-02-20,completed,2.1,
+1151,15,3,25,Brake Repair,2025-05-24,2025-05-28,completed,3.7,
+1152,432,1,4,Oil Change,2025-01-04,2025-01-06,completed,1.1,Minor oil leak noted
+1153,425,1,4,Tyre Replacement,2026-01-16,2026-01-16,completed,1.1,Customer reports unusual noise
+1154,335,4,33,Routine Service,2025-01-25,2025-01-25,completed,3.1,
+1155,16,2,16,Routine Service,2025-11-06,2025-11-06,completed,2.0,
+1156,111,1,2,Tyre Replacement,2026-10-22,2026-10-22,completed,0.7,
+1157,73,1,4,Routine Service,2025-11-09,2025-11-10,completed,2.1,
+1158,292,4,32,Routine Service,2026-04-20,2026-04-20,completed,2.1,
+1159,95,1,5,Oil Change,2025-01-05,2025-01-05,completed,1.4,Replaced as per schedule
+1160,380,3,25,Engine Repair,2025-06-23,2025-06-23,completed,12.1,
+1161,41,3,24,Tyre Replacement,2026-12-28,,scheduled,,
+1162,347,4,37,Routine Service,2025-12-23,2025-12-23,completed,2.3,Replaced as per schedule
+1163,298,1,5,Inspection,2026-06-27,2026-07-01,completed,1.2,
+1164,411,2,15,Brake Repair,2026-07-13,2026-07-15,completed,4.0,
+1165,465,2,14,Routine Service,2026-04-02,2026-04-02,completed,2.0,
+1166,293,1,6,Routine Service,2025-05-03,2025-05-03,completed,1.6,
+1167,66,3,23,Engine Repair,2025-10-02,2025-10-02,completed,7.2,
+1168,61,4,35,Routine Service,2025-11-12,2025-11-12,completed,2.9,Replaced as per schedule
+1169,76,1,4,Engine Repair,2024-12-22,2024-12-23,completed,4.0,Minor oil leak noted
+1170,207,2,16,Oil Change,2024-12-25,2024-12-25,completed,1.3,
+1171,61,1,6,Oil Change,2025-03-25,2025-03-26,completed,1.1,
+1172,426,2,16,Brake Repair,2027-01-04,,scheduled,,
+1173,23,2,17,Oil Change,2025-11-30,2025-12-04,completed,1.5,
+1174,418,2,14,Hydraulic Repair,2026-11-21,2026-11-21,completed,7.3,
+1175,452,1,6,Routine Service,2026-07-12,2026-07-13,completed,2.2,"Parts delayed, job extended"
+1176,413,1,4,Engine Repair,2025-07-17,2025-07-17,completed,9.0,Recommend tyre rotation
+1177,222,3,22,Oil Change,2025-02-18,2025-02-18,completed,1.1,Advised customer on next service
+1178,472,1,5,Routine Service,2026-08-23,2026-08-23,completed,1.5,
+1179,353,1,3,Oil Change,2025-12-23,2025-12-23,completed,0.8,
+1180,151,3,26,Routine Service,2025-05-12,2025-05-12,completed,2.6,
+1181,499,2,14,Oil Change,2026-11-02,2026-11-02,completed,1.4,Advised customer on next service
+1182,13,1,3,Routine Service,2026-06-08,2026-06-08,completed,1.7,
+1183,474,1,2,Electrical Diagnostics,2025-04-28,2025-05-01,completed,4.8,
+1184,220,1,7,Oil Change,2025-09-11,2025-09-12,completed,1.5,
+1185,437,1,2,Tyre Replacement,2025-04-09,2025-04-09,completed,0.5,
+1186,121,4,32,Routine Service,2026-05-07,,overdue,,
+1187,84,3,27,Inspection,2026-11-16,2026-11-16,completed,1.5,
+1188,2,4,37,Brake Repair,2026-01-21,2026-01-24,completed,3.5,
+1189,453,4,35,Inspection,2026-05-27,2026-05-27,completed,1.1,
+1190,425,1,2,Routine Service,2026-10-06,2026-10-06,completed,2.3,
+1191,121,1,3,Routine Service,2025-10-31,2025-11-01,completed,3.3,
+1192,405,4,36,Tyre Replacement,2027-01-15,,scheduled,,"Parts delayed, job extended"
+1193,295,1,5,Electrical Diagnostics,2026-10-27,2026-10-29,completed,3.6,Replaced as per schedule
+1194,314,1,6,Brake Repair,2025-03-13,2025-03-13,completed,1.5,
+1195,301,2,16,Electrical Diagnostics,2025-06-22,2025-06-22,completed,2.1,
+1196,133,1,2,Engine Repair,2025-04-03,,overdue,,Advised customer on next service
+1197,418,1,7,Inspection,2025-10-02,2025-10-03,completed,0.7,Minor oil leak noted
+1198,27,3,26,Oil Change,2026-02-28,2026-03-03,completed,1.0,Minor oil leak noted
+1199,84,3,22,Routine Service,2026-08-21,2026-08-23,completed,2.7,
+1200,414,4,33,Routine Service,2025-10-21,2025-10-21,completed,1.7,Battery nearing end of life
+1201,391,2,17,Tyre Replacement,2025-04-07,2025-04-08,completed,1.8,Recommend tyre rotation
+1202,51,1,7,Brake Repair,2026-04-12,2026-04-12,completed,2.4,Replaced as per schedule
+1203,175,2,17,Routine Service,2025-04-22,2025-04-25,completed,2.6,
+1204,117,4,32,Oil Change,2026-03-02,2026-03-03,completed,0.6,
+1205,451,3,25,Electrical Diagnostics,2025-09-04,2025-09-05,completed,3.1,
+1206,443,4,33,Routine Service,2025-10-10,2025-10-11,completed,2.9,
+1207,132,1,3,Tyre Replacement,2025-07-27,2025-07-31,completed,0.7,
+1208,204,1,5,Tyre Replacement,2026-11-19,,overdue,,Replaced as per schedule
+1209,126,4,34,Brake Repair,2026-12-04,,overdue,,
+1210,73,1,2,Routine Service,2026-02-10,2026-02-12,completed,2.3,Customer reports unusual noise
+1211,268,4,33,Electrical Diagnostics,2025-10-05,2025-10-06,completed,3.8,
+1212,438,1,2,Routine Service,2024-12-31,2024-12-31,completed,2.4,
+1213,440,1,4,Routine Service,2025-03-03,2025-03-04,completed,3.0,
+1214,159,1,4,Brake Repair,2025-01-07,2025-01-09,completed,2.2,
+1215,164,2,14,Oil Change,2025-04-13,2025-04-14,completed,1.4,
+1216,255,1,4,Oil Change,2025-05-28,2025-05-31,completed,0.5,
+1217,389,4,34,Engine Repair,2026-02-26,2026-02-26,completed,4.4,Replaced as per schedule
+1218,32,2,14,Engine Repair,2026-01-18,2026-01-19,completed,9.8,
+1219,111,1,3,Routine Service,2026-06-16,2026-06-16,completed,2.4,
+1220,26,1,4,Routine Service,2026-01-28,2026-01-28,completed,1.8,
+1221,6,4,37,Oil Change,2025-07-20,2025-07-23,completed,1.4,
+1222,71,1,6,Oil Change,2026-03-07,2026-03-09,completed,1.1,
+1223,471,4,36,Inspection,2026-11-16,2026-11-16,completed,0.8,
+1224,121,1,2,Routine Service,2026-11-24,2026-11-26,completed,3.0,
+1225,99,3,25,Tyre Replacement,2026-03-27,2026-03-27,completed,1.4,
+1226,361,1,6,Engine Repair,2025-09-12,2025-09-12,completed,6.5,
+1227,31,1,7,Electrical Diagnostics,2025-05-20,2025-05-20,completed,1.3,
+1228,55,1,4,Oil Change,2025-05-31,2025-05-31,completed,0.6,Minor oil leak noted
+1229,428,2,13,Oil Change,2026-08-11,2026-08-11,completed,0.5,Minor oil leak noted
+1230,95,1,2,Electrical Diagnostics,2025-02-21,2025-02-21,completed,1.3,
+1231,205,2,12,Inspection,2025-12-06,2025-12-09,completed,0.8,Advised customer on next service
+1232,212,1,4,Engine Repair,2026-01-10,2026-01-12,completed,14.4,
+1233,277,2,17,Routine Service,2026-02-01,2026-02-01,completed,1.6,
+1234,66,1,5,Oil Change,2025-06-23,2025-06-23,completed,1.4,Minor oil leak noted
+1235,419,1,5,Oil Change,2026-12-26,,scheduled,,
+1236,170,2,13,Engine Repair,2026-07-10,2026-07-10,completed,6.5,
+1237,223,1,7,Routine Service,2026-05-12,,overdue,,
+1238,434,1,6,Engine Repair,2024-12-31,2025-01-03,completed,10.8,
+1239,396,1,4,Routine Service,2025-08-21,2025-08-21,completed,2.6,
+1240,127,1,3,Routine Service,2025-08-28,2025-08-28,completed,3.1,
+1241,173,3,27,Routine Service,2025-01-24,2025-01-24,completed,2.5,
+1242,151,1,3,Hydraulic Repair,2026-08-19,2026-08-19,completed,5.2,
+1243,47,2,15,Routine Service,2025-11-27,2025-11-27,completed,3.3,
+1244,496,1,5,Oil Change,2026-04-05,2026-04-05,completed,0.7,
+1245,319,1,3,Inspection,2025-06-24,2025-06-24,completed,0.7,
+1246,119,1,5,Electrical Diagnostics,2025-09-27,2025-09-27,completed,4.4,
+1247,62,3,22,Oil Change,2024-12-25,2024-12-25,completed,1.2,
+1248,362,1,3,Routine Service,2025-11-25,2025-11-25,completed,2.0,
+1249,154,4,36,Routine Service,2026-03-18,2026-03-18,completed,2.8,Advised customer on next service
+1250,121,1,7,Engine Repair,2025-11-15,2025-11-15,completed,5.3,Customer reports unusual noise
+1251,253,4,33,Tyre Replacement,2025-07-22,2025-07-23,completed,1.4,
+1252,278,4,34,Tyre Replacement,2025-02-17,2025-02-17,completed,1.3,
+1253,224,2,15,Electrical Diagnostics,2025-06-15,2025-06-15,completed,2.6,Advised customer on next service
+1254,42,1,6,Hydraulic Repair,2025-06-01,2025-06-03,completed,2.1,Advised customer on next service
+1255,388,1,3,Inspection,2026-07-09,2026-07-09,completed,0.8,Customer reports unusual noise
+1256,47,1,3,Engine Repair,2025-08-29,2025-08-29,completed,10.8,Customer reports unusual noise
+1257,336,1,7,Oil Change,2026-03-20,2026-03-20,completed,0.5,
+1258,35,1,2,Oil Change,2025-01-09,2025-01-10,completed,0.5,
+1259,318,1,5,Routine Service,2025-03-26,2025-03-26,completed,2.3,Customer reports unusual noise
+1260,205,1,7,Routine Service,2026-02-22,2026-02-22,completed,3.5,
+1261,117,1,5,Oil Change,2025-03-23,2025-03-23,completed,0.6,Replaced as per schedule
+1262,330,3,24,Inspection,2026-12-20,2026-12-20,completed,0.6,Replaced as per schedule
+1263,200,4,34,Routine Service,2025-04-19,2025-04-19,completed,1.9,
+1264,405,1,6,Routine Service,2025-02-05,2025-02-07,completed,3.1,
+1265,428,3,26,Engine Repair,2025-07-02,2025-07-03,completed,4.5,Warning light cleared after repair
+1266,177,1,3,Oil Change,2026-05-18,2026-05-18,completed,0.9,
+1267,448,2,17,Routine Service,2025-08-08,2025-08-09,completed,2.3,
+1268,362,3,22,Routine Service,2026-08-22,2026-08-22,completed,2.2,
+1269,400,1,2,Brake Repair,2026-08-08,2026-08-08,completed,1.7,
+1270,434,2,12,Tyre Replacement,2025-10-17,2025-10-17,completed,1.9,Warning light cleared after repair
+1271,450,4,35,Oil Change,2025-05-04,2025-05-04,completed,0.7,
+1272,153,1,4,Inspection,2026-06-03,2026-06-03,completed,1.4,Battery nearing end of life
+1273,474,2,12,Engine Repair,2025-01-01,2025-01-01,completed,4.5,
+1274,461,3,25,Routine Service,2025-09-20,2025-09-20,completed,2.0,Battery nearing end of life
+1275,94,2,15,Electrical Diagnostics,2026-08-01,2026-08-02,completed,3.5,
+1276,307,1,5,Hydraulic Repair,2025-07-19,2025-07-19,completed,6.1,Battery nearing end of life
+1277,327,1,2,Oil Change,2026-12-02,2026-12-02,completed,1.4,
+1278,350,1,5,Electrical Diagnostics,2025-07-19,2025-07-19,completed,1.3,
+1279,484,2,16,Engine Repair,2026-09-12,2026-09-16,completed,13.8,
+1280,238,3,22,Routine Service,2026-06-20,2026-06-22,completed,2.7,"Parts delayed, job extended"
+1281,303,4,33,Brake Repair,2025-03-20,2025-03-20,completed,2.3,
+1282,184,3,25,Electrical Diagnostics,2026-03-26,2026-03-26,completed,1.7,
+1283,119,2,14,Brake Repair,2026-10-26,2026-10-28,completed,3.2,
+1284,276,2,12,Routine Service,2026-01-20,2026-01-23,completed,2.0,Replaced as per schedule
+1285,436,3,27,Routine Service,2026-10-25,2026-10-27,completed,2.5,
+1286,28,4,35,Inspection,2026-09-27,2026-09-27,completed,0.5,Customer reports unusual noise
+1287,266,4,32,Electrical Diagnostics,2026-03-31,2026-03-31,completed,1.7,
+1288,168,1,2,Electrical Diagnostics,2026-04-03,2026-04-03,completed,3.3,
+1289,46,2,15,Routine Service,2026-08-19,2026-08-20,completed,3.3,
+1290,208,1,2,Oil Change,2026-06-17,2026-06-17,completed,1.1,
+1291,144,1,6,Routine Service,2026-01-15,2026-01-15,completed,2.0,
+1292,84,1,5,Tyre Replacement,2026-08-23,2026-08-23,completed,1.9,
+1293,208,4,32,Engine Repair,2025-09-02,2025-09-03,completed,9.4,"Parts delayed, job extended"
+1294,158,1,7,Routine Service,2026-03-01,2026-03-02,completed,2.9,
+1295,431,2,13,Inspection,2025-04-21,2025-04-22,completed,1.0,
+1296,266,4,35,Oil Change,2026-02-14,2026-02-14,completed,0.6,
+1297,38,2,16,Routine Service,2026-05-01,,cancelled,,
+1298,342,1,2,Inspection,2025-09-09,2025-09-09,completed,0.7,
+1299,289,1,5,Tyre Replacement,2026-02-01,2026-02-01,completed,1.9,
+1300,303,4,37,Inspection,2025-05-28,2025-05-29,completed,1.3,
+1301,127,3,27,Routine Service,2026-04-23,2026-04-23,completed,2.5,
+1302,131,1,4,Oil Change,2026-09-04,2026-09-04,completed,0.7,
+1303,207,1,2,Routine Service,2025-10-13,2025-10-14,completed,2.8,
+1304,437,1,6,Routine Service,2025-03-03,2025-03-03,completed,1.9,
+1305,277,1,7,Oil Change,2026-01-17,2026-01-18,completed,1.2,
+1306,29,1,3,Brake Repair,2025-01-21,2025-01-21,completed,2.6,
+1307,287,2,16,Inspection,2026-07-02,2026-07-06,completed,0.5,
+1308,190,1,2,Oil Change,2025-03-18,2025-03-18,completed,1.1,Minor oil leak noted
+1309,469,4,34,Engine Repair,2024-12-27,2024-12-28,completed,7.7,Advised customer on next service
+1310,317,2,12,Oil Change,2025-02-12,2025-02-12,completed,1.1,Recommend tyre rotation
+1311,45,3,23,Electrical Diagnostics,2025-02-05,2025-02-05,completed,3.5,
+1312,265,1,2,Oil Change,2025-07-03,2025-07-03,completed,0.8,
+1313,253,2,16,Oil Change,2026-02-19,2026-02-20,completed,0.8,Customer reports unusual noise
+1314,471,4,34,Tyre Replacement,2025-03-22,2025-03-22,completed,1.5,
+1315,19,1,4,Tyre Replacement,2026-05-26,2026-05-26,completed,1.6,
+1316,134,4,35,Routine Service,2026-11-06,2026-11-07,completed,1.7,
+1317,368,4,32,Oil Change,2026-06-26,2026-06-26,completed,1.3,
+1318,349,1,3,Routine Service,2027-01-16,,scheduled,,Recommend tyre rotation
+1319,469,2,17,Hydraulic Repair,2025-10-02,2025-10-03,completed,2.1,
+1320,165,3,22,Routine Service,2026-01-16,2026-01-16,completed,2.7,
+1321,29,3,25,Inspection,2025-10-24,2025-10-24,completed,1.4,
+1322,391,2,12,Electrical Diagnostics,2026-05-22,2026-05-23,completed,2.9,
+1323,307,1,7,Engine Repair,2026-11-30,2026-12-04,completed,14.4,Warning light cleared after repair
+1324,50,1,4,Oil Change,2026-07-18,2026-07-18,completed,0.9,Replaced as per schedule
+1325,207,4,37,Routine Service,2026-11-09,,cancelled,,Recommend tyre rotation
+1326,116,2,12,Tyre Replacement,2026-04-22,2026-04-22,completed,1.6,Customer reports unusual noise
+1327,149,1,6,Oil Change,2026-07-30,2026-07-30,completed,0.8,
+1328,193,1,2,Inspection,2025-05-11,2025-05-11,completed,1.0,Recommend tyre rotation
+1329,249,4,32,Hydraulic Repair,2025-07-30,2025-07-30,completed,2.3,
+1330,22,1,2,Oil Change,2026-01-04,2026-01-05,completed,1.4,Minor oil leak noted
+1331,441,1,2,Routine Service,2025-06-07,2025-06-08,completed,2.8,Advised customer on next service
+1332,174,1,5,Routine Service,2026-01-04,2026-01-05,completed,2.2,
+1333,367,1,5,Oil Change,2025-12-13,2025-12-16,completed,1.4,
+1334,383,3,27,Brake Repair,2025-10-09,2025-10-09,completed,1.7,
+1335,200,1,3,Routine Service,2025-10-07,2025-10-09,completed,3.0,
+1336,27,2,12,Oil Change,2025-08-18,,cancelled,,
+1337,416,1,6,Oil Change,2026-02-27,2026-02-27,completed,0.9,
+1338,187,1,3,Routine Service,2026-11-18,2026-11-18,completed,2.9,
+1339,415,2,14,Routine Service,2026-06-13,2026-06-13,completed,1.8,Replaced as per schedule
+1340,227,1,5,Brake Repair,2025-09-17,2025-09-17,completed,1.7,
+1341,389,2,16,Electrical Diagnostics,2026-06-18,2026-06-22,completed,4.7,
+1342,100,3,25,Inspection,2025-09-17,2025-09-17,completed,0.9,
+1343,192,1,3,Tyre Replacement,2025-08-26,,overdue,,
+1344,434,3,26,Oil Change,2025-09-18,2025-09-18,completed,1.1,
+1345,251,1,3,Routine Service,2026-11-27,,overdue,,
+1346,109,1,6,Hydraulic Repair,2026-02-08,2026-02-08,completed,7.2,
+1347,317,3,24,Engine Repair,2025-06-08,2025-06-11,completed,11.5,
+1348,73,1,3,Routine Service,2025-01-12,2025-01-12,completed,3.5,Warning light cleared after repair
+1349,71,1,7,Routine Service,2025-03-03,2025-03-03,completed,3.3,Battery nearing end of life
+1350,65,1,5,Inspection,2025-11-17,2025-11-18,completed,1.1,Warning light cleared after repair
+1351,64,3,25,Routine Service,2025-10-08,,overdue,,Advised customer on next service
+1352,95,2,17,Engine Repair,2027-01-02,,scheduled,,
+1353,253,2,13,Oil Change,2025-03-08,2025-03-09,completed,1.2,Minor oil leak noted
+1354,27,3,24,Routine Service,2026-09-11,2026-09-12,completed,3.1,"Parts delayed, job extended"
+1355,243,1,2,Electrical Diagnostics,2025-05-05,2025-05-05,completed,3.7,
+1356,292,4,35,Inspection,2025-06-02,2025-06-02,completed,1.2,Recommend tyre rotation
+1357,325,4,35,Engine Repair,2025-09-15,,cancelled,,
+1358,145,1,6,Brake Repair,2026-05-02,2026-05-02,completed,2.8,Battery nearing end of life
+1359,219,3,24,Routine Service,2025-11-07,2025-11-07,completed,2.9,
+1360,66,1,6,Routine Service,2025-09-10,2025-09-10,completed,1.7,
+1361,316,4,33,Routine Service,2025-09-04,2025-09-05,completed,1.9,
+1362,361,4,34,Inspection,2025-06-15,2025-06-18,completed,0.7,
+1363,237,3,22,Engine Repair,2026-05-30,2026-05-30,completed,14.9,Battery nearing end of life
+1364,26,1,7,Oil Change,2025-07-13,2025-07-13,completed,1.1,
+1365,264,2,14,Oil Change,2026-07-24,2026-07-24,completed,1.4,
+1366,79,4,32,Routine Service,2026-06-30,2026-07-02,completed,2.3,
+1367,183,3,27,Inspection,2026-05-23,2026-05-23,completed,1.0,
+1368,485,1,4,Oil Change,2026-05-10,2026-05-14,completed,0.7,
+1369,267,2,16,Electrical Diagnostics,2025-05-05,2025-05-05,completed,1.3,
+1370,134,2,16,Routine Service,2026-04-18,2026-04-18,completed,3.1,
+1371,9,1,4,Oil Change,2026-04-16,2026-04-17,completed,1.0,
+1372,330,1,7,Oil Change,2025-11-26,2025-11-26,completed,1.2,"Parts delayed, job extended"
+1373,343,2,15,Brake Repair,2026-10-05,2026-10-06,completed,3.0,
+1374,186,1,2,Oil Change,2025-10-22,2025-10-22,completed,0.7,
+1375,328,2,17,Inspection,2025-01-09,2025-01-09,completed,1.1,
+1376,72,2,13,Tyre Replacement,2026-12-25,,scheduled,,Customer reports unusual noise
+1377,411,1,6,Routine Service,2026-08-27,,cancelled,,"Parts delayed, job extended"
+1378,313,1,3,Engine Repair,2025-11-05,2025-11-05,completed,10.8,
+1379,490,3,22,Inspection,2026-05-30,2026-05-31,completed,1.5,
+1380,370,1,6,Routine Service,2027-01-01,,scheduled,,
+1381,403,4,37,Tyre Replacement,2026-05-31,2026-05-31,completed,1.4,Warning light cleared after repair
+1382,185,1,6,Electrical Diagnostics,2025-10-03,2025-10-03,completed,2.9,
+1383,2,1,6,Oil Change,2025-07-27,2025-07-28,completed,1.2,
+1384,257,3,25,Routine Service,2025-12-26,2025-12-26,completed,2.3,
+1385,121,3,23,Routine Service,2026-10-21,2026-10-21,completed,2.5,
+1386,424,1,5,Brake Repair,2025-11-09,2025-11-11,completed,3.3,
+1387,133,3,25,Routine Service,2026-05-13,2026-05-13,completed,2.5,
+1388,108,1,6,Oil Change,2025-02-25,2025-02-26,completed,1.1,
+1389,227,2,13,Oil Change,2025-01-07,2025-01-07,completed,0.7,
+1390,480,3,22,Tyre Replacement,2026-09-29,2026-09-30,completed,1.3,
+1391,332,2,15,Electrical Diagnostics,2026-10-23,2026-10-23,completed,4.1,
+1392,4,1,6,Inspection,2025-01-27,2025-01-27,completed,1.1,Advised customer on next service
+1393,302,1,6,Brake Repair,2025-08-14,2025-08-17,completed,2.8,
+1394,216,2,16,Brake Repair,2026-02-17,2026-02-18,completed,3.7,
+1395,7,2,17,Engine Repair,2025-04-03,2025-04-05,completed,11.9,
+1396,175,3,24,Electrical Diagnostics,2026-03-16,2026-03-16,completed,1.5,Battery nearing end of life
+1397,135,1,6,Routine Service,2026-06-24,2026-06-28,completed,2.1,
+1398,206,2,14,Brake Repair,2026-09-24,2026-09-26,completed,3.4,
+1399,225,2,15,Inspection,2026-06-24,2026-06-26,completed,0.7,
+1400,412,1,5,Electrical Diagnostics,2026-05-29,2026-05-29,completed,2.9,
+1401,372,4,32,Engine Repair,2025-02-26,2025-03-01,completed,11.4,
+1402,232,1,7,Electrical Diagnostics,2026-11-06,2026-11-06,completed,1.4,
+1403,425,2,17,Routine Service,2026-10-29,2026-10-29,completed,3.1,"Parts delayed, job extended"
+1404,191,1,7,Routine Service,2025-09-07,2025-09-07,completed,3.1,Battery nearing end of life
+1405,364,1,2,Routine Service,2025-12-09,2025-12-09,completed,2.6,
+1406,7,4,32,Inspection,2026-05-30,2026-05-30,completed,1.1,
+1407,483,4,33,Routine Service,2025-10-24,2025-10-25,completed,2.3,
+1408,377,2,17,Inspection,2025-04-28,2025-04-28,completed,1.1,Warning light cleared after repair
+1409,395,4,35,Inspection,2026-10-01,2026-10-04,completed,0.5,
+1410,300,4,32,Oil Change,2026-07-15,2026-07-15,completed,1.0,Minor oil leak noted
+1411,469,1,2,Routine Service,2025-05-07,2025-05-09,completed,1.8,
+1412,21,4,37,Routine Service,2026-03-14,,cancelled,,
+1413,457,1,7,Oil Change,2025-01-06,2025-01-08,completed,1.1,
+1414,316,1,4,Routine Service,2025-02-23,2025-02-25,completed,3.3,
+1415,127,1,3,Brake Repair,2025-02-27,2025-02-28,completed,2.4,
+1416,249,1,4,Electrical Diagnostics,2025-03-25,2025-03-25,completed,1.9,
+1417,370,4,34,Inspection,2025-10-12,2025-10-12,completed,1.0,
+1418,93,2,16,Brake Repair,2024-12-21,2024-12-22,completed,3.9,Recommend tyre rotation
+1419,298,1,2,Engine Repair,2025-04-17,2025-04-18,completed,9.5,
+1420,8,1,5,Brake Repair,2026-05-12,2026-05-12,completed,2.8,Recommend tyre rotation
+1421,371,2,13,Tyre Replacement,2025-03-18,2025-03-18,completed,1.0,
+1422,324,4,35,Routine Service,2026-07-05,2026-07-05,completed,1.6,
+1423,209,3,22,Electrical Diagnostics,2025-05-16,2025-05-18,completed,3.6,Replaced as per schedule
+1424,207,1,2,Routine Service,2025-06-28,,cancelled,,
+1425,172,3,24,Inspection,2026-12-03,2026-12-03,completed,1.3,Replaced as per schedule
+1426,50,1,5,Routine Service,2026-02-12,2026-02-12,completed,1.7,
+1427,458,4,36,Routine Service,2025-05-14,2025-05-16,completed,2.1,Recommend tyre rotation
+1428,91,1,7,Routine Service,2025-01-18,2025-01-19,completed,2.7,Replaced as per schedule
+1429,274,1,2,Routine Service,2025-07-06,2025-07-06,completed,1.9,
+1430,125,1,5,Engine Repair,2026-11-16,2026-11-16,completed,7.7,
+1431,407,1,6,Routine Service,2026-03-06,2026-03-06,completed,3.0,
+1432,321,4,34,Inspection,2026-10-29,2026-10-30,completed,0.9,
+1433,426,2,12,Routine Service,2025-11-28,2025-12-02,completed,3.5,
+1434,190,4,36,Electrical Diagnostics,2025-02-21,2025-02-21,completed,2.2,Recommend tyre rotation
+1435,190,4,34,Routine Service,2026-01-28,2026-01-28,completed,2.0,Minor oil leak noted
+1436,128,1,7,Routine Service,2026-01-22,2026-01-22,completed,2.1,
+1437,235,3,25,Engine Repair,2025-07-10,2025-07-10,completed,6.7,"Parts delayed, job extended"
+1438,14,1,7,Oil Change,2026-06-25,2026-06-25,completed,1.1,Replaced as per schedule
+1439,336,2,12,Routine Service,2025-08-28,2025-08-30,completed,2.4,
+1440,491,3,26,Brake Repair,2025-05-13,2025-05-13,completed,2.0,Replaced as per schedule
+1441,95,1,3,Routine Service,2026-08-05,,overdue,,
+1442,199,1,5,Hydraulic Repair,2025-07-19,2025-07-19,completed,2.7,"Parts delayed, job extended"
+1443,421,2,17,Brake Repair,2025-03-12,,overdue,,Minor oil leak noted
+1444,360,3,26,Inspection,2026-04-06,2026-04-06,completed,1.5,Warning light cleared after repair
+1445,112,3,22,Routine Service,2025-04-07,,cancelled,,Recommend tyre rotation
+1446,403,1,5,Electrical Diagnostics,2026-12-26,,scheduled,,
+1447,375,3,22,Brake Repair,2025-07-08,2025-07-08,completed,2.2,
+1448,280,1,7,Electrical Diagnostics,2025-02-22,,cancelled,,
+1449,253,1,4,Tyre Replacement,2026-07-01,2026-07-01,completed,2.0,
+1450,435,4,33,Oil Change,2025-01-29,2025-01-29,completed,1.4,
+1451,17,1,6,Electrical Diagnostics,2026-08-29,2026-08-29,completed,1.5,
+1452,155,4,32,Brake Repair,2025-07-23,2025-07-23,completed,1.7,
+1453,52,2,12,Routine Service,2025-03-12,2025-03-12,completed,3.2,
+1454,70,2,12,Oil Change,2025-06-04,,cancelled,,
+1455,412,1,2,Tyre Replacement,2025-05-05,2025-05-05,completed,1.4,
+1456,151,1,2,Inspection,2025-08-22,2025-08-26,completed,0.5,
+1457,155,1,5,Tyre Replacement,2025-04-25,2025-04-29,completed,0.8,
+1458,450,3,22,Routine Service,2025-11-29,2025-11-29,completed,2.7,
+1459,130,1,4,Engine Repair,2025-06-18,2025-06-18,completed,7.7,Advised customer on next service
+1460,299,3,24,Brake Repair,2026-06-07,2026-06-10,completed,2.6,
+1461,303,3,24,Inspection,2026-03-09,2026-03-12,completed,1.4,Recommend tyre rotation
+1462,399,4,33,Oil Change,2026-03-25,2026-03-25,completed,0.7,
+1463,244,1,4,Routine Service,2026-10-21,2026-10-21,completed,1.9,
+1464,399,4,32,Hydraulic Repair,2026-10-05,,overdue,,
+1465,278,3,22,Tyre Replacement,2026-05-02,2026-05-02,completed,1.2,Replaced as per schedule
+1466,83,1,3,Routine Service,2025-06-24,2025-06-24,completed,1.5,Recommend tyre rotation
+1467,303,1,4,Brake Repair,2025-03-25,2025-03-26,completed,2.2,
+1468,456,3,23,Hydraulic Repair,2025-12-11,2025-12-13,completed,7.7,
+1469,304,4,35,Routine Service,2025-10-13,2025-10-14,completed,2.8,
+1470,269,1,6,Routine Service,2025-01-07,2025-01-07,completed,2.1,
+1471,403,3,22,Electrical Diagnostics,2026-10-23,2026-10-23,completed,2.6,
+1472,329,2,16,Brake Repair,2025-08-06,2025-08-06,completed,2.4,
+1473,286,1,3,Brake Repair,2025-03-30,2025-03-31,completed,3.3,
+1474,417,1,4,Oil Change,2026-05-09,2026-05-09,completed,0.8,
+1475,291,3,24,Tyre Replacement,2025-05-26,2025-05-28,completed,1.1,
+1476,216,1,4,Oil Change,2026-01-05,2026-01-05,completed,0.9,Minor oil leak noted
+1477,340,1,6,Brake Repair,2025-02-18,2025-02-18,completed,1.6,Battery nearing end of life
+1478,397,4,33,Engine Repair,2025-11-16,2025-11-18,completed,10.4,
+1479,109,1,2,Routine Service,2025-09-27,2025-09-28,completed,2.1,
+1480,174,1,6,Oil Change,2025-01-19,2025-01-21,completed,1.1,
+1481,32,3,23,Routine Service,2026-10-24,2026-10-25,completed,2.9,Advised customer on next service
+1482,472,2,13,Engine Repair,2025-02-06,2025-02-09,completed,5.7,
+1483,227,2,13,Routine Service,2026-08-27,2026-08-27,completed,2.1,
+1484,303,2,16,Routine Service,2025-07-23,2025-07-27,completed,1.5,Advised customer on next service
+1485,257,2,14,Routine Service,2024-12-28,2024-12-28,completed,1.7,
+1486,330,1,3,Routine Service,2026-05-06,2026-05-06,completed,1.6,Customer reports unusual noise
+1487,193,4,35,Routine Service,2026-12-23,,scheduled,,Battery nearing end of life
+1488,33,1,6,Brake Repair,2025-11-02,2025-11-02,completed,4.0,
+1489,373,1,7,Engine Repair,2025-08-17,2025-08-17,completed,11.5,
+1490,193,3,23,Routine Service,2026-03-20,2026-03-21,completed,2.7,
+1491,499,4,37,Brake Repair,2026-03-04,2026-03-04,completed,3.1,
+1492,332,2,15,Oil Change,2026-10-30,2026-10-31,completed,0.6,Replaced as per schedule
+1493,321,4,32,Brake Repair,2026-01-20,2026-01-20,completed,2.6,
+1494,64,2,12,Brake Repair,2025-05-11,2025-05-12,completed,3.3,
+1495,434,1,2,Routine Service,2025-01-31,2025-02-01,completed,2.4,
+1496,77,3,22,Inspection,2025-07-21,2025-07-21,completed,1.1,
+1497,436,3,23,Oil Change,2026-04-25,2026-04-25,completed,0.8,
+1498,37,1,3,Inspection,2026-06-10,2026-06-10,completed,1.3,
+1499,16,4,33,Hydraulic Repair,2026-12-08,2026-12-08,completed,4.6,
+1500,250,1,4,Routine Service,2025-08-03,,cancelled,,
+1501,251,1,5,Inspection,2025-11-07,2025-11-07,completed,1.0,
+1502,271,1,5,Oil Change,2025-06-02,2025-06-04,completed,1.1,
+1503,209,1,5,Electrical Diagnostics,2026-08-05,2026-08-05,completed,2.3,
+1504,385,2,15,Oil Change,2025-06-22,2025-06-22,completed,0.8,Battery nearing end of life
+1505,68,1,7,Brake Repair,2026-01-05,2026-01-05,completed,3.5,Battery nearing end of life
+1506,440,1,6,Inspection,2025-10-15,2025-10-15,completed,0.5,Advised customer on next service
+1507,48,2,13,Routine Service,2025-08-26,2025-08-27,completed,3.3,
+1508,228,1,7,Routine Service,2025-08-02,2025-08-04,completed,3.1,
+1509,457,3,24,Inspection,2026-05-20,2026-05-20,completed,1.3,
+1510,446,1,3,Brake Repair,2026-02-27,2026-02-28,completed,2.5,
+1511,371,1,3,Electrical Diagnostics,2026-01-15,2026-01-15,completed,3.7,
+1512,470,2,12,Oil Change,2025-04-16,2025-04-16,completed,1.1,
+1513,192,3,22,Routine Service,2025-03-10,2025-03-10,completed,2.3,
+1514,111,3,26,Inspection,2026-10-06,2026-10-07,completed,0.8,
+1515,32,1,2,Routine Service,2025-12-12,2025-12-14,completed,2.2,
+1516,112,2,14,Oil Change,2026-05-22,2026-05-22,completed,1.1,Minor oil leak noted
+1517,282,1,6,Routine Service,2025-01-28,2025-01-28,completed,3.3,Warning light cleared after repair
+1518,217,2,15,Routine Service,2026-01-19,2026-01-19,completed,2.9,Warning light cleared after repair
+1519,369,1,6,Oil Change,2025-07-21,2025-07-21,completed,1.1,Recommend tyre rotation
+1520,127,2,16,Brake Repair,2025-06-06,2025-06-06,completed,3.1,Battery nearing end of life
+1521,417,2,16,Routine Service,2026-05-01,2026-05-01,completed,3.1,
+1522,175,4,35,Routine Service,2025-06-22,2025-06-22,completed,2.7,
+1523,190,3,23,Engine Repair,2025-11-13,2025-11-13,completed,15.3,
+1524,419,4,36,Routine Service,2026-07-21,2026-07-21,completed,2.9,Battery nearing end of life
+1525,241,3,22,Oil Change,2025-04-23,2025-04-23,completed,0.6,Battery nearing end of life
+1526,38,1,4,Routine Service,2025-05-14,2025-05-15,completed,2.5,
+1527,338,4,37,Oil Change,2026-03-23,,overdue,,Minor oil leak noted
+1528,479,2,17,Routine Service,2026-04-21,2026-04-21,completed,2.7,
+1529,349,4,33,Oil Change,2025-10-11,2025-10-11,completed,1.1,
+1530,350,1,5,Electrical Diagnostics,2026-09-21,2026-09-22,completed,1.5,Replaced as per schedule
+1531,186,2,13,Tyre Replacement,2026-02-25,2026-02-25,completed,1.2,
+1532,20,1,2,Electrical Diagnostics,2026-01-31,2026-02-03,completed,2.7,Customer reports unusual noise
+1533,368,1,5,Routine Service,2025-11-30,2025-12-02,completed,3.3,Recommend tyre rotation
+1534,96,2,15,Routine Service,2026-07-27,2026-07-27,completed,2.0,
+1535,355,3,25,Routine Service,2025-12-29,2025-12-29,completed,2.1,
+1536,2,1,7,Routine Service,2026-11-12,,overdue,,Minor oil leak noted
+1537,341,1,7,Routine Service,2026-01-11,2026-01-11,completed,2.7,
+1538,489,3,27,Tyre Replacement,2026-12-03,,overdue,,
+1539,164,4,33,Inspection,2026-01-15,2026-01-16,completed,1.4,
+1540,46,1,2,Inspection,2026-08-16,2026-08-18,completed,1.1,Battery nearing end of life
+1541,267,1,4,Routine Service,2026-06-18,,cancelled,,Warning light cleared after repair
+1542,172,1,4,Tyre Replacement,2026-06-30,2026-07-01,completed,0.8,
+1543,325,2,13,Oil Change,2026-02-21,2026-02-21,completed,1.1,
+1544,346,2,14,Tyre Replacement,2026-07-29,2026-07-29,completed,1.5,Battery nearing end of life
+1545,113,4,32,Routine Service,2025-01-27,,cancelled,,
+1546,485,3,23,Routine Service,2024-12-29,2024-12-29,completed,3.4,
+1547,158,2,13,Routine Service,2026-04-20,,overdue,,
+1548,183,3,22,Tyre Replacement,2026-02-09,2026-02-09,completed,1.5,Battery nearing end of life
+1549,270,3,22,Inspection,2025-03-20,2025-03-20,completed,1.3,
+1550,236,1,3,Inspection,2025-06-27,2025-06-27,completed,1.0,
+1551,6,3,25,Brake Repair,2026-10-11,2026-10-14,completed,4.0,
+1552,276,1,4,Inspection,2026-08-07,2026-08-09,completed,1.1,Recommend tyre rotation
+1553,175,2,13,Electrical Diagnostics,2026-03-10,2026-03-11,completed,3.0,Warning light cleared after repair
+1554,482,1,5,Inspection,2025-04-11,2025-04-12,completed,0.8,
+1555,97,4,33,Brake Repair,2026-08-17,,cancelled,,
+1556,445,4,36,Oil Change,2026-06-19,2026-06-20,completed,1.3,
+1557,139,3,26,Brake Repair,2026-03-23,2026-03-25,completed,2.4,
+1558,329,1,3,Routine Service,2025-01-08,2025-01-09,completed,1.8,
+1559,428,2,13,Tyre Replacement,2026-07-29,2026-07-29,completed,1.5,
+1560,209,4,37,Electrical Diagnostics,2026-07-18,2026-07-18,completed,1.2,
+1561,364,1,6,Oil Change,2026-03-28,2026-03-28,completed,1.3,
+1562,453,1,7,Electrical Diagnostics,2025-09-30,2025-10-03,completed,4.8,
+1563,404,3,24,Routine Service,2026-01-06,2026-01-06,completed,1.6,
+1564,447,1,4,Routine Service,2026-07-19,2026-07-19,completed,3.4,
+1565,161,1,7,Routine Service,2026-04-06,2026-04-06,completed,1.5,
+1566,337,1,3,Engine Repair,2027-01-06,,scheduled,,
+1567,173,1,2,Engine Repair,2027-01-01,,scheduled,,
+1568,31,3,26,Oil Change,2025-06-18,2025-06-18,completed,0.7,
+1569,144,4,36,Routine Service,2025-07-09,2025-07-10,completed,2.4,
+1570,497,1,2,Electrical Diagnostics,2025-02-23,2025-02-23,completed,5.0,Customer reports unusual noise
+1571,176,1,6,Routine Service,2025-03-27,2025-03-27,completed,3.3,Battery nearing end of life
+1572,409,4,32,Electrical Diagnostics,2025-05-15,2025-05-15,completed,1.1,
+1573,419,2,17,Routine Service,2026-01-14,2026-01-16,completed,2.2,
+1574,347,1,2,Oil Change,2025-09-12,2025-09-12,completed,0.5,
+1575,166,2,14,Routine Service,2025-12-08,2025-12-08,completed,2.9,
+1576,243,4,35,Routine Service,2026-04-01,2026-04-01,completed,2.3,
+1577,494,3,27,Oil Change,2025-06-09,2025-06-09,completed,0.6,
+1578,270,4,37,Routine Service,2026-03-18,2026-03-18,completed,2.7,Warning light cleared after repair
+1579,124,4,36,Routine Service,2026-08-25,2026-08-25,completed,3.0,
+1580,470,4,37,Engine Repair,2026-12-31,,scheduled,,Replaced as per schedule
+1581,486,3,24,Routine Service,2025-08-12,2025-08-12,completed,2.6,
+1582,78,1,3,Routine Service,2026-02-04,2026-02-04,completed,2.9,
+1583,242,1,5,Oil Change,2026-04-12,2026-04-13,completed,0.6,
+1584,133,1,7,Routine Service,2025-07-16,2025-07-16,completed,3.3,
+1585,335,3,26,Engine Repair,2026-04-30,2026-05-01,completed,5.3,Advised customer on next service
+1586,310,4,34,Routine Service,2025-02-24,2025-02-24,completed,1.8,Minor oil leak noted
+1587,375,1,6,Brake Repair,2025-05-29,2025-05-29,completed,2.1,
+1588,112,2,15,Electrical Diagnostics,2025-04-16,2025-04-16,completed,3.3,
+1589,431,1,3,Electrical Diagnostics,2025-02-16,2025-02-16,completed,1.0,
+1590,194,2,16,Electrical Diagnostics,2026-05-11,2026-05-11,completed,1.9,
+1591,232,1,7,Electrical Diagnostics,2025-02-07,2025-02-08,completed,3.9,Minor oil leak noted
+1592,75,2,16,Routine Service,2025-03-29,2025-03-31,completed,3.2,
+1593,193,2,13,Routine Service,2025-05-22,2025-05-22,completed,2.8,Warning light cleared after repair
+1594,351,4,37,Electrical Diagnostics,2026-01-21,2026-01-22,completed,3.5,Customer reports unusual noise
+1595,349,4,35,Routine Service,2025-08-29,2025-08-30,completed,2.4,
+1596,12,1,7,Oil Change,2026-12-25,,scheduled,,Battery nearing end of life
+1597,468,1,3,Routine Service,2025-09-22,2025-09-24,completed,1.6,
+1598,191,1,6,Routine Service,2025-03-13,2025-03-14,completed,2.1,Recommend tyre rotation
+1599,422,1,5,Routine Service,2026-05-15,2026-05-15,completed,3.0,
+1600,380,4,35,Oil Change,2026-06-30,2026-06-30,completed,0.9,Replaced as per schedule
+1601,147,1,7,Engine Repair,2025-05-13,2025-05-14,completed,12.6,
+1602,105,1,7,Electrical Diagnostics,2025-04-13,2025-04-13,completed,4.1,
+1603,96,1,6,Routine Service,2026-01-31,,overdue,,
+1604,107,2,15,Inspection,2025-01-17,2025-01-17,completed,0.9,
+1605,199,4,32,Electrical Diagnostics,2025-07-30,2025-07-30,completed,4.8,"Parts delayed, job extended"
+1606,117,1,2,Oil Change,2025-12-08,2025-12-08,completed,1.5,
+1607,479,1,3,Routine Service,2025-10-03,2025-10-06,completed,1.6,
+1608,232,2,14,Routine Service,2026-04-26,2026-04-26,completed,1.7,Minor oil leak noted
+1609,347,3,27,Oil Change,2026-06-07,2026-06-09,completed,1.0,Battery nearing end of life
+1610,477,1,2,Inspection,2025-04-13,2025-04-15,completed,1.3,
+1611,183,1,6,Brake Repair,2026-06-21,2026-06-25,completed,3.7,Replaced as per schedule
+1612,425,2,14,Routine Service,2025-12-16,2025-12-16,completed,3.2,
+1613,46,4,36,Oil Change,2026-11-27,,overdue,,
+1614,455,1,3,Brake Repair,2026-12-05,2026-12-06,completed,3.1,Replaced as per schedule
+1615,100,1,3,Oil Change,2025-03-09,2025-03-11,completed,0.8,
+1616,309,1,7,Hydraulic Repair,2025-06-06,2025-06-07,completed,4.2,
+1617,349,2,12,Tyre Replacement,2025-05-26,2025-05-26,completed,1.6,
+1618,225,1,6,Engine Repair,2026-12-08,,overdue,,
+1619,451,3,24,Inspection,2026-05-10,2026-05-12,completed,1.4,Advised customer on next service
+1620,362,4,32,Routine Service,2026-12-03,2026-12-03,completed,2.7,
+1621,396,1,2,Brake Repair,2025-11-07,2025-11-08,completed,3.0,Battery nearing end of life
+1622,339,4,36,Oil Change,2026-06-25,2026-06-26,completed,1.4,Advised customer on next service
+1623,326,1,7,Electrical Diagnostics,2025-03-26,2025-03-26,completed,1.3,Battery nearing end of life
+1624,355,2,13,Routine Service,2026-12-14,2026-12-14,completed,3.3,
+1625,316,3,27,Oil Change,2025-08-13,2025-08-13,completed,1.2,Warning light cleared after repair
+1626,149,1,6,Routine Service,2025-09-24,2025-09-28,completed,1.6,
+1627,158,1,2,Oil Change,2025-04-20,2025-04-20,completed,1.2,
+1628,180,2,17,Routine Service,2025-02-25,2025-02-25,completed,2.1,
+1629,325,2,13,Tyre Replacement,2026-01-19,2026-01-20,completed,1.7,Warning light cleared after repair
+1630,304,1,3,Inspection,2025-08-25,2025-08-26,completed,0.9,
+1631,217,3,26,Tyre Replacement,2025-12-11,2025-12-11,completed,0.6,Replaced as per schedule
+1632,402,1,7,Electrical Diagnostics,2026-09-28,2026-09-28,completed,2.5,
+1633,413,2,16,Oil Change,2025-08-13,,cancelled,,Battery nearing end of life
+1634,190,4,36,Routine Service,2026-01-15,2026-01-16,completed,3.0,
+1635,197,4,36,Inspection,2025-11-23,2025-11-23,completed,0.7,
+1636,12,1,6,Brake Repair,2026-09-30,2026-09-30,completed,3.1,
+1637,414,4,35,Inspection,2025-10-07,2025-10-07,completed,0.6,
+1638,208,1,2,Oil Change,2026-07-06,2026-07-06,completed,1.3,
+1639,479,1,7,Routine Service,2026-09-07,2026-09-08,completed,2.5,
+1640,55,4,37,Oil Change,2025-01-12,2025-01-14,completed,0.9,"Parts delayed, job extended"
+1641,173,4,35,Oil Change,2026-03-08,2026-03-08,completed,0.8,
+1642,455,1,4,Electrical Diagnostics,2026-12-01,2026-12-05,completed,3.4,
+1643,172,2,17,Electrical Diagnostics,2026-08-03,2026-08-03,completed,2.4,"Parts delayed, job extended"
+1644,426,2,14,Electrical Diagnostics,2026-03-22,2026-03-25,completed,4.4,
+1645,220,3,24,Engine Repair,2026-05-31,,overdue,,Minor oil leak noted
+1646,390,2,14,Electrical Diagnostics,2026-07-30,2026-07-31,completed,4.4,
+1647,12,4,33,Electrical Diagnostics,2026-03-15,2026-03-15,completed,2.3,
+1648,441,4,37,Oil Change,2026-05-06,2026-05-06,completed,1.3,Warning light cleared after repair
+1649,130,1,7,Oil Change,2026-08-22,2026-08-22,completed,1.1,
+1650,346,1,4,Inspection,2026-03-16,2026-03-16,completed,1.2,
+1651,25,1,2,Oil Change,2026-03-23,2026-03-25,completed,1.0,
+1652,483,2,17,Oil Change,2025-02-01,2025-02-04,completed,1.1,
+1653,123,4,37,Inspection,2025-11-28,2025-11-28,completed,0.7,
+1654,404,4,32,Routine Service,2025-08-23,2025-08-23,completed,2.6,"Parts delayed, job extended"
+1655,182,2,14,Routine Service,2025-07-13,2025-07-13,completed,3.0,
+1656,404,3,26,Routine Service,2025-10-01,2025-10-02,completed,2.2,
+1657,176,4,34,Routine Service,2026-10-22,2026-10-22,completed,2.2,Warning light cleared after repair
+1658,350,3,22,Inspection,2025-01-27,2025-01-27,completed,1.5,
+1659,36,1,4,Routine Service,2026-08-11,,overdue,,
+1660,423,1,7,Oil Change,2026-08-25,2026-08-25,completed,0.9,
+1661,53,1,3,Electrical Diagnostics,2026-03-24,2026-03-24,completed,2.7,
+1662,392,2,17,Tyre Replacement,2024-12-21,2024-12-21,completed,1.4,
+1663,176,2,12,Inspection,2026-06-13,2026-06-13,completed,1.2,
+1664,355,3,26,Routine Service,2026-12-12,2026-12-12,completed,2.1,"Parts delayed, job extended"
+1665,29,1,2,Oil Change,2026-06-18,2026-06-18,completed,1.0,
+1666,130,3,24,Oil Change,2025-06-10,2025-06-10,completed,0.8,Warning light cleared after repair
+1667,448,4,33,Tyre Replacement,2026-05-21,2026-05-21,completed,1.0,Minor oil leak noted
+1668,471,2,13,Oil Change,2024-12-29,2024-12-29,completed,0.7,
+1669,187,3,25,Tyre Replacement,2026-07-07,2026-07-07,completed,1.4,
+1670,414,4,32,Oil Change,2026-01-10,2026-01-11,completed,0.7,
+1671,160,4,32,Oil Change,2026-07-04,2026-07-05,completed,1.2,
+1672,97,3,23,Routine Service,2025-11-05,2025-11-05,completed,2.7,
+1673,80,1,2,Oil Change,2025-03-20,2025-03-20,completed,0.7,Recommend tyre rotation
+1674,98,1,2,Routine Service,2026-03-26,2026-03-26,completed,2.9,
+1675,209,3,23,Engine Repair,2025-10-29,2025-10-31,completed,5.4,
+1676,209,4,36,Inspection,2025-09-20,2025-09-20,completed,0.8,Replaced as per schedule
+1677,12,1,7,Oil Change,2026-01-16,,overdue,,
+1678,316,1,7,Routine Service,2027-01-04,,scheduled,,"Parts delayed, job extended"
+1679,69,1,6,Engine Repair,2025-05-14,2025-05-14,completed,5.5,
+1680,399,1,6,Oil Change,2025-07-07,2025-07-07,completed,1.3,
+1681,292,3,27,Routine Service,2026-09-30,2026-10-03,completed,2.2,Advised customer on next service
+1682,238,1,4,Inspection,2026-09-12,2026-09-12,completed,1.3,
+1683,481,3,22,Routine Service,2025-10-19,2025-10-22,completed,3.1,
+1684,486,1,5,Oil Change,2025-02-03,2025-02-03,completed,1.3,
+1685,231,1,6,Inspection,2025-12-05,2025-12-05,completed,0.8,Recommend tyre rotation
+1686,224,3,23,Oil Change,2025-01-26,2025-01-26,completed,1.1,
+1687,272,2,17,Oil Change,2026-01-15,2026-01-16,completed,1.4,
+1688,491,3,23,Routine Service,2026-08-18,2026-08-18,completed,1.7,
+1689,247,1,5,Engine Repair,2025-03-12,2025-03-13,completed,6.6,Recommend tyre rotation
+1690,374,4,36,Routine Service,2025-11-16,2025-11-16,completed,3.4,
+1691,375,1,4,Routine Service,2026-03-17,2026-03-17,completed,2.2,Minor oil leak noted
+1692,374,1,6,Oil Change,2025-09-08,2025-09-09,completed,0.9,
+1693,274,4,33,Electrical Diagnostics,2026-06-12,2026-06-13,completed,4.6,
+1694,79,1,5,Routine Service,2026-05-27,2026-05-27,completed,3.0,
+1695,411,2,14,Brake Repair,2027-01-11,,scheduled,,
+1696,295,1,3,Oil Change,2025-12-21,2025-12-21,completed,1.0,
+1697,141,2,14,Oil Change,2025-03-20,,cancelled,,"Parts delayed, job extended"
+1698,498,3,23,Brake Repair,2026-03-04,2026-03-05,completed,3.6,
+1699,404,3,27,Oil Change,2026-03-12,2026-03-12,completed,0.9,
+1700,419,4,35,Routine Service,2025-07-05,2025-07-05,completed,3.0,
+1701,269,2,17,Routine Service,2025-07-29,2025-07-30,completed,1.8,
+1702,267,2,17,Electrical Diagnostics,2025-02-09,,cancelled,,
+1703,448,1,2,Brake Repair,2025-07-17,2025-07-17,completed,1.5,
+1704,205,2,14,Inspection,2025-11-20,2025-11-20,completed,0.5,Advised customer on next service
+1705,457,3,25,Oil Change,2026-05-01,2026-05-04,completed,1.3,
+1706,171,1,7,Electrical Diagnostics,2025-10-23,2025-10-23,completed,3.4,Recommend tyre rotation
+1707,88,4,34,Inspection,2025-11-14,2025-11-16,completed,1.1,
+1708,286,1,5,Routine Service,2026-03-30,2026-03-30,completed,1.8,
+1709,329,1,5,Brake Repair,2024-12-23,2024-12-24,completed,3.6,
+1710,234,1,3,Oil Change,2026-07-30,2026-07-30,completed,0.6,
+1711,220,3,23,Inspection,2026-06-06,2026-06-07,completed,1.0,
+1712,340,1,5,Brake Repair,2026-03-10,2026-03-11,completed,3.0,Customer reports unusual noise
+1713,108,1,5,Tyre Replacement,2026-06-23,2026-06-23,completed,1.0,
+1714,394,4,35,Tyre Replacement,2026-02-08,,cancelled,,
+1715,153,1,4,Engine Repair,2026-08-20,2026-08-20,completed,4.6,Replaced as per schedule
+1716,315,1,2,Inspection,2026-10-27,2026-10-27,completed,0.6,
+1717,188,2,15,Oil Change,2025-09-07,2025-09-07,completed,1.1,
+1718,110,1,3,Tyre Replacement,2025-05-18,2025-05-22,completed,1.0,Recommend tyre rotation
+1719,207,3,26,Routine Service,2025-09-15,2025-09-15,completed,1.9,Warning light cleared after repair
+1720,129,2,15,Oil Change,2026-09-30,2026-09-30,completed,1.5,
+1721,175,2,13,Inspection,2026-05-16,2026-05-16,completed,1.3,Battery nearing end of life
+1722,14,4,32,Routine Service,2025-01-09,2025-01-09,completed,2.9,
+1723,384,1,6,Routine Service,2026-10-13,2026-10-13,completed,2.6,
+1724,51,3,22,Oil Change,2025-12-29,2025-12-30,completed,1.2,
+1725,189,3,27,Inspection,2026-06-13,2026-06-13,completed,0.6,Warning light cleared after repair
+1726,139,4,33,Electrical Diagnostics,2025-12-09,2025-12-10,completed,3.4,Warning light cleared after repair
+1727,467,1,7,Inspection,2025-11-03,,cancelled,,Minor oil leak noted
+1728,436,1,5,Tyre Replacement,2026-12-20,,overdue,,
+1729,227,4,37,Electrical Diagnostics,2025-09-21,2025-09-21,completed,3.8,
+1730,469,3,24,Oil Change,2026-09-25,2026-09-25,completed,1.3,
+1731,499,1,7,Engine Repair,2026-02-19,2026-02-20,completed,13.7,
+1732,443,1,6,Electrical Diagnostics,2025-04-06,2025-04-06,completed,1.5,Advised customer on next service
+1733,337,4,35,Routine Service,2025-03-15,2025-03-15,completed,3.1,
+1734,389,2,14,Engine Repair,2026-09-26,2026-09-26,completed,8.5,Recommend tyre rotation
+1735,409,2,17,Electrical Diagnostics,2025-12-06,2025-12-06,completed,2.8,
+1736,74,2,17,Routine Service,2026-10-10,2026-10-11,completed,1.9,
+1737,196,1,2,Tyre Replacement,2025-09-14,2025-09-14,completed,0.9,Customer reports unusual noise
+1738,227,1,5,Routine Service,2025-01-01,2025-01-01,completed,3.3,
+1739,216,2,12,Tyre Replacement,2026-06-30,2026-06-30,completed,0.7,
+1740,335,4,37,Oil Change,2026-02-20,2026-02-20,completed,0.6,Minor oil leak noted
+1741,257,2,12,Oil Change,2025-08-09,2025-08-10,completed,0.9,Recommend tyre rotation
+1742,43,1,7,Oil Change,2025-08-14,2025-08-14,completed,1.3,Customer reports unusual noise
+1743,493,3,22,Tyre Replacement,2026-07-09,2026-07-11,completed,1.3,Minor oil leak noted
+1744,237,1,4,Routine Service,2025-08-30,2025-08-30,completed,3.3,
+1745,217,4,32,Brake Repair,2026-07-07,2026-07-07,completed,3.5,
+1746,280,2,14,Routine Service,2025-07-05,2025-07-06,completed,1.7,
+1747,294,3,24,Routine Service,2025-04-25,2025-04-25,completed,1.7,Replaced as per schedule
+1748,293,2,17,Oil Change,2026-08-09,2026-08-09,completed,0.5,Battery nearing end of life
+1749,42,3,23,Inspection,2025-01-23,2025-01-23,completed,1.4,
+1750,156,1,7,Routine Service,2026-01-16,2026-01-16,completed,2.3,
+1751,123,2,12,Oil Change,2026-07-14,2026-07-16,completed,1.0,
+1752,432,2,17,Electrical Diagnostics,2026-03-31,2026-04-01,completed,1.9,Battery nearing end of life
+1753,136,2,17,Electrical Diagnostics,2027-01-02,,scheduled,,
+1754,256,1,4,Inspection,2025-04-19,2025-04-19,completed,0.8,
+1755,23,3,25,Electrical Diagnostics,2027-01-02,,scheduled,,
+1756,278,1,2,Routine Service,2025-12-05,2025-12-05,completed,1.6,
+1757,56,4,36,Routine Service,2026-04-19,2026-04-21,completed,2.2,
+1758,405,1,7,Oil Change,2026-08-03,2026-08-03,completed,0.8,
+1759,6,1,7,Tyre Replacement,2026-01-14,2026-01-14,completed,1.1,
+1760,401,1,5,Brake Repair,2026-03-17,2026-03-17,completed,2.4,Warning light cleared after repair
+1761,414,2,17,Engine Repair,2025-03-18,2025-03-18,completed,6.9,
+1762,96,1,6,Tyre Replacement,2026-10-20,2026-10-20,completed,0.7,Warning light cleared after repair
+1763,316,1,4,Electrical Diagnostics,2026-01-13,2026-01-13,completed,3.8,Minor oil leak noted
+1764,177,1,5,Tyre Replacement,2026-06-24,2026-06-24,completed,0.7,
+1765,367,1,5,Hydraulic Repair,2025-09-18,2025-09-20,completed,5.3,Battery nearing end of life
+1766,402,1,4,Routine Service,2025-11-04,2025-11-04,completed,1.5,Battery nearing end of life
+1767,282,4,36,Brake Repair,2026-01-31,2026-01-31,completed,2.1,
+1768,470,4,32,Oil Change,2026-09-18,,cancelled,,
+1769,287,2,13,Oil Change,2026-08-19,2026-08-20,completed,1.0,
+1770,413,1,5,Oil Change,2025-06-16,2025-06-16,completed,1.4,
+1771,390,2,12,Routine Service,2026-04-17,2026-04-17,completed,2.9,Battery nearing end of life
+1772,82,3,22,Engine Repair,2025-03-15,2025-03-15,completed,7.6,
+1773,272,1,7,Oil Change,2025-02-28,2025-03-02,completed,0.9,Battery nearing end of life
+1774,349,1,3,Brake Repair,2025-02-11,2025-02-12,completed,1.6,
+1775,496,4,33,Oil Change,2025-08-21,2025-08-21,completed,1.0,
+1776,69,1,7,Oil Change,2026-10-31,2026-10-31,completed,0.6,
+1777,23,2,15,Engine Repair,2026-09-05,,overdue,,
+1778,343,3,24,Routine Service,2025-03-06,2025-03-06,completed,3.2,Recommend tyre rotation
+1779,497,4,34,Oil Change,2026-08-02,2026-08-02,completed,1.0,
+1780,494,4,34,Inspection,2025-04-27,2025-04-29,completed,1.3,
+1781,43,1,2,Routine Service,2026-04-12,2026-04-15,completed,2.1,
+1782,211,1,6,Routine Service,2025-03-12,2025-03-12,completed,2.9,Battery nearing end of life
+1783,326,3,24,Oil Change,2025-10-28,2025-10-28,completed,1.0,
+1784,458,3,22,Oil Change,2025-05-30,2025-05-30,completed,1.3,Customer reports unusual noise
+1785,321,1,4,Routine Service,2024-12-30,2024-12-30,completed,2.2,Minor oil leak noted
+1786,356,3,23,Electrical Diagnostics,2025-04-28,2025-04-28,completed,4.7,Warning light cleared after repair
+1787,368,4,37,Inspection,2025-02-19,2025-02-20,completed,0.6,Replaced as per schedule
+1788,386,4,35,Oil Change,2025-11-04,2025-11-04,completed,1.5,
+1789,34,1,6,Brake Repair,2025-08-06,2025-08-06,completed,2.8,
+1790,316,2,17,Oil Change,2026-04-27,2026-04-28,completed,0.6,
+1791,221,1,4,Engine Repair,2026-04-11,2026-04-11,completed,7.9,Warning light cleared after repair
+1792,20,3,25,Electrical Diagnostics,2025-10-24,2025-10-24,completed,4.5,
+1793,362,1,2,Oil Change,2026-12-22,,scheduled,,Warning light cleared after repair
+1794,64,2,13,Oil Change,2027-01-01,,scheduled,,Minor oil leak noted
+1795,227,4,34,Inspection,2026-07-28,2026-07-28,completed,1.5,
+1796,205,1,3,Electrical Diagnostics,2027-01-17,,scheduled,,
+1797,94,3,23,Electrical Diagnostics,2026-05-30,2026-05-31,completed,2.3,Replaced as per schedule
+1798,142,3,27,Oil Change,2025-07-22,2025-07-26,completed,0.9,Advised customer on next service
+1799,325,1,7,Brake Repair,2026-04-04,2026-04-04,completed,2.4,
+1800,65,1,2,Routine Service,2025-01-19,2025-01-19,completed,3.4,
+1801,154,1,2,Inspection,2025-03-11,2025-03-11,completed,1.3,
+1802,68,2,12,Oil Change,2026-05-02,2026-05-02,completed,0.6,Recommend tyre rotation
+1803,381,3,26,Routine Service,2025-09-07,2025-09-11,completed,2.7,
+1804,255,1,5,Inspection,2025-04-24,2025-04-24,completed,1.3,Advised customer on next service
+1805,143,1,5,Oil Change,2025-04-23,2025-04-23,completed,1.4,
+1806,235,1,2,Oil Change,2025-10-13,2025-10-13,completed,1.1,
+1807,98,3,25,Tyre Replacement,2025-01-14,2025-01-14,completed,1.6,
+1808,470,3,27,Routine Service,2025-03-29,2025-03-30,completed,2.7,
+1809,107,3,25,Routine Service,2026-10-24,2026-10-27,completed,2.6,Battery nearing end of life
+1810,180,3,25,Tyre Replacement,2025-11-28,,overdue,,
+1811,275,1,3,Engine Repair,2026-06-10,2026-06-10,completed,5.9,
+1812,284,3,24,Routine Service,2026-03-24,2026-03-24,completed,1.9,
+1813,115,3,22,Electrical Diagnostics,2026-06-20,2026-06-21,completed,3.4,
+1814,281,2,12,Routine Service,2025-09-13,2025-09-13,completed,1.6,
+1815,218,2,14,Oil Change,2026-11-05,2026-11-05,completed,0.9,
+1816,336,2,13,Oil Change,2025-01-06,2025-01-06,completed,1.0,
+1817,10,1,5,Tyre Replacement,2026-11-25,2026-11-25,completed,1.7,
+1818,281,1,2,Oil Change,2025-05-17,2025-05-17,completed,1.5,
+1819,152,1,7,Brake Repair,2026-12-28,,scheduled,,
+1820,471,1,5,Brake Repair,2026-02-05,2026-02-05,completed,2.8,Minor oil leak noted
+1821,7,3,24,Routine Service,2025-09-01,2025-09-02,completed,1.6,Replaced as per schedule
+1822,480,1,7,Routine Service,2026-12-22,,scheduled,,
+1823,291,3,24,Brake Repair,2025-09-24,2025-09-24,completed,2.8,
+1824,409,1,3,Oil Change,2026-03-29,2026-03-30,completed,0.6,Warning light cleared after repair
+1825,460,1,5,Inspection,2026-04-14,2026-04-16,completed,1.5,Replaced as per schedule
+1826,338,2,12,Oil Change,2025-09-15,2025-09-15,completed,1.1,
+1827,212,1,6,Oil Change,2025-04-17,2025-04-17,completed,0.6,
+1828,196,2,14,Engine Repair,2025-05-13,2025-05-14,completed,13.9,
+1829,356,1,6,Brake Repair,2026-01-27,2026-01-27,completed,3.7,Replaced as per schedule
+1830,17,1,5,Tyre Replacement,2026-09-28,2026-09-28,completed,0.9,Warning light cleared after repair
+1831,291,1,2,Engine Repair,2026-08-07,2026-08-08,completed,12.8,
+1832,287,3,24,Brake Repair,2025-02-23,,cancelled,,Replaced as per schedule
+1833,144,3,26,Routine Service,2025-04-06,2025-04-08,completed,3.2,
+1834,81,1,6,Routine Service,2026-11-05,2026-11-05,completed,1.6,
+1835,141,4,35,Hydraulic Repair,2026-03-30,2026-03-31,completed,5.0,
+1836,54,4,35,Routine Service,2025-09-25,2025-09-25,completed,3.0,
+1837,110,4,34,Engine Repair,2025-09-11,2025-09-11,completed,15.1,
+1838,127,3,25,Tyre Replacement,2026-09-11,2026-09-11,completed,1.4,
+1839,9,2,15,Routine Service,2025-12-15,2025-12-15,completed,2.8,Battery nearing end of life
+1840,171,3,23,Routine Service,2025-11-15,2025-11-15,completed,3.4,"Parts delayed, job extended"
+1841,397,2,16,Tyre Replacement,2026-08-18,2026-08-18,completed,0.6,Warning light cleared after repair
+1842,249,3,23,Inspection,2026-10-21,2026-10-21,completed,0.8,Warning light cleared after repair
+1843,418,1,6,Inspection,2025-04-05,2025-04-07,completed,0.9,
+1844,389,1,2,Oil Change,2025-10-01,2025-10-01,completed,0.6,Replaced as per schedule
+1845,119,3,24,Routine Service,2026-10-31,2026-10-31,completed,2.9,
+1846,398,4,37,Tyre Replacement,2025-08-17,2025-08-20,completed,1.8,
+1847,179,1,2,Routine Service,2027-01-17,,scheduled,,
+1848,234,4,33,Routine Service,2026-07-25,2026-07-26,completed,2.9,Battery nearing end of life
+1849,193,4,33,Engine Repair,2026-09-18,2026-09-18,completed,13.7,
+1850,41,4,34,Inspection,2026-08-03,2026-08-03,completed,1.3,
+1851,200,1,2,Oil Change,2025-12-30,2025-12-31,completed,1.0,Recommend tyre rotation
+1852,358,2,13,Engine Repair,2026-01-04,2026-01-04,completed,8.8,
+1853,249,4,36,Routine Service,2026-12-25,,scheduled,,
+1854,244,4,37,Tyre Replacement,2026-06-27,,overdue,,
+1855,383,1,4,Brake Repair,2025-04-29,2025-05-01,completed,1.6,Advised customer on next service
+1856,419,1,2,Routine Service,2026-08-12,2026-08-12,completed,3.1,
+1857,438,1,7,Routine Service,2026-07-13,2026-07-14,completed,1.9,
+1858,346,1,4,Inspection,2026-11-02,2026-11-02,completed,1.2,
+1859,239,1,5,Inspection,2025-12-27,,cancelled,,
+1860,36,1,2,Tyre Replacement,2026-06-17,2026-06-19,completed,0.5,Replaced as per schedule
+1861,500,4,33,Electrical Diagnostics,2025-07-03,2025-07-04,completed,3.8,
+1862,468,2,15,Tyre Replacement,2026-04-08,2026-04-08,completed,0.9,Replaced as per schedule
+1863,77,3,25,Inspection,2026-03-31,2026-03-31,completed,1.4,"Parts delayed, job extended"
+1864,310,2,13,Hydraulic Repair,2025-06-29,2025-07-02,completed,4.5,"Parts delayed, job extended"
+1865,393,2,16,Electrical Diagnostics,2025-04-15,2025-04-17,completed,1.3,
+1866,13,2,14,Tyre Replacement,2026-07-19,2026-07-19,completed,1.0,
+1867,456,2,15,Routine Service,2026-09-06,2026-09-09,completed,2.7,
+1868,489,1,5,Routine Service,2025-06-21,2025-06-25,completed,2.3,Advised customer on next service
+1869,275,1,4,Hydraulic Repair,2025-12-08,2025-12-08,completed,7.7,
+1870,309,4,36,Hydraulic Repair,2025-11-09,2025-11-09,completed,7.8,
+1871,33,1,5,Oil Change,2026-04-01,2026-04-02,completed,0.9,
+1872,436,1,2,Routine Service,2026-06-30,2026-06-30,completed,2.0,
+1873,327,2,13,Brake Repair,2025-06-14,2025-06-14,completed,2.7,
+1874,118,4,34,Electrical Diagnostics,2026-07-01,2026-07-01,completed,2.9,Battery nearing end of life
+1875,71,1,7,Brake Repair,2025-03-02,2025-03-03,completed,2.7,
+1876,81,3,24,Electrical Diagnostics,2025-11-25,2025-11-26,completed,1.1,
+1877,59,3,24,Electrical Diagnostics,2026-12-18,2026-12-18,completed,1.7,
+1878,6,1,3,Inspection,2025-11-15,2025-11-16,completed,1.0,Warning light cleared after repair
+1879,343,1,7,Routine Service,2025-09-28,2025-09-28,completed,3.1,
+1880,203,2,15,Routine Service,2026-09-08,2026-09-08,completed,3.0,
+1881,143,1,2,Inspection,2026-01-23,2026-01-23,completed,1.1,"Parts delayed, job extended"
+1882,149,1,2,Hydraulic Repair,2025-04-02,2025-04-03,completed,4.9,Minor oil leak noted
+1883,152,1,4,Routine Service,2025-01-08,2025-01-12,completed,2.3,
+1884,82,3,23,Engine Repair,2026-10-28,2026-10-28,completed,4.6,
+1885,156,4,37,Routine Service,2025-02-17,,cancelled,,
+1886,157,2,14,Brake Repair,2026-11-13,2026-11-13,completed,3.4,Recommend tyre rotation
+1887,428,2,16,Routine Service,2026-07-09,2026-07-09,completed,1.9,
+1888,466,4,36,Inspection,2026-05-24,2026-05-25,completed,1.0,
+1889,222,4,34,Routine Service,2025-05-04,2025-05-08,completed,1.9,
+1890,378,2,15,Electrical Diagnostics,2025-11-14,2025-11-14,completed,4.9,Warning light cleared after repair
+1891,211,2,14,Inspection,2025-11-18,2025-11-19,completed,0.6,
+1892,282,4,34,Brake Repair,2026-06-17,2026-06-20,completed,1.6,
+1893,364,3,22,Brake Repair,2024-12-28,2024-12-28,completed,2.6,
+1894,260,4,36,Tyre Replacement,2026-09-14,2026-09-14,completed,2.0,
+1895,54,4,37,Tyre Replacement,2026-01-28,2026-01-31,completed,1.8,Battery nearing end of life
+1896,441,1,7,Tyre Replacement,2025-04-07,2025-04-08,completed,1.7,
+1897,255,3,26,Electrical Diagnostics,2027-01-05,,scheduled,,"Parts delayed, job extended"
+1898,161,4,37,Oil Change,2025-09-05,2025-09-05,completed,0.6,
+1899,146,1,5,Tyre Replacement,2025-12-19,,overdue,,Minor oil leak noted
+1900,16,3,23,Inspection,2025-12-05,2025-12-08,completed,0.7,
+1901,169,3,26,Inspection,2027-01-18,,scheduled,,
+1902,361,4,34,Electrical Diagnostics,2026-05-23,2026-05-23,completed,4.0,
+1903,159,1,4,Inspection,2026-11-14,2026-11-16,completed,1.2,Battery nearing end of life
+1904,334,4,35,Tyre Replacement,2026-04-11,,cancelled,,Warning light cleared after repair
+1905,162,3,22,Tyre Replacement,2026-05-08,2026-05-08,completed,1.4,Warning light cleared after repair
+1906,301,1,6,Tyre Replacement,2025-11-27,2025-11-27,completed,0.8,Advised customer on next service
+1907,364,1,6,Oil Change,2026-03-27,2026-03-27,completed,0.6,Advised customer on next service
+1908,150,3,22,Oil Change,2026-08-12,2026-08-12,completed,0.9,
+1909,21,2,12,Oil Change,2025-07-08,2025-07-08,completed,1.4,
+1910,289,3,22,Routine Service,2026-10-02,2026-10-03,completed,3.0,Minor oil leak noted
+1911,446,4,37,Routine Service,2025-08-20,2025-08-21,completed,2.2,Minor oil leak noted
+1912,416,2,12,Inspection,2025-04-29,,cancelled,,Recommend tyre rotation
+1913,220,2,16,Routine Service,2026-09-02,2026-09-02,completed,3.1,Advised customer on next service
+1914,19,1,7,Routine Service,2025-08-28,2025-08-28,completed,2.8,
+1915,485,1,6,Tyre Replacement,2026-03-20,2026-03-20,completed,0.5,Customer reports unusual noise
+1916,29,4,34,Routine Service,2025-11-02,2025-11-02,completed,2.7,
+1917,373,3,27,Routine Service,2025-08-21,2025-08-23,completed,2.7,
+1918,296,3,26,Inspection,2025-05-20,2025-05-22,completed,0.7,
+1919,82,2,12,Routine Service,2026-07-16,2026-07-16,completed,2.0,
+1920,287,3,26,Oil Change,2026-03-21,2026-03-23,completed,1.4,Warning light cleared after repair
+1921,381,1,3,Routine Service,2026-02-25,,cancelled,,
+1922,462,2,15,Routine Service,2025-12-30,2025-12-30,completed,3.0,Minor oil leak noted
+1923,420,1,5,Tyre Replacement,2025-09-18,2025-09-19,completed,0.9,
+1924,239,2,16,Tyre Replacement,2026-06-23,2026-06-23,completed,1.7,
+1925,223,4,36,Routine Service,2026-05-17,2026-05-20,completed,1.8,
+1926,369,3,25,Routine Service,2025-09-10,2025-09-10,completed,2.2,
+1927,18,3,25,Oil Change,2026-06-29,2026-06-30,completed,0.6,
+1928,239,1,2,Brake Repair,2025-06-17,2025-06-21,completed,1.8,
+1929,406,2,12,Routine Service,2026-09-13,2026-09-13,completed,1.5,
+1930,355,3,25,Brake Repair,2026-05-02,2026-05-02,completed,1.9,
+1931,424,1,3,Routine Service,2026-02-28,,cancelled,,
+1932,375,1,7,Oil Change,2025-05-25,2025-05-25,completed,0.6,Replaced as per schedule
+1933,474,3,22,Routine Service,2025-04-08,2025-04-09,completed,1.6,Recommend tyre rotation
+1934,341,2,17,Routine Service,2026-09-23,2026-09-24,completed,1.9,Advised customer on next service
+1935,355,4,34,Tyre Replacement,2026-10-07,2026-10-07,completed,1.0,
+1936,349,3,27,Tyre Replacement,2026-10-16,2026-10-16,completed,1.1,Warning light cleared after repair
+1937,393,2,15,Routine Service,2026-01-29,2026-01-30,completed,2.9,
+1938,429,1,2,Oil Change,2026-04-03,2026-04-04,completed,1.3,
+1939,264,4,34,Routine Service,2026-05-20,2026-05-20,completed,1.6,
+1940,286,1,4,Oil Change,2025-08-27,2025-08-31,completed,1.2,Replaced as per schedule
+1941,266,3,22,Oil Change,2026-06-21,2026-06-22,completed,1.4,
+1942,424,1,7,Brake Repair,2025-07-23,2025-07-24,completed,3.3,"Parts delayed, job extended"
+1943,76,2,13,Tyre Replacement,2025-12-10,2025-12-13,completed,1.5,Recommend tyre rotation
+1944,472,4,37,Electrical Diagnostics,2026-09-06,2026-09-06,completed,4.0,"Parts delayed, job extended"
+1945,299,2,12,Routine Service,2026-04-28,2026-05-01,completed,2.9,
+1946,235,1,2,Routine Service,2025-09-24,2025-09-24,completed,3.2,Battery nearing end of life
+1947,482,1,4,Oil Change,2026-05-30,2026-05-30,completed,0.8,"Parts delayed, job extended"
+1948,475,3,26,Inspection,2026-11-29,,cancelled,,
+1949,456,3,26,Inspection,2026-03-11,2026-03-11,completed,1.2,Warning light cleared after repair
+1950,129,1,6,Oil Change,2025-01-17,2025-01-19,completed,1.3,
+1951,179,4,32,Oil Change,2025-12-24,2025-12-26,completed,0.6,Warning light cleared after repair
+1952,337,3,26,Oil Change,2025-01-20,2025-01-24,completed,0.6,Advised customer on next service
+1953,367,2,16,Engine Repair,2026-02-17,2026-02-17,completed,7.6,
+1954,40,3,25,Routine Service,2026-07-01,2026-07-01,completed,2.5,
+1955,40,4,34,Routine Service,2026-09-19,2026-09-19,completed,2.3,Minor oil leak noted
+1956,438,2,14,Brake Repair,2025-05-12,2025-05-12,completed,3.2,
+1957,473,2,14,Electrical Diagnostics,2025-06-18,2025-06-20,completed,5.0,
+1958,41,4,33,Tyre Replacement,2026-09-13,2026-09-15,completed,1.2,
+1959,445,1,5,Oil Change,2025-10-17,2025-10-17,completed,1.4,
+1960,237,4,37,Engine Repair,2025-08-27,2025-08-27,completed,15.0,
+1961,490,2,17,Electrical Diagnostics,2026-06-23,2026-06-23,completed,3.6,
+1962,489,4,35,Tyre Replacement,2026-05-16,2026-05-17,completed,0.6,
+1963,398,3,27,Oil Change,2025-04-29,2025-04-29,completed,1.4,
+1964,84,1,7,Electrical Diagnostics,2025-05-26,2025-05-26,completed,4.6,
+1965,20,1,5,Routine Service,2026-07-15,2026-07-18,completed,2.2,
+1966,195,1,4,Tyre Replacement,2026-06-01,2026-06-03,completed,1.6,
+1967,320,4,33,Engine Repair,2025-10-07,2025-10-07,completed,10.4,
+1968,135,2,16,Inspection,2026-11-14,,overdue,,
+1969,216,2,12,Routine Service,2026-10-03,2026-10-03,completed,1.6,Customer reports unusual noise
+1970,356,3,26,Routine Service,2026-05-15,2026-05-16,completed,1.8,Recommend tyre rotation
+1971,345,1,3,Routine Service,2025-07-20,2025-07-22,completed,1.9,
+1972,336,1,5,Oil Change,2025-03-03,,overdue,,
+1973,188,3,24,Electrical Diagnostics,2026-04-08,2026-04-08,completed,4.6,
+1974,460,3,25,Tyre Replacement,2025-05-07,2025-05-08,completed,1.2,
+1975,483,1,7,Routine Service,2026-10-30,2026-10-30,completed,3.4,
+1976,50,3,27,Inspection,2025-06-28,2025-06-30,completed,0.9,"Parts delayed, job extended"
+1977,164,4,32,Routine Service,2026-11-01,2026-11-02,completed,3.0,
+1978,422,3,23,Electrical Diagnostics,2025-06-15,2025-06-15,completed,1.7,
+1979,120,4,32,Routine Service,2026-08-02,2026-08-02,completed,2.9,
+1980,426,1,6,Tyre Replacement,2025-11-10,2025-11-10,completed,0.5,
+1981,155,1,6,Oil Change,2025-03-20,,cancelled,,
+1982,105,3,27,Engine Repair,2025-08-16,2025-08-16,completed,8.4,Warning light cleared after repair
+1983,253,4,32,Routine Service,2025-04-19,2025-04-20,completed,2.7,
+1984,48,4,36,Routine Service,2025-01-25,2025-01-25,completed,2.7,
+1985,347,4,33,Oil Change,2025-07-01,2025-07-01,completed,1.2,
+1986,36,1,5,Tyre Replacement,2026-07-19,2026-07-20,completed,0.6,
+1987,154,3,27,Inspection,2025-03-01,2025-03-01,completed,1.4,Replaced as per schedule
+1988,317,2,15,Routine Service,2025-10-14,2025-10-16,completed,1.6,Warning light cleared after repair
+1989,304,1,5,Oil Change,2025-03-09,2025-03-09,completed,1.3,
+1990,61,4,37,Oil Change,2026-05-14,,cancelled,,
+1991,40,4,37,Routine Service,2025-02-15,2025-02-17,completed,3.0,
+1992,314,3,22,Oil Change,2026-02-28,2026-02-28,completed,0.5,
+1993,112,1,5,Engine Repair,2025-04-10,2025-04-10,completed,13.8,
+1994,94,1,2,Routine Service,2026-02-09,2026-02-09,completed,2.5,Warning light cleared after repair
+1995,375,2,13,Routine Service,2025-05-15,2025-05-17,completed,3.3,
+1996,141,4,32,Oil Change,2025-07-25,2025-07-25,completed,1.1,
+1997,266,3,23,Inspection,2026-03-04,2026-03-04,completed,0.7,
+1998,101,2,17,Oil Change,2025-07-06,2025-07-06,completed,0.5,Warning light cleared after repair
+1999,265,2,17,Oil Change,2025-09-19,2025-09-19,completed,1.3,Minor oil leak noted
+2000,456,2,15,Routine Service,2025-01-28,2025-01-28,completed,2.1,

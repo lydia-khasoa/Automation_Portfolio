@@ -1,0 +1,401 @@
+ticket_id,customer_id,channel,subject,message,created_at,status
+1,142,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-21T04:06:00Z,closed
+2,187,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-05-01T03:56:00Z,closed
+3,198,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-03-02T04:32:00Z,closed
+4,11,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-01-16T08:11:00Z,closed
+5,27,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-03-19T00:23:00Z,closed
+6,161,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2025-12-25T01:29:00Z,closed
+7,83,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-09-03T11:30:00Z,closed
+8,35,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-17T03:31:00Z,closed
+9,237,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-02-23T10:36:00Z,closed
+10,276,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-07-17T10:53:00Z,closed
+11,57,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2025-12-21T05:32:00Z,closed
+12,35,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-04-21T00:50:00Z,closed
+13,288,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-10-22T09:06:00Z,closed
+14,208,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-08-11T02:17:00Z,closed
+15,287,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-31T00:16:00Z,closed
+16,143,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-04-27T00:46:00Z,closed
+17,290,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-09-08T10:27:00Z,closed
+18,131,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-04-13T10:33:00Z,closed
+19,3,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-11-03T07:13:00Z,closed
+20,77,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-12-03T04:37:00Z,closed
+21,21,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-25T00:33:00Z,closed
+22,83,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-04-17T09:23:00Z,closed
+23,79,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-17T06:13:00Z,closed
+24,295,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-08-07T07:23:00Z,closed
+25,100,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-24T01:02:00Z,closed
+26,188,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-07-10T07:32:00Z,closed
+27,248,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-14T00:45:00Z,closed
+28,74,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2025-12-28T06:48:00Z,in_progress
+29,236,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-11-23T05:16:00Z,open
+30,55,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2025-12-21T06:00:00Z,closed
+31,81,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2025-12-28T11:44:00Z,closed
+32,51,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-11-21T11:42:00Z,closed
+33,1,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-04-12T04:38:00Z,closed
+34,240,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-05-06T02:15:00Z,closed
+35,152,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-07-08T11:34:00Z,closed
+36,13,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-10-02T02:14:00Z,closed
+37,209,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-02-02T10:29:00Z,closed
+38,179,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-09-27T04:58:00Z,closed
+39,164,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-06-02T01:46:00Z,closed
+40,145,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-04-18T09:39:00Z,closed
+41,224,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-10-02T01:58:00Z,closed
+42,17,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-07-11T00:10:00Z,closed
+43,242,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-22T07:59:00Z,closed
+44,222,whatsapp,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Eldoret.,2026-01-11T11:08:00Z,closed
+45,120,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-07-09T07:19:00Z,closed
+46,290,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-22T10:16:00Z,closed
+47,38,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2025-12-27T09:28:00Z,closed
+48,266,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-06-17T03:04:00Z,closed
+49,228,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-29T09:53:00Z,closed
+50,62,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-06-14T09:34:00Z,closed
+51,5,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-06-26T01:37:00Z,in_progress
+52,273,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-02-06T06:58:00Z,closed
+53,176,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-07-26T10:52:00Z,closed
+54,205,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-03-09T05:22:00Z,closed
+55,178,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-12-04T05:19:00Z,closed
+56,39,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-02-24T04:16:00Z,closed
+57,89,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-08-15T02:39:00Z,closed
+58,34,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-08-15T06:27:00Z,closed
+59,46,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-10-25T08:43:00Z,closed
+60,221,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-11-12T06:51:00Z,closed
+61,134,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-10-10T09:06:00Z,closed
+62,56,phone,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Nakuru.",2026-11-03T11:54:00Z,closed
+63,23,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-11-14T02:25:00Z,closed
+64,62,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-07-20T03:18:00Z,closed
+65,128,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-10-26T04:12:00Z,closed
+66,7,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-12-12T06:28:00Z,in_progress
+67,99,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-11-30T03:53:00Z,closed
+68,58,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-12-09T06:58:00Z,in_progress
+69,222,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-08-30T06:19:00Z,closed
+70,213,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-23T10:54:00Z,closed
+71,149,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-01-30T10:50:00Z,closed
+72,77,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-05-19T07:51:00Z,closed
+73,235,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-09-15T05:11:00Z,closed
+74,165,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-03-10T07:23:00Z,closed
+75,115,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-12-19T02:51:00Z,closed
+76,182,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-05-14T06:34:00Z,closed
+77,263,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-10-21T05:35:00Z,closed
+78,156,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-03-02T02:38:00Z,closed
+79,204,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-10T05:42:00Z,closed
+80,289,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-06-07T09:04:00Z,closed
+81,76,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-10-17T08:59:00Z,closed
+82,96,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-04-15T05:44:00Z,closed
+83,186,whatsapp,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Thika.,2026-03-05T06:08:00Z,closed
+84,166,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-06-01T10:28:00Z,closed
+85,143,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-12-03T03:46:00Z,closed
+86,262,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-04-02T03:38:00Z,closed
+87,101,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-14T02:36:00Z,closed
+88,84,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-05-23T09:31:00Z,closed
+89,175,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-08-23T10:09:00Z,closed
+90,177,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-03-24T08:21:00Z,closed
+91,83,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-03-09T00:11:00Z,closed
+92,14,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-06T04:29:00Z,closed
+93,293,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-06-19T11:52:00Z,closed
+94,145,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-06-18T01:47:00Z,closed
+95,64,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-09-01T09:45:00Z,closed
+96,26,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-05-17T04:06:00Z,closed
+97,70,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-12T04:30:00Z,closed
+98,1,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-11T01:05:00Z,closed
+99,44,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-04-26T03:49:00Z,closed
+100,145,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-02-07T06:19:00Z,closed
+101,136,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-02-22T08:21:00Z,closed
+102,234,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-04-13T04:32:00Z,closed
+103,55,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-01-10T06:57:00Z,closed
+104,18,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-07-30T03:41:00Z,closed
+105,274,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-03-25T08:23:00Z,closed
+106,147,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-07-22T09:09:00Z,closed
+107,287,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-02-04T00:04:00Z,closed
+108,29,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-02-20T07:32:00Z,closed
+109,175,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-08-18T01:23:00Z,closed
+110,209,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-11-24T09:01:00Z,closed
+111,149,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-15T00:19:00Z,closed
+112,35,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-01-25T04:27:00Z,closed
+113,149,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-11-11T08:05:00Z,closed
+114,287,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-10-13T00:56:00Z,closed
+115,27,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-08-26T01:39:00Z,closed
+116,71,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-09-03T04:29:00Z,closed
+117,150,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-02-26T05:04:00Z,closed
+118,79,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-11-08T00:30:00Z,closed
+119,50,web_form,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Thika.",2026-01-25T10:59:00Z,closed
+120,203,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-05-27T01:34:00Z,closed
+121,130,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-04-15T06:23:00Z,closed
+122,8,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-05-08T10:20:00Z,closed
+123,94,web_form,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Thika.,2026-06-24T03:16:00Z,closed
+124,202,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-04-18T01:03:00Z,closed
+125,102,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-10-17T02:41:00Z,closed
+126,80,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-24T04:53:00Z,closed
+127,168,phone,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Eldoret.",2026-08-12T08:12:00Z,closed
+128,255,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-06-13T01:32:00Z,closed
+129,172,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-10-16T05:09:00Z,closed
+130,225,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-01-15T11:00:00Z,closed
+131,94,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-04-21T10:20:00Z,closed
+132,247,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-11-08T01:24:00Z,closed
+133,140,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2025-12-24T05:22:00Z,closed
+134,88,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-11-05T04:53:00Z,closed
+135,126,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-06-05T05:28:00Z,closed
+136,294,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-09-12T05:01:00Z,in_progress
+137,195,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-07-08T03:32:00Z,closed
+138,29,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-12-16T04:25:00Z,open
+139,237,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-08-29T01:22:00Z,closed
+140,37,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-05-23T00:17:00Z,closed
+141,105,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-10T02:16:00Z,closed
+142,226,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-10-28T02:35:00Z,closed
+143,20,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-08-13T08:23:00Z,closed
+144,32,whatsapp,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Mombasa.",2026-06-03T05:47:00Z,in_progress
+145,184,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2025-12-22T10:10:00Z,in_progress
+146,29,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-07T03:31:00Z,closed
+147,187,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-10-27T10:47:00Z,closed
+148,127,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-04-22T00:20:00Z,in_progress
+149,163,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-04-18T01:04:00Z,closed
+150,265,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2025-12-30T11:39:00Z,closed
+151,50,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2025-12-31T02:02:00Z,closed
+152,66,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-09-19T05:00:00Z,closed
+153,293,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-10-29T08:52:00Z,closed
+154,223,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-05-20T11:50:00Z,closed
+155,35,web_form,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Kisumu.,2026-11-09T00:52:00Z,closed
+156,181,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-25T06:56:00Z,closed
+157,286,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-05-12T01:02:00Z,closed
+158,280,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-06-16T06:04:00Z,closed
+159,78,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-12-08T05:48:00Z,closed
+160,121,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2025-12-21T09:22:00Z,closed
+161,192,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-05-11T03:21:00Z,closed
+162,81,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-23T05:41:00Z,closed
+163,185,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-04-10T07:34:00Z,closed
+164,63,web_form,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Eldoret.",2026-03-30T08:54:00Z,closed
+165,246,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-03-27T03:57:00Z,closed
+166,278,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-06-25T11:13:00Z,closed
+167,285,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-03-25T11:54:00Z,closed
+168,109,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-10T07:29:00Z,closed
+169,197,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-03-16T05:36:00Z,closed
+170,228,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-08-19T08:46:00Z,closed
+171,296,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-05-26T08:48:00Z,closed
+172,258,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-01-01T05:02:00Z,closed
+173,149,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-06-28T11:49:00Z,closed
+174,26,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-04-10T08:42:00Z,in_progress
+175,2,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-02-17T08:00:00Z,closed
+176,289,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-05-22T11:21:00Z,closed
+177,121,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-05T06:23:00Z,closed
+178,59,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-03-24T00:01:00Z,closed
+179,187,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-04-17T00:46:00Z,closed
+180,154,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-03-26T03:38:00Z,closed
+181,275,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-06-19T04:53:00Z,closed
+182,125,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-02-17T05:56:00Z,closed
+183,122,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-15T04:30:00Z,closed
+184,234,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-10-10T08:28:00Z,closed
+185,289,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-11-14T02:55:00Z,closed
+186,114,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-02-21T01:26:00Z,closed
+187,31,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-02-20T11:20:00Z,closed
+188,118,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-07-28T06:13:00Z,closed
+189,35,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-07-29T11:40:00Z,closed
+190,241,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-07-26T05:52:00Z,closed
+191,29,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-02-12T08:45:00Z,closed
+192,242,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-06-14T08:04:00Z,closed
+193,203,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-02-25T01:26:00Z,closed
+194,1,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2025-12-26T10:22:00Z,closed
+195,283,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-02-02T06:20:00Z,closed
+196,218,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-04-22T08:31:00Z,closed
+197,127,whatsapp,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Kisumu.,2026-08-31T02:19:00Z,closed
+198,256,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-12-08T02:29:00Z,in_progress
+199,187,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-23T01:19:00Z,closed
+200,14,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-02-17T05:50:00Z,closed
+201,76,whatsapp,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Nakuru.,2026-08-25T00:49:00Z,closed
+202,122,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-04-01T09:38:00Z,closed
+203,256,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-01-12T10:13:00Z,closed
+204,227,phone,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Mombasa.,2026-09-08T02:25:00Z,closed
+205,284,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-07-13T03:55:00Z,closed
+206,169,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-12T03:41:00Z,closed
+207,201,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-03-15T11:37:00Z,closed
+208,190,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-10-10T05:27:00Z,closed
+209,98,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2025-12-29T11:38:00Z,closed
+210,274,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-05-06T09:56:00Z,closed
+211,94,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-08-19T03:32:00Z,closed
+212,286,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-07-04T08:32:00Z,closed
+213,243,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-03-03T09:41:00Z,closed
+214,271,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-17T00:48:00Z,closed
+215,257,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-27T03:44:00Z,closed
+216,102,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-04-01T10:33:00Z,closed
+217,247,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-05-24T11:01:00Z,closed
+218,168,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-03-08T06:32:00Z,closed
+219,227,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-07-11T00:12:00Z,closed
+220,169,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-06-23T11:42:00Z,closed
+221,176,whatsapp,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Mombasa.",2026-07-08T03:32:00Z,closed
+222,270,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-06-20T04:20:00Z,closed
+223,240,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-12-13T07:55:00Z,closed
+224,61,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-28T06:00:00Z,closed
+225,196,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-10-24T10:39:00Z,closed
+226,183,email,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Mombasa.",2026-12-13T00:43:00Z,closed
+227,284,phone,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Mombasa.,2026-03-14T07:58:00Z,closed
+228,20,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-12-10T05:05:00Z,open
+229,179,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-07-17T02:45:00Z,closed
+230,207,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-01-20T05:47:00Z,closed
+231,262,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-09-28T07:37:00Z,closed
+232,152,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-08-30T08:38:00Z,closed
+233,209,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-30T02:20:00Z,closed
+234,18,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-02-13T11:11:00Z,closed
+235,282,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2025-12-23T03:59:00Z,closed
+236,295,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-07-13T10:41:00Z,closed
+237,230,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-11-25T02:23:00Z,in_progress
+238,209,email,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Nakuru.,2026-04-09T10:04:00Z,closed
+239,56,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-26T01:26:00Z,closed
+240,134,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-11-24T10:36:00Z,closed
+241,179,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-06-15T04:46:00Z,closed
+242,203,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-05-10T05:23:00Z,closed
+243,300,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-02-25T06:01:00Z,closed
+244,259,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-12-02T03:57:00Z,in_progress
+245,254,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-01-22T08:55:00Z,closed
+246,43,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-01T09:36:00Z,closed
+247,171,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-08-14T04:55:00Z,closed
+248,146,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-29T06:49:00Z,closed
+249,213,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-31T09:22:00Z,closed
+250,294,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-08-12T10:18:00Z,closed
+251,260,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-04-28T03:58:00Z,closed
+252,99,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-12-11T02:48:00Z,open
+253,89,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-07-08T00:50:00Z,closed
+254,62,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2025-12-26T04:42:00Z,closed
+255,64,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-08-05T11:10:00Z,closed
+256,45,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-03T06:38:00Z,closed
+257,63,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-10-04T10:47:00Z,closed
+258,68,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-12-17T02:18:00Z,closed
+259,278,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-04-19T07:00:00Z,closed
+260,7,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-01-24T03:01:00Z,closed
+261,17,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-10-05T05:48:00Z,closed
+262,128,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-04-15T03:01:00Z,closed
+263,210,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-05-04T08:45:00Z,closed
+264,172,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-05-16T04:42:00Z,closed
+265,235,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-07-25T05:26:00Z,closed
+266,100,email,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-03-02T07:43:00Z,closed
+267,207,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-06-27T01:04:00Z,closed
+268,118,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-02-15T11:02:00Z,closed
+269,17,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-01-25T03:47:00Z,closed
+270,231,email,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Thika.,2025-12-22T08:05:00Z,closed
+271,114,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-11-30T08:25:00Z,in_progress
+272,263,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-07-11T01:04:00Z,closed
+273,128,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-07-31T03:08:00Z,closed
+274,188,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-10-21T02:46:00Z,closed
+275,49,web_form,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Mombasa.,2026-01-13T08:24:00Z,closed
+276,12,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-11-07T06:23:00Z,closed
+277,195,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-04-09T05:06:00Z,closed
+278,90,phone,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Nairobi.,2026-10-10T05:02:00Z,in_progress
+279,173,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-03-14T01:22:00Z,closed
+280,219,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2025-12-30T09:05:00Z,closed
+281,65,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-08-18T06:58:00Z,closed
+282,298,whatsapp,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Nairobi.,2026-11-12T06:05:00Z,closed
+283,269,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-06-02T09:15:00Z,closed
+284,217,whatsapp,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Kisumu.",2026-01-27T06:49:00Z,closed
+285,48,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-11-26T03:47:00Z,closed
+286,227,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-01-11T09:53:00Z,closed
+287,43,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-11-24T03:17:00Z,open
+288,80,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-12-12T08:21:00Z,closed
+289,21,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-01-15T05:49:00Z,closed
+290,168,whatsapp,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Thika.,2026-07-29T04:42:00Z,closed
+291,119,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-03-23T03:21:00Z,closed
+292,107,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-10-22T06:49:00Z,closed
+293,168,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-01-12T01:49:00Z,closed
+294,152,whatsapp,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Nakuru.,2026-01-12T01:45:00Z,closed
+295,275,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-07-25T08:19:00Z,closed
+296,30,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-02-17T07:31:00Z,closed
+297,220,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-03-03T09:13:00Z,in_progress
+298,185,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-03-29T08:30:00Z,closed
+299,185,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-07-02T03:45:00Z,closed
+300,97,email,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Kisumu.",2026-04-28T11:21:00Z,closed
+301,117,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-11-03T01:04:00Z,closed
+302,122,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-04-09T11:42:00Z,closed
+303,10,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-01-11T05:23:00Z,closed
+304,103,phone,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Kisumu.,2026-12-06T10:04:00Z,in_progress
+305,197,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-13T09:49:00Z,closed
+306,198,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-11-12T05:13:00Z,closed
+307,27,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-08-25T10:36:00Z,closed
+308,62,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-19T04:55:00Z,closed
+309,294,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-08-15T11:39:00Z,closed
+310,171,whatsapp,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Nakuru.,2025-12-23T12:00:00Z,closed
+311,214,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-08-24T01:38:00Z,closed
+312,186,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-11-07T04:09:00Z,closed
+313,270,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-01-22T11:51:00Z,closed
+314,217,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-24T05:34:00Z,closed
+315,226,whatsapp,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-09-27T08:37:00Z,closed
+316,44,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-07-20T02:58:00Z,closed
+317,253,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-10-17T00:29:00Z,closed
+318,268,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-07-13T03:31:00Z,closed
+319,55,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-03-13T08:54:00Z,closed
+320,135,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-04T10:44:00Z,closed
+321,214,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-04-09T07:37:00Z,closed
+322,241,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-09-08T04:56:00Z,closed
+323,163,email,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Thika.,2026-05-26T05:22:00Z,closed
+324,63,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-12-19T08:44:00Z,closed
+325,106,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-11-06T04:59:00Z,closed
+326,47,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-10-18T04:47:00Z,closed
+327,184,whatsapp,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-18T06:30:00Z,closed
+328,163,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-11-19T02:56:00Z,closed
+329,225,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-05-31T00:57:00Z,closed
+330,139,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-10-20T05:05:00Z,closed
+331,243,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2025-12-24T10:07:00Z,closed
+332,271,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-06-02T05:51:00Z,closed
+333,151,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-11-20T01:33:00Z,closed
+334,205,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-11-11T05:02:00Z,closed
+335,174,phone,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-02-19T06:54:00Z,closed
+336,254,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-05-19T05:40:00Z,closed
+337,139,web_form,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-09-16T08:54:00Z,closed
+338,110,whatsapp,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Mombasa.,2026-01-25T07:54:00Z,closed
+339,218,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-10-29T08:19:00Z,closed
+340,24,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-01-05T11:29:00Z,closed
+341,193,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-05T00:40:00Z,closed
+342,166,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-03-27T09:00:00Z,closed
+343,115,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-07-18T04:45:00Z,closed
+344,245,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-01-21T02:30:00Z,closed
+345,124,email,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Nakuru.,2026-06-20T09:07:00Z,closed
+346,25,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2025-12-27T04:09:00Z,closed
+347,60,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-03-08T08:30:00Z,closed
+348,10,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-03-03T00:32:00Z,closed
+349,182,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-07-07T00:10:00Z,closed
+350,137,whatsapp,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-03-04T09:28:00Z,closed
+351,106,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-06-01T03:57:00Z,closed
+352,138,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-01-30T10:55:00Z,closed
+353,263,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-01-30T05:49:00Z,closed
+354,104,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-01-20T11:35:00Z,closed
+355,171,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-01-14T10:31:00Z,closed
+356,95,web_form,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-09-30T08:45:00Z,closed
+357,110,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-10-12T07:00:00Z,closed
+358,60,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-10-19T05:49:00Z,closed
+359,74,phone,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Eldoret.,2026-04-11T01:15:00Z,closed
+360,93,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-24T00:29:00Z,closed
+361,18,whatsapp,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-05T11:22:00Z,closed
+362,234,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-10T10:37:00Z,closed
+363,169,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-07-27T09:39:00Z,closed
+364,2,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-07-06T08:05:00Z,closed
+365,115,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-01-05T03:29:00Z,closed
+366,179,whatsapp,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-09-19T04:47:00Z,closed
+367,37,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-02-04T10:33:00Z,closed
+368,38,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-21T06:54:00Z,closed
+369,191,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-10-28T11:30:00Z,closed
+370,148,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-05-28T02:43:00Z,closed
+371,18,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-10-18T09:46:00Z,closed
+372,31,web_form,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-07-10T00:05:00Z,closed
+373,270,web_form,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-10-29T08:30:00Z,closed
+374,64,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-03-31T08:30:00Z,closed
+375,193,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-05-18T00:25:00Z,closed
+376,55,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-02-19T08:32:00Z,closed
+377,287,phone,URGENT: brakes failing,The brakes feel very soft and the vehicle is unsafe to drive. We need a technician immediately. Location: near Nakuru.,2026-07-20T07:15:00Z,closed
+378,225,phone,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-05-08T01:43:00Z,in_progress
+379,129,web_form,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-29T08:32:00Z,closed
+380,250,email,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-06-17T06:41:00Z,closed
+381,105,web_form,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Mombasa.,2026-07-10T01:28:00Z,closed
+382,285,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-01-14T10:11:00Z,closed
+383,70,web_form,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-08-25T03:40:00Z,closed
+384,182,phone,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-03-13T09:39:00Z,closed
+385,121,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-05-17T07:54:00Z,closed
+386,253,email,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-12-13T05:34:00Z,closed
+387,120,email,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2025-12-29T05:47:00Z,closed
+388,171,web_form,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Thika.,2026-05-15T00:55:00Z,in_progress
+389,59,phone,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-02-20T08:29:00Z,closed
+390,239,email,Request to book service,"Hello, I would like to book a routine service for next week. Please confirm availability.",2026-08-26T04:29:00Z,closed
+391,15,whatsapp,Invoice query,Please resend the invoice for our last job. We could not find it in our email.,2026-04-17T02:20:00Z,closed
+392,190,phone,URGENT: machine down,"Our generator tripped and we have no power on site. Production has stopped, please respond ASAP. Location: near Nakuru.",2026-10-12T11:03:00Z,closed
+393,153,phone,URGENT: vehicle broken down,Our vehicle stopped on the highway and will not restart. Please send help today. Location: near Nairobi.,2026-06-04T09:07:00Z,closed
+394,165,email,Parts availability,Do you have a 12V 70Ah battery in stock at your Nairobi branch?,2026-08-05T04:45:00Z,closed
+395,172,phone,Quote request,Kindly share a quote for brake pad replacement for our pickup.,2026-10-14T02:18:00Z,closed
+396,231,phone,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-02-05T01:53:00Z,closed
+397,12,phone,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-12-04T02:38:00Z,in_progress
+398,51,whatsapp,Reschedule appointment,We need to move our appointment to a later date. Is Thursday possible?,2026-07-10T11:02:00Z,in_progress
+399,229,email,Payment confirmation,"We paid via M-Pesa yesterday, please confirm receipt.",2026-08-09T07:40:00Z,closed
+400,162,web_form,Repeat fault,The same warning light came back two days after the service. Please advise.,2026-08-09T07:49:00Z,closed

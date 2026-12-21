@@ -1,0 +1,151 @@
+part_id,sku,name,category,unit_cost,reorder_level,supplier_id
+1,BLT-0001,Drive Belt - Premium,Belts,7461.69,11,5
+2,BLT-0002,Fan Belt - Heavy-duty,Belts,4579.52,8,11
+3,BLT-0003,Fan Belt - OEM,Belts,6636.96,20,2
+4,BLT-0004,Fan Belt - Standard,Belts,4317.9,19,12
+5,BLT-0005,Serpentine Belt - Heavy-duty,Belts,1814.48,6,4
+6,BLT-0006,Serpentine Belt - OEM,Belts,1342.41,12,8
+7,BLT-0007,Serpentine Belt - Premium,Belts,3572.52,14,8
+8,BLT-0008,Serpentine Belt - Standard,Belts,2842.55,19,1
+9,BLT-0009,V-Belt - OEM,Belts,1435.6,6,6
+10,BLT-0010,V-Belt - Premium,Belts,6253.87,6,7
+11,BLT-0011,V-Belt - Standard,Belts,1096.39,19,11
+12,BRK-0001,Brake Caliper - Heavy-duty,Brakes,13765.73,9,12
+13,BRK-0002,Brake Caliper - Premium,Brakes,12242.23,7,1
+14,BRK-0003,Brake Caliper - Standard,Brakes,9228.14,20,11
+15,BRK-0004,Brake Disc - Heavy-duty,Brakes,2590.3,6,4
+16,BRK-0005,Brake Disc - OEM,Brakes,16877.89,9,1
+17,BRK-0006,Brake Disc - Premium,Brakes,5663.54,6,5
+18,BRK-0007,Brake Disc - Standard,Brakes,10089.47,8,8
+19,BRK-0008,Brake Hose - Heavy-duty,Brakes,10365.4,7,2
+20,BRK-0009,Brake Hose - OEM,Brakes,5611.11,12,2
+21,BRK-0010,Brake Hose - Premium,Brakes,15879.97,18,6
+22,BRK-0011,Brake Hose - Standard,Brakes,9996.36,17,6
+23,BRK-0012,Brake Pad Set - Heavy-duty,Brakes,3926.14,9,6
+24,BRK-0013,Brake Pad Set - OEM,Brakes,19471.04,11,1
+25,BRK-0014,Brake Pad Set - Premium,Brakes,12464.26,15,2
+26,BRK-0015,Brake Pad Set - Standard,Brakes,3019.53,9,7
+27,BRK-0016,Brake Shoe Set - Heavy-duty,Brakes,4546.51,16,9
+28,BRK-0017,Brake Shoe Set - OEM,Brakes,6586.47,12,10
+29,BRK-0018,Brake Shoe Set - Premium,Brakes,3537.69,8,11
+30,BRK-0019,Brake Shoe Set - Standard,Brakes,7985.66,10,1
+31,ELE-0001,Alternator - Heavy-duty,Electrical,18551.13,7,1
+32,ELE-0002,Alternator - OEM,Electrical,882.21,7,12
+33,ELE-0003,Alternator - Premium,Electrical,17062.46,14,7
+34,ELE-0004,Alternator - Standard,Electrical,11324.69,20,12
+35,ELE-0005,Battery 12V 70Ah - Heavy-duty,Electrical,3065.49,9,11
+36,ELE-0006,Battery 12V 70Ah - OEM,Electrical,8811.78,19,7
+37,ELE-0007,Battery 12V 70Ah - Standard,Electrical,4136.19,10,10
+38,ELE-0008,Fuse Kit - Heavy-duty,Electrical,14684.45,10,12
+39,ELE-0009,Fuse Kit - OEM,Electrical,15695.37,7,11
+40,ELE-0010,Fuse Kit - Standard,Electrical,13429.1,14,6
+41,ELE-0011,Headlamp Bulb - Heavy-duty,Electrical,9070.47,12,4
+42,ELE-0012,Headlamp Bulb - OEM,Electrical,4198.17,8,10
+43,ELE-0013,Headlamp Bulb - Premium,Electrical,9723.34,12,8
+44,ELE-0014,Headlamp Bulb - Standard,Electrical,12540.49,11,5
+45,ELE-0015,Spark Plug Set - Heavy-duty,Electrical,1546.76,8,3
+46,ELE-0016,Spark Plug Set - OEM,Electrical,21268.57,20,8
+47,ELE-0017,Spark Plug Set - Premium,Electrical,5024.52,6,1
+48,ELE-0018,Spark Plug Set - Standard,Electrical,10554.92,14,4
+49,ELE-0019,Starter Motor - Premium,Electrical,11565.89,15,10
+50,ELE-0020,Starter Motor - Standard,Electrical,13091.56,19,1
+51,ELE-0021,Wiring Harness - Heavy-duty,Electrical,2603.2,6,9
+52,ELE-0022,Wiring Harness - Premium,Electrical,5013.47,5,8
+53,ELE-0023,Wiring Harness - Standard,Electrical,8498.35,7,4
+54,ENG-0001,Fuel Injector - Heavy-duty,Engine,41104.15,15,7
+55,ENG-0002,Fuel Injector - Premium,Engine,15676.59,15,4
+56,ENG-0003,Fuel Injector - Standard,Engine,34022.22,15,4
+57,ENG-0004,Gasket Set - Heavy-duty,Engine,7272.43,18,4
+58,ENG-0005,Gasket Set - OEM,Engine,32639.11,12,2
+59,ENG-0006,Gasket Set - Premium,Engine,33862.15,20,1
+60,ENG-0007,Gasket Set - Standard,Engine,38677.91,9,4
+61,ENG-0008,Thermostat - Heavy-duty,Engine,52311.07,19,3
+62,ENG-0009,Thermostat - OEM,Engine,33574.98,9,8
+63,ENG-0010,Thermostat - Premium,Engine,50484.06,16,5
+64,ENG-0011,Thermostat - Standard,Engine,9942.3,9,1
+65,ENG-0012,Timing Belt Kit - Heavy-duty,Engine,39519.73,6,5
+66,ENG-0013,Timing Belt Kit - OEM,Engine,13677.98,19,8
+67,ENG-0014,Timing Belt Kit - Premium,Engine,30337.35,15,4
+68,ENG-0015,Timing Belt Kit - Standard,Engine,38507.57,10,11
+69,ENG-0016,Turbo Seal Kit - Heavy-duty,Engine,53661.06,10,10
+70,ENG-0017,Turbo Seal Kit - OEM,Engine,79806.03,12,2
+71,ENG-0018,Turbo Seal Kit - Premium,Engine,29901.3,20,4
+72,ENG-0019,Water Pump - OEM,Engine,49777.15,19,5
+73,ENG-0020,Water Pump - Premium,Engine,3368.86,18,12
+74,ENG-0021,Water Pump - Standard,Engine,37930.99,12,6
+75,FIL-0001,Air Filter - Heavy-duty,Filters,1728.16,12,10
+76,FIL-0002,Air Filter - OEM,Filters,4495.71,5,7
+77,FIL-0003,Air Filter - Premium,Filters,3895.8,6,8
+78,FIL-0004,Air Filter - Standard,Filters,1935.29,6,7
+79,FIL-0005,Cabin Filter - Heavy-duty,Filters,1983.18,20,12
+80,FIL-0006,Cabin Filter - OEM,Filters,4014.92,19,8
+81,FIL-0007,Cabin Filter - Premium,Filters,1499.26,5,12
+82,FIL-0008,Cabin Filter - Standard,Filters,1931.87,11,3
+83,FIL-0009,Fuel Filter - Heavy-duty,Filters,1528.5,12,11
+84,FIL-0010,Fuel Filter - OEM,Filters,4698.47,5,8
+85,FIL-0011,Fuel Filter - Standard,Filters,1804.8,10,12
+86,FIL-0012,Hydraulic Filter - Heavy-duty,Filters,1794.06,5,8
+87,FIL-0013,Hydraulic Filter - OEM,Filters,2639.32,9,12
+88,FIL-0014,Hydraulic Filter - Premium,Filters,2033.37,16,11
+89,FIL-0015,Hydraulic Filter - Standard,Filters,1390.2,5,11
+90,FIL-0016,Oil Filter - Heavy-duty,Filters,771.11,15,9
+91,FIL-0017,Oil Filter - Premium,Filters,825.99,18,5
+92,FIL-0018,Oil Filter - Standard,Filters,1863.56,11,11
+93,FLU-0001,Brake Fluid DOT4 1L - Heavy-duty,Fluids,1859.37,15,12
+94,FLU-0002,Brake Fluid DOT4 1L - OEM,Fluids,13311.77,16,1
+95,FLU-0003,Brake Fluid DOT4 1L - Premium,Fluids,2602.93,16,8
+96,FLU-0004,Brake Fluid DOT4 1L - Standard,Fluids,4955.32,16,6
+97,FLU-0005,Coolant 5L - Heavy-duty,Fluids,2662.4,7,9
+98,FLU-0006,Coolant 5L - OEM,Fluids,10537.7,11,3
+99,FLU-0007,Coolant 5L - Premium,Fluids,11723.52,12,9
+100,FLU-0008,Coolant 5L - Standard,Fluids,1643.8,20,12
+101,FLU-0009,Engine Oil 10W-40 5L - Heavy-duty,Fluids,9166.84,11,12
+102,FLU-0010,Engine Oil 10W-40 5L - OEM,Fluids,11179.23,15,6
+103,FLU-0011,Engine Oil 10W-40 5L - Premium,Fluids,10850.34,18,5
+104,FLU-0012,Engine Oil 10W-40 5L - Standard,Fluids,1256.71,16,6
+105,FLU-0013,Engine Oil 15W-40 20L - Heavy-duty,Fluids,5022.28,8,8
+106,FLU-0014,Engine Oil 15W-40 20L - OEM,Fluids,10543.78,14,8
+107,FLU-0015,Engine Oil 15W-40 20L - Premium,Fluids,7947.57,7,4
+108,FLU-0016,Gear Oil 80W-90 5L - OEM,Fluids,12809.74,19,2
+109,FLU-0017,Gear Oil 80W-90 5L - Premium,Fluids,2280.19,10,5
+110,FLU-0018,Gear Oil 80W-90 5L - Standard,Fluids,7176.58,7,2
+111,FLU-0019,Hydraulic Oil 20L - Heavy-duty,Fluids,2572.98,8,12
+112,FLU-0020,Hydraulic Oil 20L - OEM,Fluids,3551.29,9,4
+113,FLU-0021,Hydraulic Oil 20L - Premium,Fluids,6896.81,5,5
+114,FLU-0022,Hydraulic Oil 20L - Standard,Fluids,3628.32,9,8
+115,HYD-0001,Cylinder Seal Kit - Heavy-duty,Hydraulics,10303.78,19,12
+116,HYD-0002,Cylinder Seal Kit - OEM,Hydraulics,26043.07,14,4
+117,HYD-0003,Cylinder Seal Kit - Premium,Hydraulics,3873.95,12,9
+118,HYD-0004,Cylinder Seal Kit - Standard,Hydraulics,13706.64,18,10
+119,HYD-0005,Hydraulic Fitting Set - Heavy-duty,Hydraulics,10205.23,15,8
+120,HYD-0006,Hydraulic Fitting Set - OEM,Hydraulics,24151.15,19,8
+121,HYD-0007,Hydraulic Fitting Set - Premium,Hydraulics,11358.72,9,5
+122,HYD-0008,Hydraulic Fitting Set - Standard,Hydraulics,4531.7,13,4
+123,HYD-0009,Hydraulic Hose - Heavy-duty,Hydraulics,13772.61,14,1
+124,HYD-0010,Hydraulic Hose - OEM,Hydraulics,7747.75,14,8
+125,HYD-0011,Hydraulic Hose - Premium,Hydraulics,31600.88,10,12
+126,HYD-0012,Hydraulic Hose - Standard,Hydraulics,11585.14,10,3
+127,HYD-0013,Hydraulic Pump Seal Kit - Heavy-duty,Hydraulics,22727.94,9,3
+128,HYD-0014,Hydraulic Pump Seal Kit - OEM,Hydraulics,11049.19,6,6
+129,HYD-0015,Hydraulic Pump Seal Kit - Premium,Hydraulics,19753.26,19,5
+130,HYD-0016,Hydraulic Pump Seal Kit - Standard,Hydraulics,8371.64,11,9
+131,TYR-0001,Inner Tube - Heavy-duty,Tyres,22818.92,15,6
+132,TYR-0002,Inner Tube - OEM,Tyres,8329.76,19,9
+133,TYR-0003,Inner Tube - Premium,Tyres,38195.55,14,2
+134,TYR-0004,Tyre 205/65R15 - Heavy-duty,Tyres,29349.09,17,8
+135,TYR-0005,Tyre 205/65R15 - Premium,Tyres,30397.76,19,6
+136,TYR-0006,Tyre 205/65R15 - Standard,Tyres,4575.05,15,11
+137,TYR-0007,Tyre 235/75R15 - Heavy-duty,Tyres,22767.39,20,5
+138,TYR-0008,Tyre 235/75R15 - OEM,Tyres,45095.0,9,10
+139,TYR-0009,Tyre 235/75R15 - Premium,Tyres,28891.53,19,6
+140,TYR-0010,Tyre 235/75R15 - Standard,Tyres,17129.41,20,1
+141,TYR-0011,Tyre 265/70R16 - OEM,Tyres,7948.5,8,5
+142,TYR-0012,Tyre 265/70R16 - Premium,Tyres,2374.3,12,8
+143,TYR-0013,Tyre 265/70R16 - Standard,Tyres,9316.62,15,1
+144,TYR-0014,Tyre 315/80R22.5 - OEM,Tyres,28921.73,11,10
+145,TYR-0015,Tyre 315/80R22.5 - Premium,Tyres,21276.03,13,4
+146,TYR-0016,Tyre 315/80R22.5 - Standard,Tyres,1431.02,19,11
+147,TYR-0017,Valve Kit - Heavy-duty,Tyres,21729.74,7,9
+148,TYR-0018,Valve Kit - OEM,Tyres,19358.48,20,6
+149,TYR-0019,Valve Kit - Premium,Tyres,24167.52,6,11
+150,TYR-0020,Valve Kit - Standard,Tyres,9403.08,9,12

@@ -1,0 +1,301 @@
+customer_id,name,customer_type,phone,email,city,created_at
+1,Rift Valley Transporters Ltd,Company,+254794214382,info1@riftvalleytran.example.com,Mombasa,2021-09-18
+2,Salim Simiyu,Individual,+254761642594,salimsimiyu2@example.com,Kitengela,2020-09-17
+3,Wairimu Koech,Individual,+254784252722,wairimukoech3@example.com,Nairobi,2022-10-26
+4,Chebet Gitau,Individual,+254745812670,chebetgitau4@example.com,Thika,2026-01-08
+5,Tembo Construction Co,Company,+254710435578,info5@temboconstruct.example.com,Nakuru,2025-02-01
+6,Barasa Koech,Individual,+254793926371,barasakoech6@example.com,Nakuru,2021-03-11
+7,Maina Simiyu,Individual,+254730513739,mainasimiyu7@example.com,Thika,2022-03-25
+8,Baraka Owino,Individual,+254710076758,barakaowino8@example.com,Naivasha,2025-12-12
+9,Savannah Transporters Ltd,Company,+254751273847,info9@savannahtransp.example.com,Kisumu,2024-01-26
+10,Karura Transporters Ltd,Company,+254775228535,info10@karuratranspor.example.com,Eldoret,2020-12-16
+11,Baraka Owino,Individual,+254727232410,barakaowino11@example.com,Machakos,2021-05-30
+12,Nekesa Mutua,Individual,+254791415657,nekesamutua12@example.com,Kitengela,2025-12-01
+13,Baraka Owino,Individual,+254751837852,barakaowino13@example.com,Kitengela,2022-04-03
+14,Juma Abdi,Individual,+254770597444,jumaabdi14@example.com,Eldoret,2025-10-20
+15,Lakeside Tours & Safaris,Company,+254788961459,info15@lakesidetourss.example.com,Kakamega,2020-03-27
+16,Mara Logistics Ltd,Company,+254794705205,info16@maralogisticsl.example.com,Nairobi,2020-10-17
+17,Rift Valley Tours & Safaris,Company,+254779008866,info17@riftvalleytour.example.com,Kisumu,2020-10-17
+18,Pwani Farms Ltd,Company,+254727758595,info18@pwanifarmsltd.example.com,Naivasha,2026-01-17
+19,Akinyi Masinde,Individual,+254764634663,akinyimasinde19@example.com,Kisumu,2025-04-21
+20,Tembo Tours & Safaris,Company,+254765177213,info20@tembotourssafa.example.com,Machakos,2024-09-30
+21,Kamau Gitau,Individual,+254718135295,kamaugitau21@example.com,Kitengela,2021-02-07
+22,Odhiambo Chepkoech,Individual,+254735529407,odhiambochepkoech22@example.com,Kakamega,2022-02-23
+23,Salim Odhiambo,Individual,+254772092888,salimodhiambo23@example.com,Kisumu,2023-02-14
+24,Mwangi Abdi,Individual,+254723141087,mwangiabdi24@example.com,Nairobi,2026-03-04
+25,Baraka Wambua,Individual,+254722517517,barakawambua25@example.com,Kisumu,2020-03-01
+26,Pwani Agro Supplies,Company,+254763826716,info26@pwaniagrosuppl.example.com,Nairobi,2022-05-25
+27,Savannah Hardware Ltd,Company,+254771070189,info27@savannahhardwa.example.com,Nakuru,2022-12-22
+28,Neema Gitau,Individual,+254730776478,neemagitau28@example.com,Kisumu,2025-06-16
+29,Rift Valley Services Ltd,Company,+254718181586,info29@riftvalleyserv.example.com,Thika,2026-01-29
+30,Karura Agro Supplies,Company,+254781286543,info30@karuraagrosupp.example.com,Mombasa,2025-08-21
+31,Nile Basin Transporters Ltd,Company,+254719196777,info31@nilebasintrans.example.com,Naivasha,2022-01-31
+32,Mara Hardware Ltd,Company,+254786460539,info32@marahardwarelt.example.com,Kisumu,2021-05-06
+33,Achieng Simiyu,Individual,+254766267415,achiengsimiyu33@example.com,Naivasha,2020-12-01
+34,Atieno Mutua,Individual,+254799889098,atienomutua34@example.com,Thika,2022-04-16
+35,Harambee Construction Co,Company,+254771367643,info35@harambeeconstr.example.com,Thika,2023-05-13
+36,Mwangi Kamau,Individual,+254793370583,mwangikamau36@example.com,Naivasha,2025-02-20
+37,Mwangi Mbugua,Individual,+254777898694,mwangimbugua37@example.com,Nakuru,2022-05-23
+38,Jambo Transporters Ltd,Company,+254759597086,info38@jambotransport.example.com,Nakuru,2022-09-27
+39,Longonot Distributors Ltd,Company,+254797775215,info39@longonotdistri.example.com,Kakamega,2026-11-10
+40,Longonot Distributors Ltd,Company,+254728024248,info40@longonotdistri.example.com,Nakuru,2021-02-28
+41,Equator Water Works Ltd,Company,+254746553958,info41@equatorwaterwo.example.com,Nakuru,2021-09-28
+42,Cheruiyot Kiplagat,Individual,+254777834855,cheruiyotkiplagat42@example.com,Machakos,2022-12-17
+43,Rift Valley Transporters Ltd,Company,+254747135391,info43@riftvalleytran.example.com,Nairobi,2024-09-30
+44,Kilimanjaro Distributors Ltd,Company,+254769302158,info44@kilimanjarodis.example.com,Kakamega,2021-10-23
+45,Neema Kamau,Individual,+254720099059,neemakamau45@example.com,Mombasa,2021-04-03
+46,Juma Onyango,Individual,+254729876811,jumaonyango46@example.com,Kitengela,2026-03-13
+47,Coastal Tours & Safaris,Company,+254758024342,info47@coastaltourssa.example.com,Kisumu,2020-06-12
+48,Odhiambo Ouma,Individual,+254764543049,odhiamboouma48@example.com,Naivasha,2026-04-12
+49,Akinyi Odhiambo,Individual,+254765337219,akinyiodhiambo49@example.com,Nairobi,2021-12-26
+50,Sunrise Hardware Ltd,Company,+254745810056,info50@sunrisehardwar.example.com,Mombasa,2022-10-13
+51,Odhiambo Kiprotich,Individual,+254773174945,odhiambokiprotich51@example.com,Kisumu,2020-06-07
+52,Simba Tours & Safaris,Company,+254740547349,info52@simbatourssafa.example.com,Kisumu,2023-06-04
+53,Acacia Hardware Ltd,Company,+254747393469,info53@acaciahardware.example.com,Eldoret,2023-09-06
+54,Naliaka Ouma,Individual,+254763643924,naliakaouma54@example.com,Kakamega,2025-09-17
+55,Savannah Transporters Ltd,Company,+254733966966,info55@savannahtransp.example.com,Naivasha,2022-12-05
+56,Omondi Otieno,Individual,+254790070438,omondiotieno56@example.com,Kitengela,2021-03-20
+57,Sunrise Hardware Ltd,Company,+254778642041,info57@sunrisehardwar.example.com,Eldoret,2026-10-19
+58,Mutiso Mutua,Individual,+254768526649,mutisomutua58@example.com,Nairobi,2020-06-30
+59,Baraka Gitau,Individual,+254758884978,barakagitau59@example.com,Kitengela,2022-03-18
+60,Sunrise Services Ltd,Company,+254799038359,info60@sunriseservice.example.com,Eldoret,2023-07-09
+61,Wekesa Koech,Individual,+254799508850,wekesakoech61@example.com,Kitengela,2023-06-20
+62,Coastal Water Works Ltd,Company,+254735748341,info62@coastalwaterwo.example.com,Kitengela,2021-06-05
+63,Hassan Gitau,Individual,+254792613013,hassangitau63@example.com,Naivasha,2021-12-13
+64,Longonot Logistics Ltd,Company,+254748508907,info64@longonotlogist.example.com,Kisumu,2023-05-29
+65,Atieno Abdi,Individual,+254769345683,atienoabdi65@example.com,Kisumu,2024-12-14
+66,Nekesa Gitau,Individual,+254748089166,nekesagitau66@example.com,Kakamega,2020-12-13
+67,Cheruiyot Wafula,Individual,+254751663795,cheruiyotwafula67@example.com,Kisumu,2022-08-20
+68,Wafula Kamau,Individual,+254742862209,wafulakamau68@example.com,Machakos,2020-07-08
+69,Mwangi Abdi,Individual,+254794525678,mwangiabdi69@example.com,Naivasha,2024-08-24
+70,Harambee Agro Supplies,Company,+254742747037,info70@harambeeagrosu.example.com,Mombasa,2024-06-24
+71,Wanjiru Owino,Individual,+254767062156,wanjiruowino71@example.com,Kisumu,2021-03-12
+72,Nile Basin Agro Supplies,Company,+254784813739,info72@nilebasinagros.example.com,Kisumu,2020-07-24
+73,Chebet Abdi,Individual,+254772363359,chebetabdi73@example.com,Kakamega,2021-06-30
+74,Atieno Owino,Individual,+254792228802,atienoowino74@example.com,Kakamega,2024-12-17
+75,Neema Abdi,Individual,+254773709724,neemaabdi75@example.com,Machakos,2021-10-13
+76,Mara Distributors Ltd,Company,+254775041510,info76@maradistributo.example.com,Kisumu,2025-11-05
+77,Lakeside Distributors Ltd,Company,+254746468984,info77@lakesidedistri.example.com,Thika,2022-08-18
+78,Longonot Transporters Ltd,Company,+254730244148,info78@longonottransp.example.com,Kisumu,2021-07-20
+79,Wafula Ruto,Individual,+254718620650,wafularuto79@example.com,Kitengela,2022-05-26
+80,Baraka Abdi,Individual,+254718357162,barakaabdi80@example.com,Kisumu,2024-08-30
+81,Hassan Owino,Individual,+254712621534,hassanowino81@example.com,Naivasha,2026-07-20
+82,Wanjiru Ouma,Individual,+254762343121,wanjiruouma82@example.com,Kitengela,2023-05-08
+83,Baraka Masinde,Individual,+254739600202,barakamasinde83@example.com,Machakos,2026-10-06
+84,Tembo Agro Supplies,Company,+254762191530,info84@temboagrosuppl.example.com,Thika,2020-04-28
+85,Amina Waweru,Individual,+254772732043,aminawaweru85@example.com,Mombasa,2021-11-07
+86,Baraka Kamau,Individual,+254789442503,barakakamau86@example.com,Naivasha,2024-06-01
+87,Njeri Kilonzo,Individual,+254728213276,njerikilonzo87@example.com,Machakos,2024-10-21
+88,Highland Hardware Ltd,Company,+254738408562,info88@highlandhardwa.example.com,Machakos,2023-09-02
+89,Harambee Distributors Ltd,Company,+254743859311,info89@harambeedistri.example.com,Eldoret,2024-09-22
+90,Baraka Otieno,Individual,+254740094589,barakaotieno90@example.com,Eldoret,2023-12-04
+91,Achieng Owino,Individual,+254743189803,achiengowino91@example.com,Kisumu,2020-05-07
+92,Wafula Chepkoech,Individual,+254773560289,wafulachepkoech92@example.com,Eldoret,2021-06-01
+93,Mwende Abdi,Individual,+254759512272,mwendeabdi93@example.com,Mombasa,2022-11-15
+94,Chebet Owino,Individual,+254751746937,chebetowino94@example.com,Eldoret,2021-11-01
+95,Wekesa Onyango,Individual,+254763238057,wekesaonyango95@example.com,Kisumu,2024-03-17
+96,Mara Transporters Ltd,Company,+254790585882,info96@maratransporte.example.com,Eldoret,2023-05-20
+97,Achieng Ouma,Individual,+254767495923,achiengouma97@example.com,Thika,2025-12-22
+98,Sunrise Logistics Ltd,Company,+254775793759,info98@sunriselogisti.example.com,Eldoret,2024-09-16
+99,Juma Kilonzo,Individual,+254730534124,jumakilonzo99@example.com,Kitengela,2025-02-26
+100,Nile Basin Distributors Ltd,Company,+254774893936,info100@nilebasindistr.example.com,Machakos,2026-01-13
+101,Naliaka Wanyama,Individual,+254721631697,naliakawanyama101@example.com,Nakuru,2022-10-02
+102,Akinyi Owino,Individual,+254786483924,akinyiowino102@example.com,Naivasha,2025-03-18
+103,Cheruiyot Kamau,Individual,+254753622663,cheruiyotkamau103@example.com,Mombasa,2025-07-17
+104,Muthoni Masinde,Individual,+254755679506,muthonimasinde104@example.com,Nakuru,2022-11-24
+105,Naliaka Mbugua,Individual,+254779340535,naliakambugua105@example.com,Kisumu,2020-02-11
+106,Tembo Agro Supplies,Company,+254742255732,info106@temboagrosuppl.example.com,Machakos,2026-03-24
+107,Auma Abdi,Individual,+254722489409,aumaabdi107@example.com,Nakuru,2020-03-11
+108,Mara Distributors Ltd,Company,+254759529086,info108@maradistributo.example.com,Machakos,2026-07-10
+109,Muthoni Nyambura,Individual,+254754398056,muthoninyambura109@example.com,Thika,2026-03-04
+110,Naliaka Ndungu,Individual,+254740942292,naliakandungu110@example.com,Eldoret,2022-10-26
+111,Atieno Mwangi,Individual,+254734850391,atienomwangi111@example.com,Kisumu,2026-01-03
+112,Pwani Distributors Ltd,Company,+254780415568,info112@pwanidistribut.example.com,Naivasha,2026-08-11
+113,Equator Farms Ltd,Company,+254740532273,info113@equatorfarmslt.example.com,Thika,2023-04-28
+114,Savannah Water Works Ltd,Company,+254746817443,info114@savannahwaterw.example.com,Nairobi,2021-06-02
+115,Neema Ndungu,Individual,+254795613415,neemandungu115@example.com,Machakos,2021-06-01
+116,Savannah Services Ltd,Company,+254773001391,info116@savannahservic.example.com,Machakos,2023-03-10
+117,Barasa Otieno,Individual,+254774119726,barasaotieno117@example.com,Eldoret,2022-10-31
+118,Amina Ali,Individual,+254787446468,aminaali118@example.com,Nairobi,2020-10-30
+119,Karura Distributors Ltd,Company,+254743311626,info119@karuradistribu.example.com,Eldoret,2020-12-14
+120,Fatuma Simiyu,Individual,+254793002706,fatumasimiyu120@example.com,Kisumu,2026-09-07
+121,Hassan Abdi,Individual,+254749910061,hassanabdi121@example.com,Naivasha,2024-12-18
+122,Wekesa Onyango,Individual,+254791823275,wekesaonyango122@example.com,Eldoret,2020-09-03
+123,Mwende Kilonzo,Individual,+254745520201,mwendekilonzo123@example.com,Eldoret,2022-05-14
+124,Baobab Water Works Ltd,Company,+254731009452,info124@baobabwaterwor.example.com,Nairobi,2020-11-03
+125,Kibet Ndungu,Individual,+254741068214,kibetndungu125@example.com,Nakuru,2020-05-13
+126,Wairimu Wafula,Individual,+254745507920,wairimuwafula126@example.com,Naivasha,2022-08-14
+127,Mutiso Nyambura,Individual,+254783089925,mutisonyambura127@example.com,Kisumu,2021-04-15
+128,Naliaka Wambua,Individual,+254719584466,naliakawambua128@example.com,Nairobi,2021-08-05
+129,Coastal Services Ltd,Company,+254748736657,info129@coastalservice.example.com,Machakos,2026-05-20
+130,Coastal Hardware Ltd,Company,+254777172238,info130@coastalhardwar.example.com,Kakamega,2023-01-20
+131,Njeri Simiyu,Individual,+254767985905,njerisimiyu131@example.com,Thika,2020-06-12
+132,Otieno Wafula,Individual,+254787201917,otienowafula132@example.com,Naivasha,2022-07-26
+133,Naliaka Onyango,Individual,+254733513701,naliakaonyango133@example.com,Machakos,2020-06-13
+134,Ochieng Mutua,Individual,+254788561612,ochiengmutua134@example.com,Kitengela,2022-01-13
+135,Auma Wafula,Individual,+254756702542,aumawafula135@example.com,Kitengela,2025-04-09
+136,Equator Construction Co,Company,+254765250068,info136@equatorconstru.example.com,Machakos,2023-09-12
+137,Harambee Water Works Ltd,Company,+254771045700,info137@harambeewaterw.example.com,Eldoret,2020-05-30
+138,Sunrise Transporters Ltd,Company,+254779067939,info138@sunrisetranspo.example.com,Nairobi,2024-07-13
+139,Baraka Abdi,Individual,+254717275149,barakaabdi139@example.com,Kisumu,2024-08-19
+140,Auma Kilonzo,Individual,+254716927215,aumakilonzo140@example.com,Kisumu,2024-12-15
+141,Kilimanjaro Distributors Ltd,Company,+254775056916,info141@kilimanjarodis.example.com,Eldoret,2024-11-29
+142,Naivasha Farms Ltd,Company,+254751708177,info142@naivashafarmsl.example.com,Kakamega,2021-10-10
+143,Tembo Transporters Ltd,Company,+254725228493,info143@tembotransport.example.com,Machakos,2022-07-09
+144,Wafula Ali,Individual,+254778299645,wafulaali144@example.com,Nakuru,2023-04-10
+145,Kibet Ali,Individual,+254771308842,kibetali145@example.com,Kakamega,2022-09-25
+146,Acacia Services Ltd,Company,+254728321839,info146@acaciaservices.example.com,Eldoret,2025-09-12
+147,Tembo Tours & Safaris,Company,+254745859307,info147@tembotourssafa.example.com,Nairobi,2025-09-10
+148,Coastal Services Ltd,Company,+254798575748,info148@coastalservice.example.com,Machakos,2026-07-03
+149,Ochieng Mbugua,Individual,+254756321751,ochiengmbugua149@example.com,Thika,2025-06-06
+150,Baraka Kiprotich,Individual,+254753188224,barakakiprotich150@example.com,Kisumu,2025-02-08
+151,Akinyi Onyango,Individual,+254741348220,akinyionyango151@example.com,Kitengela,2024-04-17
+152,Pwani Hardware Ltd,Company,+254799078806,info152@pwanihardwarel.example.com,Mombasa,2024-04-30
+153,Achieng Njoroge,Individual,+254789212676,achiengnjoroge153@example.com,Thika,2025-08-19
+154,Ochieng Mwangi,Individual,+254771327848,ochiengmwangi154@example.com,Nairobi,2025-11-24
+155,Fatuma Kilonzo,Individual,+254720043277,fatumakilonzo155@example.com,Machakos,2021-09-24
+156,Omondi Wanyama,Individual,+254797219599,omondiwanyama156@example.com,Eldoret,2024-06-16
+157,Baraka Kiprotich,Individual,+254794127561,barakakiprotich157@example.com,Machakos,2023-07-21
+158,Achieng Simiyu,Individual,+254741510328,achiengsimiyu158@example.com,Nakuru,2020-10-07
+159,Njeri Nyambura,Individual,+254795060193,njerinyambura159@example.com,Eldoret,2021-02-07
+160,Wekesa Kamau,Individual,+254753536830,wekesakamau160@example.com,Nairobi,2020-07-07
+161,Jambo Hardware Ltd,Company,+254742775624,info161@jambohardwarel.example.com,Kakamega,2021-08-19
+162,Barasa Odhiambo,Individual,+254720598952,barasaodhiambo162@example.com,Naivasha,2021-12-18
+163,Akinyi Ali,Individual,+254729208935,akinyiali163@example.com,Kisumu,2026-07-16
+164,Omondi Abdi,Individual,+254799501846,omondiabdi164@example.com,Nairobi,2022-11-11
+165,Wairimu Ndungu,Individual,+254731203129,wairimundungu165@example.com,Eldoret,2026-02-16
+166,Muthoni Onyango,Individual,+254795756900,muthonionyango166@example.com,Kitengela,2023-05-10
+167,Wairimu Ndungu,Individual,+254761632653,wairimundungu167@example.com,Machakos,2022-03-26
+168,Harambee Services Ltd,Company,+254787149951,info168@harambeeservic.example.com,Nakuru,2024-01-10
+169,Kimani Kamau,Individual,+254746840133,kimanikamau169@example.com,Nairobi,2024-06-09
+170,Kamau Simiyu,Individual,+254748412328,kamausimiyu170@example.com,Kisumu,2025-07-27
+171,Muthoni Chepkoech,Individual,+254793334601,muthonichepkoech171@example.com,Nakuru,2022-02-17
+172,Kiprop Kilonzo,Individual,+254794216001,kipropkilonzo172@example.com,Nairobi,2021-02-01
+173,Simba Logistics Ltd,Company,+254758970845,info173@simbalogistics.example.com,Mombasa,2026-07-01
+174,Coastal Tours & Safaris,Company,+254733574011,info174@coastaltourssa.example.com,Kisumu,2024-08-28
+175,Longonot Tours & Safaris,Company,+254777349752,info175@longonottourss.example.com,Nakuru,2025-12-14
+176,Omondi Wambua,Individual,+254749613214,omondiwambua176@example.com,Thika,2025-05-27
+177,Wairimu Wafula,Individual,+254740281491,wairimuwafula177@example.com,Kitengela,2021-07-30
+178,Neema Ouma,Individual,+254762958901,neemaouma178@example.com,Nairobi,2021-01-04
+179,Equator Agro Supplies,Company,+254745186708,info179@equatoragrosup.example.com,Naivasha,2024-02-18
+180,Juma Mwangi,Individual,+254773280554,jumamwangi180@example.com,Nairobi,2022-08-15
+181,Neema Wanyama,Individual,+254739711402,neemawanyama181@example.com,Eldoret,2026-11-03
+182,Wairimu Ruto,Individual,+254797139443,wairimuruto182@example.com,Kitengela,2023-05-22
+183,Rift Valley Logistics Ltd,Company,+254776118957,info183@riftvalleylogi.example.com,Eldoret,2023-05-31
+184,Longonot Construction Co,Company,+254770887034,info184@longonotconstr.example.com,Thika,2024-05-10
+185,Baraka Nyambura,Individual,+254730739712,barakanyambura185@example.com,Kitengela,2026-08-02
+186,Auma Simiyu,Individual,+254747546086,aumasimiyu186@example.com,Nairobi,2024-07-29
+187,Mwende Abdi,Individual,+254741690501,mwendeabdi187@example.com,Thika,2024-12-26
+188,Jambo Water Works Ltd,Company,+254718126895,info188@jambowaterwork.example.com,Kitengela,2024-01-09
+189,Equator Agro Supplies,Company,+254798955314,info189@equatoragrosup.example.com,Kisumu,2021-01-10
+190,Otieno Otieno,Individual,+254742691263,otienootieno190@example.com,Mombasa,2023-09-28
+191,Mwende Wafula,Individual,+254737804191,mwendewafula191@example.com,Naivasha,2026-03-20
+192,Mara Tours & Safaris,Company,+254789991301,info192@maratourssafar.example.com,Nairobi,2021-08-27
+193,Kilimanjaro Construction Co,Company,+254743642236,info193@kilimanjarocon.example.com,Mombasa,2026-01-21
+194,Savannah Construction Co,Company,+254758082464,info194@savannahconstr.example.com,Kisumu,2020-03-01
+195,Otieno Odhiambo,Individual,+254717032877,otienoodhiambo195@example.com,Mombasa,2022-12-22
+196,Zawadi Mwangi,Individual,+254773920651,zawadimwangi196@example.com,Machakos,2020-09-17
+197,Maina Onyango,Individual,+254770667140,mainaonyango197@example.com,Kakamega,2021-03-22
+198,Naivasha Logistics Ltd,Company,+254750484137,info198@naivashalogist.example.com,Machakos,2025-11-05
+199,Otieno Otieno,Individual,+254763904155,otienootieno199@example.com,Kitengela,2025-05-15
+200,Auma Ruto,Individual,+254719863756,aumaruto200@example.com,Eldoret,2024-12-21
+201,Kilimanjaro Transporters Ltd,Company,+254746912022,info201@kilimanjarotra.example.com,Naivasha,2021-05-31
+202,Neema Ruto,Individual,+254761124122,neemaruto202@example.com,Naivasha,2023-08-24
+203,Wairimu Koech,Individual,+254767740376,wairimukoech203@example.com,Eldoret,2026-10-15
+204,Chebet Kilonzo,Individual,+254738859907,chebetkilonzo204@example.com,Kitengela,2026-03-08
+205,Kariuki Nyambura,Individual,+254770867592,kariukinyambura205@example.com,Kitengela,2023-10-20
+206,Odhiambo Wanyama,Individual,+254751946203,odhiambowanyama206@example.com,Nakuru,2024-10-14
+207,Wafula Gitau,Individual,+254719010480,wafulagitau207@example.com,Eldoret,2025-04-26
+208,Njeri Nyambura,Individual,+254760015814,njerinyambura208@example.com,Mombasa,2021-01-30
+209,Neema Mbugua,Individual,+254799927658,neemambugua209@example.com,Eldoret,2023-09-12
+210,Salim Waweru,Individual,+254748604965,salimwaweru210@example.com,Naivasha,2020-07-29
+211,Equator Services Ltd,Company,+254738553319,info211@equatorservice.example.com,Mombasa,2025-09-09
+212,Kariuki Mwangi,Individual,+254784660688,kariukimwangi212@example.com,Thika,2023-12-05
+213,Highland Services Ltd,Company,+254767594492,info213@highlandservic.example.com,Kakamega,2022-07-15
+214,Neema Kamau,Individual,+254798292612,neemakamau214@example.com,Nakuru,2026-10-30
+215,Highland Distributors Ltd,Company,+254757113566,info215@highlanddistri.example.com,Nairobi,2023-10-23
+216,Kilimanjaro Services Ltd,Company,+254719339597,info216@kilimanjaroser.example.com,Mombasa,2024-06-29
+217,Otieno Wafula,Individual,+254738874646,otienowafula217@example.com,Kitengela,2025-12-12
+218,Cheruiyot Odhiambo,Individual,+254751827259,cheruiyotodhiambo218@example.com,Thika,2024-02-24
+219,Njeri Otieno,Individual,+254731127198,njeriotieno219@example.com,Naivasha,2021-09-29
+220,Lakeside Distributors Ltd,Company,+254798843907,info220@lakesidedistri.example.com,Kitengela,2024-12-19
+221,Ochieng Nyambura,Individual,+254738933176,ochiengnyambura221@example.com,Kakamega,2023-01-23
+222,Tembo Transporters Ltd,Company,+254789609131,info222@tembotransport.example.com,Machakos,2023-03-06
+223,Wekesa Otieno,Individual,+254763051354,wekesaotieno223@example.com,Naivasha,2022-06-22
+224,Acacia Distributors Ltd,Company,+254728419343,info224@acaciadistribu.example.com,Nakuru,2022-05-15
+225,Equator Logistics Ltd,Company,+254767801537,info225@equatorlogisti.example.com,Mombasa,2025-07-30
+226,Longonot Farms Ltd,Company,+254784990607,info226@longonotfarmsl.example.com,Thika,2025-08-11
+227,Rift Valley Hardware Ltd,Company,+254771707170,info227@riftvalleyhard.example.com,Eldoret,2020-03-17
+228,Salim Onyango,Individual,+254795918360,salimonyango228@example.com,Kitengela,2024-07-14
+229,Harambee Logistics Ltd,Company,+254733068427,info229@harambeelogist.example.com,Naivasha,2023-08-23
+230,Juma Wafula,Individual,+254724208709,jumawafula230@example.com,Kisumu,2024-11-23
+231,Amina Koech,Individual,+254763118906,aminakoech231@example.com,Nakuru,2020-11-18
+232,Kariuki Wanyama,Individual,+254720251466,kariukiwanyama232@example.com,Kakamega,2021-11-19
+233,Zawadi Koech,Individual,+254756892354,zawadikoech233@example.com,Thika,2022-03-05
+234,Wafula Chepkoech,Individual,+254729655410,wafulachepkoech234@example.com,Nakuru,2021-02-25
+235,Naivasha Construction Co,Company,+254733776150,info235@naivashaconstr.example.com,Machakos,2020-11-04
+236,Ochieng Gitau,Individual,+254796300902,ochienggitau236@example.com,Naivasha,2026-05-01
+237,Sunrise Construction Co,Company,+254719165226,info237@sunriseconstru.example.com,Machakos,2024-12-06
+238,Wekesa Masinde,Individual,+254789379016,wekesamasinde238@example.com,Nairobi,2023-01-30
+239,Mwangi Ndungu,Individual,+254770654852,mwangindungu239@example.com,Nairobi,2025-03-06
+240,Coastal Transporters Ltd,Company,+254792545028,info240@coastaltranspo.example.com,Naivasha,2021-01-04
+241,Wairimu Onyango,Individual,+254715505975,wairimuonyango241@example.com,Machakos,2026-03-20
+242,Mutiso Wanyama,Individual,+254773837847,mutisowanyama242@example.com,Kakamega,2026-10-14
+243,Rift Valley Agro Supplies,Company,+254756095437,info243@riftvalleyagro.example.com,Eldoret,2021-02-27
+244,Barasa Otieno,Individual,+254768754920,barasaotieno244@example.com,Machakos,2022-10-11
+245,Nekesa Ouma,Individual,+254747969333,nekesaouma245@example.com,Kitengela,2024-03-07
+246,Cheruiyot Gitau,Individual,+254717028380,cheruiyotgitau246@example.com,Thika,2026-09-14
+247,Equator Water Works Ltd,Company,+254748137561,info247@equatorwaterwo.example.com,Nakuru,2024-05-02
+248,Wafula Wanyama,Individual,+254788213973,wafulawanyama248@example.com,Mombasa,2020-11-29
+249,Wekesa Kilonzo,Individual,+254727307598,wekesakilonzo249@example.com,Naivasha,2024-05-24
+250,Njeri Ndungu,Individual,+254760557040,njerindungu250@example.com,Thika,2026-04-08
+251,Zawadi Wafula,Individual,+254778248169,zawadiwafula251@example.com,Thika,2024-09-30
+252,Coastal Construction Co,Company,+254755866538,info252@coastalconstru.example.com,Machakos,2022-05-27
+253,Kilimanjaro Construction Co,Company,+254749700543,info253@kilimanjarocon.example.com,Eldoret,2020-11-12
+254,Baraka Wambua,Individual,+254715066382,barakawambua254@example.com,Thika,2025-11-26
+255,Kiprop Simiyu,Individual,+254730703455,kipropsimiyu255@example.com,Mombasa,2024-03-23
+256,Naivasha Construction Co,Company,+254715864298,info256@naivashaconstr.example.com,Kitengela,2024-11-27
+257,Akinyi Abdi,Individual,+254748242379,akinyiabdi257@example.com,Machakos,2026-11-05
+258,Mara Distributors Ltd,Company,+254736040410,info258@maradistributo.example.com,Thika,2025-04-05
+259,Ochieng Abdi,Individual,+254761254050,ochiengabdi259@example.com,Kakamega,2023-02-28
+260,Nekesa Wambua,Individual,+254791156554,nekesawambua260@example.com,Mombasa,2022-03-28
+261,Kamau Kilonzo,Individual,+254759823245,kamaukilonzo261@example.com,Kakamega,2025-05-22
+262,Zawadi Mwangi,Individual,+254721257528,zawadimwangi262@example.com,Mombasa,2023-03-13
+263,Nile Basin Construction Co,Company,+254722309586,info263@nilebasinconst.example.com,Kisumu,2024-11-26
+264,Muthoni Kamau,Individual,+254717148018,muthonikamau264@example.com,Kitengela,2024-08-26
+265,Akinyi Kiprotich,Individual,+254760319927,akinyikiprotich265@example.com,Kisumu,2020-11-30
+266,Equator Tours & Safaris,Company,+254728468304,info266@equatortourssa.example.com,Nairobi,2021-08-21
+267,Pwani Construction Co,Company,+254770210270,info267@pwaniconstruct.example.com,Naivasha,2025-04-05
+268,Lakeside Logistics Ltd,Company,+254738944689,info268@lakesidelogist.example.com,Mombasa,2022-11-14
+269,Zawadi Nyambura,Individual,+254748668339,zawadinyambura269@example.com,Kisumu,2021-03-31
+270,Rift Valley Farms Ltd,Company,+254795758649,info270@riftvalleyfarm.example.com,Naivasha,2024-09-15
+271,Chebet Wambua,Individual,+254790092958,chebetwambua271@example.com,Kakamega,2025-08-09
+272,Nile Basin Services Ltd,Company,+254729270557,info272@nilebasinservi.example.com,Nakuru,2022-09-17
+273,Muthoni Chepkoech,Individual,+254765910756,muthonichepkoech273@example.com,Mombasa,2026-05-26
+274,Njeri Koech,Individual,+254719083764,njerikoech274@example.com,Kakamega,2024-01-17
+275,Maina Mbugua,Individual,+254762405812,mainambugua275@example.com,Machakos,2020-03-24
+276,Harambee Tours & Safaris,Company,+254712179995,info276@harambeetourss.example.com,Thika,2022-11-04
+277,Muthoni Chepkoech,Individual,+254788101741,muthonichepkoech277@example.com,Thika,2021-02-28
+278,Jambo Water Works Ltd,Company,+254796274567,info278@jambowaterwork.example.com,Mombasa,2023-10-18
+279,Wairimu Ruto,Individual,+254794790150,wairimuruto279@example.com,Mombasa,2025-05-14
+280,Mwangi Ruto,Individual,+254714963880,mwangiruto280@example.com,Nakuru,2025-02-17
+281,Acacia Logistics Ltd,Company,+254751617680,info281@acacialogistic.example.com,Kakamega,2023-07-16
+282,Baraka Ali,Individual,+254714915156,barakaali282@example.com,Kisumu,2022-11-03
+283,Rift Valley Tours & Safaris,Company,+254726706752,info283@riftvalleytour.example.com,Thika,2023-01-24
+284,Amina Waweru,Individual,+254761894582,aminawaweru284@example.com,Thika,2024-12-06
+285,Auma Ruto,Individual,+254759304469,aumaruto285@example.com,Kakamega,2025-07-30
+286,Lakeside Hardware Ltd,Company,+254767795113,info286@lakesidehardwa.example.com,Naivasha,2020-11-19
+287,Barasa Mbugua,Individual,+254753112268,barasambugua287@example.com,Eldoret,2023-04-18
+288,Coastal Distributors Ltd,Company,+254790882505,info288@coastaldistrib.example.com,Kitengela,2024-12-31
+289,Simba Tours & Safaris,Company,+254715684813,info289@simbatourssafa.example.com,Thika,2025-01-05
+290,Salim Mutua,Individual,+254720071854,salimmutua290@example.com,Kitengela,2020-08-22
+291,Nekesa Kamau,Individual,+254791547054,nekesakamau291@example.com,Machakos,2021-08-07
+292,Lakeside Farms Ltd,Company,+254758607028,info292@lakesidefarmsl.example.com,Kitengela,2024-02-09
+293,Achieng Simiyu,Individual,+254770387584,achiengsimiyu293@example.com,Thika,2021-09-20
+294,Mwangi Onyango,Individual,+254781062902,mwangionyango294@example.com,Thika,2021-07-17
+295,Naliaka Chepkoech,Individual,+254713478029,naliakachepkoech295@example.com,Mombasa,2021-04-09
+296,Hassan Mbugua,Individual,+254745135070,hassanmbugua296@example.com,Nakuru,2021-04-27
+297,Mwende Simiyu,Individual,+254775927774,mwendesimiyu297@example.com,Kisumu,2023-03-15
+298,Lakeside Agro Supplies,Company,+254769741812,info298@lakesideagrosu.example.com,Eldoret,2021-12-08
+299,Atieno Gitau,Individual,+254718715975,atienogitau299@example.com,Kakamega,2023-11-24
+300,Wekesa Odhiambo,Individual,+254758518659,wekesaodhiambo300@example.com,Kakamega,2021-12-14

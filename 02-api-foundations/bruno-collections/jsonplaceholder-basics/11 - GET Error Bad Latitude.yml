@@ -1,0 +1,29 @@
+info:
+  name: 11 - GET Error Bad Latitude
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: https://api.open-meteo.com/v1/forecast?latitude=-1.2864&longitude=36.8172&current=temperature_2m,relative_humidity_2m,wind_speed_10m&timezone=Africa/Nairobi
+  params:
+    - name: latitude
+      value: "-1.2864"
+      type: query
+    - name: longitude
+      value: "36.8172"
+      type: query
+    - name: current
+      value: temperature_2m,relative_humidity_2m,wind_speed_10m
+      type: query
+    - name: timezone
+      value: Africa/Nairobi
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

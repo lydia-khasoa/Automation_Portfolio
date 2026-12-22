@@ -1,0 +1,16 @@
+info:
+  name: 8 - GET Nairobi current weather
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: https://api.open-meteo.com/v1/forecast
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

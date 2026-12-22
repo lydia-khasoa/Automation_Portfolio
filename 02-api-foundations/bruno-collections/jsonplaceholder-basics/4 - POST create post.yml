@@ -1,0 +1,16 @@
+info:
+  name: 4 - POST create post
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: https://jsonplaceholder.typicode.com/posts
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

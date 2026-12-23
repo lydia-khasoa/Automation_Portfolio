@@ -1,0 +1,16 @@
+info:
+  name: 13 - POST ticket to webhook
+  type: http
+  seq: 13
+
+http:
+  method: POST
+  url: https://webhook.site/a47979a7-d1e1-456d-97da-5c48c370d683
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

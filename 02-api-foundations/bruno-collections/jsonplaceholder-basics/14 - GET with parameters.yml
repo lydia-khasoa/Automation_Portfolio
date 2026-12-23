@@ -1,0 +1,23 @@
+info:
+  name: 14 - GET with parameters
+  type: http
+  seq: 14
+
+http:
+  method: GET
+  url: https://webhook.site/a47979a7-d1e1-456d-97da-5c48c370d683?ticket_id=9001&status=open
+  params:
+    - name: ticket_id
+      value: "9001"
+      type: query
+    - name: status
+      value: open
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

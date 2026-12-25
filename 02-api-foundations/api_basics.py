@@ -82,11 +82,10 @@ def show_user_posts():
 
 def show_nairobi_weather():
     data = get_json(
-        "https://api.open-meteo.com/v1/forecast",
+        "https://api.open-meteo.invalid/v1/forecast",
         params={
             "latitude": -1.2864,
             "longitude": 36.8172,
-            "timeout": 0.001,
             "current": "temperature_2m,relative_humidity_2m,wind_speed_10m",
             "timezone": "Africa/Nairobi",
         },
